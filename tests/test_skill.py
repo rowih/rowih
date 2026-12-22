@@ -83,6 +83,18 @@ def test_each_example_move_writes_without_a_diagnostic():
         assert diags == [], (move, [d.code for d in diags])
 
 
+def test_the_authority_the_skill_shows_writes_without_a_diagnostic():
+    """A principal given without its claim was lost, and the skill told a writer to give
+    only the principal."""
+    heads = re.findall(r"`([A-Z-]+ \(authority .*?)`", BODY)
+    assert heads
+    for head in heads:
+        text, diags = api.write("(move ACT-REQUEST %s (situation examine (ACTOR (term (party 2)))"
+                                " (UNDERGOER (term fault DEFINITE))))" % head,
+                                Envelope(1, (2,), 1761300000))
+        assert diags == [] and "on behalf of a named principal" in api.translate(text)[0], head
+
+
 def test_each_tool_the_skill_names_is_a_tool_of_the_server():
     offered = {t.name for t in Server().offer.tools}
     table = BODY.split("| Task | Tool | Command |")[1].split("\n\n")[0]

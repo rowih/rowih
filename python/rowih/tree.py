@@ -9,6 +9,7 @@ Keys beginning with an underscore carry spans for diagnostics and are never writ
 from __future__ import annotations
 
 from .data import Language
+from .diagnostics import InputError
 from .syntax import (ContentWord, DialectName, Filler, Idiom, IndexOf, Move, Number, Party, Quantity,
                      ReadingSet, Reference, Same, TimeSpec, TimeValue, Unit, Value, Wall)
 
@@ -156,6 +157,21 @@ def wall_tree(w: Wall) -> dict:
 
 # ---------------------------------------------------------------- tree to words
 
+def unclaimed(t: dict) -> str | None:
+    """Why a move cannot state the principal or the role it gives, or None where it can.
+    A message gives one only after the claim that takes it
+    (specification/grammar.md#the-head): with no claim the writer has nowhere to put it,
+    and after the speaker's own a reader takes it for the move's content."""
+    if not t.get("authority_term"):
+        return None
+    own = t.get("authority") == "g.force.authority-claimed.speakers-own"
+    if t.get("authority") and not own:
+        return None
+    return ("(authority TERM) gives the principal or the role of the authority a move "
+            "claims: write ON-BEHALF-OF-A-NAMED-PRINCIPAL or IN-A-NAMED-ROLE "
+            + ("in place of SPEAKERS-OWN" if own else "before it"))
+
+
 class Spell:
     """Writes trees as word forms."""
 
@@ -176,6 +192,9 @@ class Spell:
             out = [self.f(t["act"])] + [self.f(i) for i in force[len(covered):]]
         else:
             out = [self.f(i) for i in force]
+        why = unclaimed(t)
+        if why:
+            raise InputError(why)
         if t.get("authority"):
             out.append(self.f(t["authority"]))
             if t.get("authority_term"):

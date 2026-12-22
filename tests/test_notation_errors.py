@@ -5,13 +5,16 @@ the generator can write."""
 import copy
 import json
 import random
+import re
 
 import pytest
 from hypothesis import HealthCheck, given, settings, strategies as st
 
 from rowih import api, data
+from rowih.diagnostics import InputError
 from rowih.generator import Generator
-from rowih.notation import NotationError, Reader
+from rowih.notation import NotationError, Printer, Reader
+from rowih.writer import Envelope
 
 from corpus import in_current_release, items, moves_of
 
@@ -43,6 +46,11 @@ GOOD = ("(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (OBSERVATION-TIM
     ("(move ASSERTED-POSITION (idiom))", "idiom"),
     ("(move ASSERTED-POSITION (readings))", "readings"),
     ("(move ASSERTED-POSITION (slot x))", "slot"),
+    ("(move ASSERTED-POSITION (slot 1))", r"\(slot 1\) .* replace it"),
+    ("(move ASSERTED-POSITION IN-A-NAMED-ROLE (authority (slot 2)))", r"\(slot 2\) .* replace it"),
+    ("(move ASSERTED-POSITION (situation run (ACTOR (slot 3))))", r"\(slot 3\) .* replace it"),
+    ("(move ASSERTED-POSITION (readings KIND-OF-AMBIGUITY.CREATIVE (term (CONTENT (slot 4)))))",
+     r"\(slot 4\) .* replace it"),
     ("(move ASSERTED-POSITION (situation @x))", "@x"),
     ("(move ASSERTED-POSITION (situation #x run))", "#x"),
     ("(move ASSERTED-POSITION (situation run (ACTOR)))", "ACTOR"),
@@ -69,6 +77,68 @@ GOOD = ("(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (OBSERVATION-TIM
 def test_a_text_that_does_not_read_raises_a_notation_error_saying_why(text, message):
     with pytest.raises(NotationError, match=message):
         READER.moves(text)
+
+
+REQUEST = "(move ISSUE REQUEST %s (situation examine (UNDERGOER (term fault DEFINITE))))"
+CLAIM = "ON-BEHALF-OF-A-NAMED-PRINCIPAL"
+SEVEN, EIGHT = "(authority (term (party 7)))", "(authority (term (party 8)))"
+ENVELOPE = Envelope(sender=1, recipients=(2,), time="1761480000")
+
+
+@pytest.mark.parametrize("head,message", [
+    (SEVEN, "write ON-BEHALF-OF-A-NAMED-PRINCIPAL or IN-A-NAMED-ROLE"),
+    ("SPEAKERS-OWN " + SEVEN, "in place of SPEAKERS-OWN"),
+    (SEVEN + " SPEAKERS-OWN", "in place of SPEAKERS-OWN"),
+    (" ".join([CLAIM, SEVEN, EIGHT]), "one principal or role"),
+    (" ".join([CLAIM, "SPEAKERS-OWN", SEVEN]), "one authority"),
+    ("SPEAKERS-OWN " + CLAIM, "one authority"),
+])
+def test_an_authority_the_message_would_not_state_is_refused(head, message):
+    """Each was written without a word to the writer, and the message either lacked the
+    principal or the claim, or gave the principal as part of what it asked."""
+    with pytest.raises(NotationError, match=message):
+        api.write(REQUEST % head, ENVELOPE)
+
+
+@pytest.mark.parametrize("first,second,what", [
+    ("(deadline 2 HOUR HENCE)", "(deadline 5 HOUR HENCE)", "deadline"),
+    ("courteous", "familiar", "politeness word"),
+    ("terse", "neutral", "diction"),
+    ("FORMAL", "CASUAL", "register"),
+])
+def test_a_second_of_what_a_head_holds_once_is_refused(first, second, what):
+    """The grammar gives a head one of each (specification/grammar.md#the-head). The
+    second took the place of the first without a word to the writer."""
+    api.write(REQUEST % ("SPEAKERS-OWN " + first), ENVELOPE)
+    for head in ((first, second), (first, first)):
+        with pytest.raises(NotationError) as refused:
+            api.write(REQUEST % " ".join(("SPEAKERS-OWN",) + head), ENVELOPE)
+        assert "one %s: %s is a second" % (what, head[1]) in str(refused.value)
+
+
+def test_a_head_keeps_every_one_of_what_it_may_repeat():
+    move, = READER.moves(REQUEST % "SPEAKERS-OWN elaborates restates REGISTER DICTION")
+    assert len(move["relations"]) == len(move["losses"]) == 2
+    move, = READER.moves(REQUEST % "SPEAKERS-OWN (names-message 1 1) (names-message 1 4)")
+    assert move["named"] and len(move["also_named"]) == 1
+
+
+def test_a_named_principal_without_its_claim_is_refused_in_a_tree_too():
+    for claim in (None, "g.force.authority-claimed.speakers-own"):
+        tree = READER.moves(REQUEST % (CLAIM + " " + SEVEN))
+        tree[0]["authority"] = claim
+        with pytest.raises(InputError, match="write ON-BEHALF-OF-A-NAMED-PRINCIPAL"):
+            api.write(tree, ENVELOPE)
+
+
+def test_a_principal_and_a_role_beside_their_claims_are_written_in_either_order():
+    for claim in (CLAIM, "IN-A-NAMED-ROLE"):
+        for head in (claim + " " + SEVEN, SEVEN + " " + claim):
+            text, diagnostics = api.write(REQUEST % head, ENVELOPE)
+            assert diagnostics == []
+            move, = api.parse(text).normal
+            assert re.search(re.escape(claim) + r" \(authority \(term [^()]*\(party 7\)\)\)",
+                             Printer(LANG).move(move))
 
 
 def test_a_number_may_use_every_symbol_the_numerals_spell():

@@ -22,6 +22,7 @@ import re
 from .data import Language, in_force, load
 from .diagnostics import InputError
 from .lexer import encode_payload
+from .tree import unclaimed
 
 REFERENCE_HEADS = ("names", "mentions", "names-message", "names-serial", "mentions-serial")
 TOKEN = re.compile(r'\s*(?:(\()|(\))|"((?:[^"\\]|\\.)*)"|([^\s()"]+))')
@@ -63,6 +64,15 @@ def marked(entry: dict) -> str:
     supplies (specification/notation.md#how-words-are-named)."""
     head, rest = entry["literal structure"].split(" ", 1)
     return "%s IDIOM-ENTRY %s" % (head, rest)
+
+
+def slots(tree) -> set:
+    """The numbers of the slots a tree holds."""
+    if isinstance(tree, dict):
+        if tree.get("kind") == "slot":
+            return {tree["slot"]}
+        tree = list(tree.values())
+    return set().union(*map(slots, tree)) if isinstance(tree, list) else set()
 
 
 class NotationError(InputError):
@@ -167,11 +177,18 @@ class Reader:
         """The move trees of a text in the notation. A text that does not read raises
         `NotationError` and nothing else: each shape the notation fixes is checked where
         it is read, and a list too short or of the wrong kind that a check did not
-        foresee is reported as an error of the move it stands in."""
+        foresee is reported as an error of the move it stands in. A slot stands only in an
+        idiom's entry, which `node` reads: a move must give what the slot stands for."""
         out = []
         for i, x in enumerate(sexp(text), 1):
             try:
-                out.append(self.move(x))
+                t = self.move(x)
+                unfilled = slots(t)
+                if unfilled:
+                    raise NotationError("(slot %d) stands for a constituent the speaker "
+                                        "supplies: replace it with that constituent"
+                                        % min(unfilled))
+                out.append(t)
             except NotationError:
                 raise
             except (IndexError, KeyError, TypeError, AttributeError, ValueError) as e:
@@ -190,6 +207,15 @@ class Reader:
                         "g.force.kind-of-setting"}
         change_classes = {"g.force.change-made", "g.force.outcome-of-a-resolution",
                           "g.force.extent", "g.force.when-the-change-takes-effect"}
+
+        def once(key: str, value, what: str) -> None:
+            # a head holds one of each of these (specification/grammar.md#the-head), and a
+            # second would take the place of the first
+            if t.get(key):
+                raise NotationError("a move's head holds one %s: %s is a second"
+                                    % (what, _shown(item)))
+            t[key] = value
+
         for item in x[1:]:
             if isinstance(item, str):
                 if item == "PRECISION-BOUND":
@@ -202,9 +228,9 @@ class Reader:
                     # (specification/lexicon.md#politeness-words-and-dictions)
                     category = self.lang.entries[ident]["grammatical category"]
                     if category == "politeness word":
-                        t["politeness"] = ident
+                        once("politeness", ident, "politeness word")
                     elif category == "diction":
-                        t["diction"] = ident
+                        once("diction", ident, "diction")
                     else:
                         t["relations"].append(ident)
                     continue
@@ -219,14 +245,14 @@ class Reader:
                     t.setdefault("losses", []).append(self.member(item))
                     continue
                 if c == "g.ambiguity-and-figures.register":
-                    t["register"] = self.member(item)
+                    once("register", self.member(item), "register")
                     continue
                 if c in head_classes:
                     t["adds"].append(self.member(item))
                 elif c in change_classes:
                     t["change"].append(self.member(item))
                 elif c == "g.force.authority-claimed":
-                    t["authority"] = self.member(item)
+                    once("authority", self.member(item), "authority")
                 else:
                     raise NotationError("%s does not stand in a move's head" % item)
                 continue
@@ -234,10 +260,10 @@ class Reader:
             head = item[0]
             if head == "authority":
                 _arity(item, 1, 1, "(authority TERM)")
-                t["authority_term"] = self.node(item[1])
+                once("authority_term", self.node(item[1]), "principal or role")
             elif head == "deadline":
                 _arity(item, 1, None, "(deadline TIME)")
-                t["deadline"] = self.spec(item[1:])
+                once("deadline", self.spec(item[1:]), "deadline")
             elif head in REFERENCE_HEADS:
                 if t["named"] is None:
                     t["named"] = self.ref(item)
@@ -245,6 +271,9 @@ class Reader:
                     t["also_named"].append(self.ref(item))
             else:
                 t["constituents"].append(self.node(item))
+        why = unclaimed(t)
+        if why:
+            raise NotationError(why)
         return t
 
     def node(self, x) -> dict:

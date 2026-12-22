@@ -311,16 +311,6 @@ def check_senses(lang: Language) -> list:
     return findings
 
 
-def _slots(node) -> set:
-    if isinstance(node, dict):
-        if node.get("kind") == "slot":
-            return {node["slot"]}
-        return set().union(*[_slots(v) for v in node.values()]) if node else set()
-    if isinstance(node, list):
-        return set().union(*[_slots(x) for x in node]) if node else set()
-    return set()
-
-
 def check_idioms(lang: Language) -> list:
     """Every act word expands to a head the parser reads; every idiom's literal structure
     and expansion are well-formed, with every slot the literal structure takes carried
@@ -330,7 +320,7 @@ def check_idioms(lang: Language) -> list:
     from .api import parse
     from .generator import Generator
     from .normal import Normaliser
-    from .notation import Reader, sexp
+    from .notation import Reader, sexp, slots
     findings = []
     gen = Generator(lang)
     reader = Reader(lang)
@@ -354,13 +344,13 @@ def check_idioms(lang: Language) -> list:
             used = set()
         else:
             literal = e["literal structure"]
-            used = _slots(reader.node(sexp(literal)[0]))
+            used = slots(reader.node(sexp(literal)[0]))
             for n in used:
                 literal = literal.replace("(slot %d)" % n, PLACEHOLDER)
             filled[ident] = literal
             for code in clean("(move ASSERTED-POSITION (assertion %s))" % literal):
                 findings.append(("idiom-literal-ill-formed", "%s %s" % (ident, code)))
-        if _slots(reader.node(sexp(expansion)[0])) != used:
+        if slots(reader.node(sexp(expansion)[0])) != used:
             findings.append(("idiom-slots-differ", ident))
         if "(slot" in expansion and not used:
             findings.append(("idiom-slots-differ", ident))

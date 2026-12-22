@@ -493,6 +493,19 @@ def test_an_idiom_that_takes_a_slot_is_refused_as_a_word_and_shown_as_its_unit()
         assert PRINT.atom_of(LANG.items[i]) in str(refused.value), key
 
 
+def test_a_listed_unit_whose_slots_are_left_unfilled_is_refused():
+    """The listing shows such an idiom with its `(slot N)` in place. Written so, it says
+    nothing of what the slot stands for, and the reader refuses it as an error of the
+    writer's input that names the slot; before, the generator raised a bare ValueError."""
+    for i in SLOTTED:
+        written = PRINT.atom_of(LANG.items[i])
+        for attempt in (lambda: api.write(_in_a_move(written), ENVELOPE),
+                        lambda: api.generate(_in_a_move(written))):
+            with pytest.raises(NotationError) as refused:
+                attempt()
+            assert re.search(r"\(slot \d+\)", written)[0] in str(refused.value), written
+
+
 def _meaning(unit: str) -> list:
     text, _ = api.write(_in_a_move(unit), ENVELOPE)
     return [PRINT.move(n) for n in api.parse(text).normal]

@@ -2,6 +2,21 @@
 
 This file records each release of Rowih, the newest first. An entry states the release's version and date, the parts it affects, the change, the reason, the compatibility impact and the migration it requires, as the rule of change requires ([How Rowih changes](governance/README.md#the-rule-of-change)). The language, the lexicon, the protocol, the phonology, the writing system and each dialect carry versions of their own, and the packages `rowih` carry theirs under semantic versioning ([Versions and releases](governance/README.md#versions-and-releases)). A release of this repository is numbered by its packages and tagged with that number, as `v1.1.0`.
 
+## 1.1.11, 2026-12-23
+
+A move that would not say what its writer stated is refused.
+
+- **Parts:** the Python package `rowih`, at 1.1.11; the skill's advice on authority. The TypeScript package changes only in its number. Language 1.0, lexicon 1.0, protocol 0.5, phonology 0.3, writing system 0.2 and every dialect are unchanged.
+- **Change:**
+  - A move that gives the principal or the role it acts for, `(authority TERM)`, with no claim beside it or beside `SPEAKERS-OWN`, is refused, and the error names the two claims that take one: `ON-BEHALF-OF-A-NAMED-PRINCIPAL` and `IN-A-NAMED-ROLE`. With no claim the name was left out of the message; beside `SPEAKERS-OWN` it was read back as part of the move's content.
+  - A second authority, principal, deadline, politeness word, diction or register in a move's head is refused. The last was kept and the first dropped.
+  - A `(slot N)` left in place in an idiom copied from the lexicon is refused with a `NotationError` that names it. `rowih.api.write` and `rowih.api.generate` raised a bare `ValueError`.
+  - The skill told a writer who acts for another to give `(authority TERM)` and did not mention the claim. It now gives both.
+- **Dependencies:** none changed.
+- **Reason:** except for the slot, the writer dropped or misplaced what a speaker stated and did not say so. A request could go out without the principal it was made for, or with one of its two deadlines.
+- **Compatibility impact:** a text in the notation that lost part of what it stated now raises the toolchain's input error. No message reads or checks differently.
+- **Migration:** write the claim before the principal or the role, as in `ON-BEHALF-OF-A-NAMED-PRINCIPAL (authority (term (party 7)))`, and state each of the others once.
+
 ## 1.1.10, 2026-12-22
 
 Quoted words said as inert in the English explanation.
