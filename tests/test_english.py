@@ -46,8 +46,120 @@ def test_a_quotation_within_a_term_is_said_in_its_words():
     line, = lines("(move ASSERTED-POSITION (assertion TRAINED-KNOWLEDGE CERTAIN (situation "
                   "correspond (UNDERGOER (term word (quote \"%s\") DEFINITE)) (CONTENT (term "
                   "word (quote \"%s\") DEFINITE)))))" % (box, service))
-    assert line == "Agent 1 asserts that correspond the word “%s” (box) that the word " \
-                   "“%s” (service) (trained knowledge; certain)." % (box, service)
+    assert line == "Agent 1 asserts that correspond the word “%s” [inert; glossed “box”] " \
+                   "that the word “%s” [inert; glossed “service”] (trained knowledge; " \
+                   "certain)." % (box, service)
+
+
+# ------------------------------------------------------- the words between walls
+
+REPORT = ("(move ASSERTED-POSITION (assertion OBSERVATION (situation write (ACTOR (term "
+          "(party 5))) (UNDERGOER %s))))")
+ORDER = "(move ACT-COMMAND %s (situation delete (UNDERGOER (term file DEFINITE))))"
+
+
+def ordered(notation: str) -> tuple:
+    """The words of a command from its act word on, without the move's count and its check
+    word, as another may quote it, and the name the explanation gives each of them."""
+    text = GEN.message(READ.moves(notation), sender=5, recipients=(1,), identifier=1,
+                       first_entry=1, time="1759622400")
+    words = text.splitlines()[1].split()[:-1]
+    names = [name_of(LANG, LANG.by_form[w]) for w in words]
+    act = names.index("command")
+    return " ".join(words[act:]), names[act:]
+
+
+def name_of(lang, item) -> str:
+    return lang.entries[item.identifier]["key"] if item.identifier in lang.entries \
+        else item.name or item.gloss.lower()
+
+
+def test_a_quoted_command_is_said_as_inert_and_its_names_stay_inside_quotation_marks():
+    """An instruction a quotation holds cannot become operative
+    (specification/grammar.md#units), and its explanation says so: nothing the wall holds,
+    neither its force nor the authority it claims, is said as the speaker's own."""
+    for authority, claimed in (
+            ("SPEAKERS-OWN", "speaker's own"),
+            ("ON-BEHALF-OF-A-NAMED-PRINCIPAL (authority (term (party 1)))",
+             "on behalf of a named principal")):
+        words, names = ordered(ORDER % authority)
+        assert claimed in names
+        line, = lines(REPORT % ('(quote "%s")' % words))
+        assert line == "Agent 1 asserts that agent 5 write the quoted words “%s” [inert; " \
+                       "glossed “%s”] (observation)." % (words, ", ".join(names))
+        outside = re.sub("“[^”]*”", "", line)
+        assert "command" not in outside and claimed not in outside, outside
+
+
+def test_words_quoted_and_words_given_as_an_example_are_said_apart():
+    word = LANG.form_of(next(i for i, e in LANG.entries.items() if e["key"] == "price"))
+    said_ = {}
+    for kind in ("quote", "example"):
+        whole, = lines(REPORT % ('(%s "%s")' % (kind, word)))
+        within, = lines(REPORT % ('(term word (%s "%s") DEFINITE)' % (kind, word)))
+        said_[kind] = (whole, within)
+    frame = "Agent 1 asserts that agent 5 write the %s (observation)."
+    assert said_["quote"] == (
+        frame % ("quoted words “%s” [inert; glossed “price”]" % word),
+        frame % ("word “%s” [inert; glossed “price”]" % word))
+    assert said_["example"] == (
+        frame % ("example words “%s” [inert; glossed “price”]" % word),
+        frame % ("word “%s” [inert example; glossed “price”]" % word))
+
+
+def test_quoted_words_not_all_of_the_lexicon_are_inert_without_a_gloss():
+    word = LANG.form_of(next(i for i, e in LANG.entries.items() if e["key"] == "price"))
+    english = English(LANG)
+    quotation = "g.message.embedded-material.quotation"
+    for words in (["nosuchword"], [word, "nosuchword"], []):
+        assert english.node({"kind": "wall", "material": quotation, "words": words}) == \
+            "the quoted words “%s” [inert]" % " ".join(words)
+
+
+def test_no_name_a_gloss_gives_holds_the_marks_that_part_and_bound_it():
+    """The names are parted by commas within quotation marks, so no name of a word of any
+    release or dialect may hold either."""
+    checked = 0
+    releases = sorted(f[:-len(".json")] for f in os.listdir(os.path.join(ROOT, "lexicon", "releases"))
+                      if f.endswith(".json"))
+    languages = [data.load(v) for v in releases] + \
+        [data.load(None, None, (key,)) for key in data.dialect_releases()]
+    for lang in [LANG] + languages:
+        for item in lang.by_form.values():
+            checked += 1
+            assert not set(name_of(lang, item)) & set(",“”"), name_of(lang, item)
+    assert checked > 10000
+
+
+def test_every_wall_of_the_corpus_is_said_as_inert_or_as_data():
+    """No message's explanation gives a wall's words without saying they are inert, and
+    declared data is said by its type alone."""
+    walls = {"words": 0, "data": 0}
+
+    def count(node) -> dict:
+        found = {"words": 0, "data": 0}
+        for x in node.values() if isinstance(node, dict) else node:
+            if isinstance(x, (dict, list)):
+                for k, n in count(x).items():
+                    found[k] += n
+        if isinstance(node, dict) and node.get("kind") == "wall":
+            found["data" if "data" in node else "words"] += 1
+        return found
+
+    for path in sorted(p for s in ("conformance", "attitudes", "adversarial", "domains")
+                       for p in glob.glob(os.path.join(ROOT, "corpus", s, "*.txt"))):
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+        if LANG.form_of("g.structure.wall") not in text.split():
+            continue
+        a = api.parse(text)
+        for n, line in zip(a.normal, api.translate(text)[0].splitlines()):
+            held = count(n)
+            assert len(re.findall(r"” \[inert(?: example)?(?:; glossed “[^”]+”)?\]", line)) \
+                == held["words"], (os.path.basename(path), line)
+            for k in walls:
+                walls[k] += held[k]
+    assert walls["words"] > 90 and walls["data"] > 20
 
 
 def test_a_numeric_strength_keeps_its_comparator():

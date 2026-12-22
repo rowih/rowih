@@ -51242,7 +51242,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation mean STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rodur\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION MEAN CONSTITUENT UNDERGOER TERM WORD WALL QUOTATION PRICE END-WALL DEFINITE END-TERM END-SITUATION CHK327",
     "native": "                  ",
-    "natural English": "Agent 2 asks that mean the word “rodur” (price) (constituent).",
+    "natural English": "Agent 2 asks that mean the word “rodur” [inert; glossed “price”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi rebit buna bihu wodu rator wubo wihi rodur wugu gona wuwa woko hawag"
    }
   ],
@@ -51272,7 +51272,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion TRAINED-KNOWLEDGE CERTAIN (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rodur\"))) (CONTENT (term meaning DEFINITE ASSERTED-TO-EXIST NEW (CONTENT (term price GENERIC ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT THREE SIX CHECK-4 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION TRAINED-KNOWLEDGE CERTAIN SITUATION CORRESPOND UNDERGOER TERM WORD WALL QUOTATION PRICE END-WALL DEFINITE END-TERM CONTENT TERM MEANING DEFINITE CONTENT TERM PRICE GENERIC END-TERM END-TERM END-SITUATION END-ASSERTION CHK317",
     "native": "                                       ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): correspond the word “rodur” (price) that the meaning (content price (generic)) (trained knowledge; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): correspond the word “rodur” [inert; glossed “price”] that the meaning (content price (generic)) (trained knowledge; certain).",
     "transliteration": "wila namo nebe yalu kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tiruni tebilo wopi ripol bihu wodu rator wubo wihi rodur wugu gona wuwa boyo wodu rowih gona boyo wodu rodur gowi wuwa wuwa woko woye hamuy"
    }
   ],
@@ -51512,7 +51512,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation mean STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"repur\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION MEAN CONSTITUENT UNDERGOER TERM WORD WALL QUOTATION FAULT END-WALL DEFINITE END-TERM END-SITUATION CHK327",
     "native": "                  ",
-    "natural English": "Agent 2 asks that mean the word “repur” (fault) (constituent).",
+    "natural English": "Agent 2 asks that mean the word “repur” [inert; glossed “fault”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi rebit buna bihu wodu rator wubo wihi repur wugu gona wuwa woko hawag"
    }
   ],
@@ -51542,7 +51542,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion TRAINED-KNOWLEDGE CERTAIN (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"repur\"))) (CONTENT (term meaning DEFINITE ASSERTED-TO-EXIST NEW (CONTENT (term fault GENERIC ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT THREE SIX CHECK-4 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION TRAINED-KNOWLEDGE CERTAIN SITUATION CORRESPOND UNDERGOER TERM WORD WALL QUOTATION FAULT END-WALL DEFINITE END-TERM CONTENT TERM MEANING DEFINITE CONTENT TERM FAULT GENERIC END-TERM END-TERM END-SITUATION END-ASSERTION CHK317",
     "native": "                                       ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): correspond the word “repur” (fault) that the meaning (content fault (generic)) (trained knowledge; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): correspond the word “repur” [inert; glossed “fault”] that the meaning (content fault (generic)) (trained knowledge; certain).",
     "transliteration": "wila namo nebe yalu kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tiruni tebilo wopi ripol bihu wodu rator wubo wihi repur wugu gona wuwa boyo wodu rowih gona boyo wodu repur gowi wuwa wuwa woko woye hamuy"
    }
   ],
@@ -51782,7 +51782,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation mean STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rodur\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION MEAN CONSTITUENT UNDERGOER TERM WORD WALL QUOTATION PRICE END-WALL DEFINITE END-TERM END-SITUATION CHK327",
     "native": "                  ",
-    "natural English": "Agent 2 asks that mean the word “rodur” (price) (constituent).",
+    "natural English": "Agent 2 asks that mean the word “rodur” [inert; glossed “price”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi rebit buna bihu wodu rator wubo wihi rodur wugu gona wuwa woko hawag"
    }
   ],
@@ -51812,7 +51812,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion TRAINED-KNOWLEDGE CERTAIN (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rodur\"))) (CONTENT (term meaning DEFINITE ASSERTED-TO-EXIST NEW (CONTENT (term price GENERIC ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT THREE SIX CHECK-4 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION TRAINED-KNOWLEDGE CERTAIN SITUATION CORRESPOND UNDERGOER TERM WORD WALL QUOTATION PRICE END-WALL DEFINITE END-TERM CONTENT TERM MEANING DEFINITE CONTENT TERM PRICE GENERIC END-TERM END-TERM END-SITUATION END-ASSERTION CHK317",
     "native": "                                       ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): correspond the word “rodur” (price) that the meaning (content price (generic)) (trained knowledge; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): correspond the word “rodur” [inert; glossed “price”] that the meaning (content price (generic)) (trained knowledge; certain).",
     "transliteration": "wila namo nebe yalu kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tiruni tebilo wopi ripol bihu wodu rator wubo wihi rodur wugu gona wuwa boyo wodu rowih gona boyo wodu rodur gowi wuwa wuwa woko woye hamuy"
    }
   ],
@@ -54310,7 +54310,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nulidesaheh\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION TRANSLATE-AGENT END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nulidesaheh” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nulidesaheh” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nulidesaheh wugu gona wuwa woko halog"
    }
   ],
@@ -54372,7 +54372,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nulides\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nulidesaheh\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION TRANSLATE END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION TRANSLATE-AGENT END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nulides” (translate) that the word “nulidesaheh” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nulides” [inert; glossed “translate”] that the word “nulidesaheh” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nulides wugu gona wuwa boyo wodu rator wubo wihi nulidesaheh wugu gona wuwa woko woye hepul"
    }
   ],
@@ -54496,7 +54496,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuhebugudim\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION SELL-UNDERGOER END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nuhebugudim” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nuhebugudim” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nuhebugudim wugu gona wuwa woko halog"
    }
   ],
@@ -54558,7 +54558,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuhebug\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuhebugudim\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION SELL END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION SELL-UNDERGOER END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nuhebug” (sell) that the word “nuhebugudim” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nuhebug” [inert; glossed “sell”] that the word “nuhebugudim” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nuhebug wugu gona wuwa boyo wodu rator wubo wihi nuhebugudim wugu gona wuwa woko woye hepul"
    }
   ],
@@ -54674,7 +54674,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rubusawen\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION MEASURE-INSTRUMENT END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “rubusawen” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “rubusawen” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi rubusawen wugu gona wuwa woko halog"
    }
   ],
@@ -54732,7 +54732,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rubus\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rubusawen\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION MEASURE END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION MEASURE-INSTRUMENT END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rubus” (measure) that the word “rubusawen” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rubus” [inert; glossed “measure”] that the word “rubusawen” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi rubus wugu gona wuwa boyo wodu rator wubo wihi rubusawen wugu gona wuwa woko woye hepul"
    }
   ],
@@ -54866,7 +54866,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuludasonar\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION REPAIR-RESULT END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nuludasonar” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nuludasonar” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nuludasonar wugu gona wuwa woko halog"
    }
   ],
@@ -54933,7 +54933,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuludas\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuludasonar\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION REPAIR END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION REPAIR-RESULT END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nuludas” (repair) that the word “nuludasonar” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nuludas” [inert; glossed “repair”] that the word “nuludasonar” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nuludas wugu gona wuwa boyo wodu rator wubo wihi nuludasonar wugu gona wuwa woko woye hepul"
    }
   ],
@@ -55067,7 +55067,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rupowaniw\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION OPEN-PRIVATIVE END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “rupowaniw” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “rupowaniw” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi rupowaniw wugu gona wuwa woko halog"
    }
   ],
@@ -55134,7 +55134,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rupow\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rupowaniw\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION OPEN END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION OPEN-PRIVATIVE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rupow” (open) that the word “rupowaniw” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rupow” [inert; glossed “open”] that the word “rupowaniw” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi rupow wugu gona wuwa boyo wodu rator wubo wihi rupowaniw wugu gona wuwa woko woye hepul"
    }
   ],
@@ -55234,7 +55234,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"gewougow\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION CONJUNCTION-ROLE-CONTENT END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “gewougow” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “gewougow” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi gewougow wugu gona wuwa woko halog"
    }
   ],
@@ -55284,7 +55284,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"gewo\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"gewougow\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION CONJUNCTION END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION CONJUNCTION-ROLE-CONTENT END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK186",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “gewo” (conjunction) that the word “gewougow” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “gewo” [inert; glossed “conjunction”] that the word “gewougow” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi gewo wugu gona wuwa boyo wodu rator wubo wihi gewougow wugu gona wuwa woko woye hugen"
    }
   ],
@@ -55400,7 +55400,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nurilamumop\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION LEARN-PROCESS END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nurilamumop” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nurilamumop” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nurilamumop wugu gona wuwa woko halog"
    }
   ],
@@ -55458,7 +55458,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nurilam\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nurilamumop\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION LEARN END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION LEARN-PROCESS END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nurilam” (learn) that the word “nurilamumop” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nurilam” [inert; glossed “learn”] that the word “nurilamumop” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nurilam wugu gona wuwa boyo wodu rator wubo wihi nurilamumop wugu gona wuwa woko woye hepul"
    }
   ],
@@ -55566,7 +55566,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuhitowarur\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION CORRECT-PROPERTY END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nuhitowarur” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nuhitowarur” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nuhitowarur wugu gona wuwa woko halog"
    }
   ],
@@ -55620,7 +55620,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuhitow\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuhitowarur\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION CORRECT END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION CORRECT-PROPERTY END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nuhitow” (correct) that the word “nuhitowarur” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nuhitow” [inert; glossed “correct”] that the word “nuhitowarur” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nuhitow wugu gona wuwa boyo wodu rator wubo wihi nuhitowarur wugu gona wuwa woko woye hepul"
    }
   ],
@@ -55718,7 +55718,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rakanusap\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION HUMAN-ABSTRACTION END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “rakanusap” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “rakanusap” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi rakanusap wugu gona wuwa woko halog"
    }
   ],
@@ -55767,7 +55767,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rakan\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rakanusap\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION HUMAN END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION HUMAN-ABSTRACTION END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rakan” (human) that the word “rakanusap” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rakan” [inert; glossed “human”] that the word “rakanusap” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi rakan wugu gona wuwa boyo wodu rator wubo wihi rakanusap wugu gona wuwa woko woye hepul"
    }
   ],
@@ -55875,7 +55875,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nunomuyekoh\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION FALL-NOMINALISATION END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nunomuyekoh” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nunomuyekoh” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nunomuyekoh wugu gona wuwa woko halog"
    }
   ],
@@ -55929,7 +55929,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nunomuy\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nunomuyekoh\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION FALL END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION FALL-NOMINALISATION END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nunomuy” (fall) that the word “nunomuyekoh” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nunomuy” [inert; glossed “fall”] that the word “nunomuyekoh” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nunomuy wugu gona wuwa boyo wodu rator wubo wihi nunomuyekoh wugu gona wuwa woko woye hepul"
    }
   ],
@@ -56045,7 +56045,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nutitohasey\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION MAP-VERBALISATION END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nutitohasey” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nutitohasey” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nutitohasey wugu gona wuwa woko halog"
    }
   ],
@@ -56103,7 +56103,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nutitoh\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nutitohasey\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION MAP END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION MAP-VERBALISATION END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nutitoh” (map) that the word “nutitohasey” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nutitoh” [inert; glossed “map”] that the word “nutitohasey” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nutitoh wugu gona wuwa boyo wodu rator wubo wihi nutitohasey wugu gona wuwa woko woye hepul"
    }
   ],
@@ -56211,7 +56211,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nubehuwuyik\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION METAL-ADJECTIVISATION END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nubehuwuyik” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nubehuwuyik” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nubehuwuyik wugu gona wuwa woko halog"
    }
   ],
@@ -56265,7 +56265,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nubehuw\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nubehuwuyik\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION METAL END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION METAL-ADJECTIVISATION END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nubehuw” (metal) that the word “nubehuwuyik” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nubehuw” [inert; glossed “metal”] that the word “nubehuwuyik” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nubehuw wugu gona wuwa boyo wodu rator wubo wihi nubehuwuyik wugu gona wuwa woko woye hepul"
    }
   ],
@@ -56365,7 +56365,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"raniyayuk\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION SERVICE-HONORIFIC END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “raniyayuk” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “raniyayuk” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi raniyayuk wugu gona wuwa woko halog"
    }
   ],
@@ -56414,7 +56414,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"raniy\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"raniyayuk\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION SERVICE END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION SERVICE-HONORIFIC END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “raniy” (service) that the word “raniyayuk” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “raniy” [inert; glossed “service”] that the word “raniyayuk” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi raniy wugu gona wuwa boyo wodu rator wubo wihi raniyayuk wugu gona wuwa woko woye hepul"
    }
   ],
@@ -56556,7 +56556,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuluposomiw\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION READY-CAUSATIVE END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nuluposomiw” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nuluposomiw” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nuluposomiw wugu gona wuwa woko halog"
    }
   ],
@@ -56627,7 +56627,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nulupos\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuluposomiw\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION READY END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION READY-CAUSATIVE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nulupos” (ready) that the word “nuluposomiw” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nulupos” [inert; glossed “ready”] that the word “nuluposomiw” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nulupos wugu gona wuwa boyo wodu rator wubo wihi nuluposomiw wugu gona wuwa woko woye hepul"
    }
   ],
@@ -56777,7 +56777,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nusekibuhul\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION ENCODE-REVERSATIVE END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nusekibuhul” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nusekibuhul” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nusekibuhul wugu gona wuwa woko halog"
    }
   ],
@@ -56852,7 +56852,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nusekib\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nusekibuhul\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION ENCODE END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION ENCODE-REVERSATIVE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nusekib” (encode) that the word “nusekibuhul” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nusekib” [inert; glossed “encode”] that the word “nusekibuhul” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nusekib wugu gona wuwa boyo wodu rator wubo wihi nusekibuhul wugu gona wuwa woko woye hepul"
    }
   ],
@@ -57002,7 +57002,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"retiluleg\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION SEND-REPETITIVE END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “retiluleg” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “retiluleg” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi retiluleg wugu gona wuwa woko halog"
    }
   ],
@@ -57077,7 +57077,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"retil\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"retiluleg\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION SEND END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION SEND-REPETITIVE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “retil” (send) that the word “retiluleg” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “retil” [inert; glossed “send”] that the word “retiluleg” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi retil wugu gona wuwa boyo wodu rator wubo wihi retiluleg wugu gona wuwa woko woye hepul"
    }
   ],
@@ -57203,7 +57203,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuyupebuwot\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION SOLVE-POTENTIAL END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “nuyupebuwot” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “nuyupebuwot” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi nuyupebuwot wugu gona wuwa woko halog"
    }
   ],
@@ -57266,7 +57266,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuyupeb\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"nuyupebuwot\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION SOLVE END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION SOLVE-POTENTIAL END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nuyupeb” (solve) that the word “nuyupebuwot” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “nuyupeb” [inert; glossed “solve”] that the word “nuyupebuwot” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi nuyupeb wugu gona wuwa boyo wodu rator wubo wihi nuyupebuwot wugu gona wuwa woko woye hepul"
    }
   ],
@@ -57382,7 +57382,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"numakihumuk\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION COOK-PLACE END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “numakihumuk” (constituent).",
+    "natural English": "Agent 2 asks that part that the word “numakihumuk” [inert] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi numakihumuk wugu gona wuwa woko halog"
    }
   ],
@@ -57440,7 +57440,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"numakih\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"numakihumuk\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION COOK END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION COOK-PLACE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “numakih” (cook) that the word “numakihumuk” (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “numakih” [inert; glossed “cook”] that the word “numakihumuk” [inert] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi numakih wugu gona wuwa boyo wodu rator wubo wihi numakihumuk wugu gona wuwa woko woye hepul"
    }
   ],
@@ -57500,7 +57500,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rudinaniw\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION DOWN END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “rudinaniw” (down) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “rudinaniw” [inert; glossed “down”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi rudinaniw wugu gona wuwa woko halog"
    }
   ],
@@ -57530,7 +57530,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rudin\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rudinaniw\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION RUN END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION DOWN END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rudin” (run) that the word “rudinaniw” (down) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rudin” [inert; glossed “run”] that the word “rudinaniw” [inert; glossed “down”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi rudin wugu gona wuwa boyo wodu rator wubo wihi rudinaniw wugu gona wuwa woko woye hepul"
    }
   ],
@@ -57590,7 +57590,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"gehuugow\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION ALTERNATIVE END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “gehuugow” (alternative) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “gehuugow” [inert; glossed “alternative”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi gehuugow wugu gona wuwa woko halog"
    }
   ],
@@ -57620,7 +57620,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"gehu\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"gehuugow\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION INCLUSIVE-DISJUNCTION END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION ALTERNATIVE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK207",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “gehu” (inclusive disjunction) that the word “gehuugow” (alternative) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “gehu” [inert; glossed “inclusive disjunction”] that the word “gehuugow” [inert; glossed “alternative”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi gehu wugu gona wuwa boyo wodu rator wubo wihi gehuugow wugu gona wuwa woko woye hupis"
    }
   ],
@@ -57680,7 +57680,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"giseugow\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION PROVISO END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “giseugow” (proviso) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “giseugow” [inert; glossed “proviso”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi giseugow wugu gona wuwa woko halog"
    }
   ],
@@ -57710,7 +57710,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"gise\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"giseugow\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION CONDITION END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION PROVISO END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK249",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “gise” (condition) that the word “giseugow” (proviso) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “gise” [inert; glossed “condition”] that the word “giseugow” [inert; glossed “proviso”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi gise wugu gona wuwa boyo wodu rator wubo wihi giseugow wugu gona wuwa woko woye higin"
    }
   ],
@@ -57770,7 +57770,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rosekaheh\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION EXAMINER END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “rosekaheh” (examiner) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “rosekaheh” [inert; glossed “examiner”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi rosekaheh wugu gona wuwa woko halog"
    }
   ],
@@ -57800,7 +57800,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rosek\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rosekaheh\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION EXAMINE END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION EXAMINER END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rosek” (examine) that the word “rosekaheh” (examiner) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rosek” [inert; glossed “examine”] that the word “rosekaheh” [inert; glossed “examiner”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi rosek wugu gona wuwa boyo wodu rator wubo wihi rosekaheh wugu gona wuwa woko woye hepul"
    }
   ],
@@ -57860,7 +57860,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"robogirepur\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION FAULT-DETECTION END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “robogirepur” (fault detection) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “robogirepur” [inert; glossed “fault detection”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi robogirepur wugu gona wuwa woko halog"
    }
   ],
@@ -57890,7 +57890,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"robog\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"robogirepur\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION DETECT END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION FAULT-DETECTION END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “robog” (detect) that the word “robogirepur” (fault detection) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “robog” [inert; glossed “detect”] that the word “robogirepur” [inert; glossed “fault detection”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi robog wugu gona wuwa boyo wodu rator wubo wihi robogirepur wugu gona wuwa woko woye hepul"
    }
   ],
@@ -57950,7 +57950,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"runayirepur\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION FAULT-RECORD END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “runayirepur” (fault record) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “runayirepur” [inert; glossed “fault record”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi runayirepur wugu gona wuwa woko halog"
    }
   ],
@@ -57980,7 +57980,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"runay\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"runayirepur\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION RECORD END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION FAULT-RECORD END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “runay” (record) that the word “runayirepur” (fault record) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “runay” [inert; glossed “record”] that the word “runayirepur” [inert; glossed “fault record”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi runay wugu gona wuwa boyo wodu rator wubo wihi runayirepur wugu gona wuwa woko woye hepul"
    }
   ],
@@ -58040,7 +58040,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rumubirites\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION BUDGET-BURN END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “rumubirites” (budget burn) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “rumubirites” [inert; glossed “budget burn”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi rumubirites wugu gona wuwa woko halog"
    }
   ],
@@ -58070,7 +58070,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rumub\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rumubirites\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION BURN END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION BUDGET-BURN END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rumub” (burn) that the word “rumubirites” (budget burn) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rumub” [inert; glossed “burn”] that the word “rumubirites” [inert; glossed “budget burn”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi rumub wugu gona wuwa boyo wodu rator wubo wihi rumubirites wugu gona wuwa woko woye hepul"
    }
   ],
@@ -58130,7 +58130,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rahik\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION CONSIGNMENT END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “rahik” (consignment) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “rahik” [inert; glossed “consignment”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi rahik wugu gona wuwa woko halog"
    }
   ],
@@ -58160,7 +58160,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"retil\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rahik\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION SEND END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION CONSIGNMENT END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “retil” (send) that the word “rahik” (consignment) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “retil” [inert; glossed “send”] that the word “rahik” [inert; glossed “consignment”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi retil wugu gona wuwa boyo wodu rator wubo wihi rahik wugu gona wuwa woko woye hepul"
    }
   ],
@@ -58220,7 +58220,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rukaw\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION LEGIBLE END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “rukaw” (legible) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “rukaw” [inert; glossed “legible”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi rukaw wugu gona wuwa woko halog"
    }
   ],
@@ -58250,7 +58250,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"reyud\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rukaw\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION READ END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION LEGIBLE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “reyud” (read) that the word “rukaw” (legible) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “reyud” [inert; glossed “read”] that the word “rukaw” [inert; glossed “legible”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi reyud wugu gona wuwa boyo wodu rator wubo wihi rukaw wugu gona wuwa woko woye hepul"
    }
   ],
@@ -58310,7 +58310,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"ruhak\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION DEPOT END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “ruhak” (depot) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “ruhak” [inert; glossed “depot”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi ruhak wugu gona wuwa woko halog"
    }
   ],
@@ -58340,7 +58340,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"roded\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"ruhak\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION STORE END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION DEPOT END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “roded” (store) that the word “ruhak” (depot) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “roded” [inert; glossed “store”] that the word “ruhak” [inert; glossed “depot”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi roded wugu gona wuwa boyo wodu rator wubo wihi ruhak wugu gona wuwa woko woye hepul"
    }
   ],
@@ -58400,7 +58400,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"ramuh\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION FRACTURE END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “ramuh” (fracture) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “ramuh” [inert; glossed “fracture”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi ramuh wugu gona wuwa woko halog"
    }
   ],
@@ -58430,7 +58430,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"resay\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"ramuh\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION BREAK END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION FRACTURE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “resay” (break) that the word “ramuh” (fracture) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “resay” [inert; glossed “break”] that the word “ramuh” [inert; glossed “fracture”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi resay wugu gona wuwa boyo wodu rator wubo wihi ramuh wugu gona wuwa woko woye hepul"
    }
   ],
@@ -58490,7 +58490,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation part STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"roguh\")))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ACT-QUESTION SITUATION PART CONSTITUENT CONTENT TERM WORD WALL QUOTATION APART END-WALL DEFINITE END-TERM END-SITUATION CHK14",
     "native": "                  ",
-    "natural English": "Agent 2 asks that part that the word “roguh” (apart) (constituent).",
+    "natural English": "Agent 2 asks that part that the word “roguh” [inert; glossed “apart”] (constituent).",
     "transliteration": "wila nake neta yata kihiwo wopi robah buna boyo wodu rator wubo wihi roguh wugu gona wuwa woko halog"
    }
   ],
@@ -58520,7 +58520,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion INTROSPECTION CERTAIN (situation part STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"rotut\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"roguh\"))))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN ASSERTION INTROSPECTION CERTAIN SITUATION PART UNDERGOER TERM WORD WALL QUOTATION CONNECT END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION APART END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK71",
     "native": "                                      ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rotut” (connect) that the word “roguh” (apart) (introspection; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): part the word “rotut” [inert; glossed “connect”] that the word “roguh” [inert; glossed “apart”] (introspection; certain).",
     "transliteration": "wila namo neta yagi kodiwu seho nadi yagi nake yabe kanume kuwona sisa wora tadowe tebilo wopi robah bihu wodu rator wubo wihi rotut wugu gona wuwa boyo wodu rator wubo wihi roguh wugu gona wuwa woko woye hepul"
    }
   ],
@@ -59844,7 +59844,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion TRAINED-KNOWLEDGE CERTAIN (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"relon\"))) (CONTENT (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"raniy\"))))))",
     "morpheme gloss": "WORD-COUNT TWO NINE CHECK-9 ASSERTED-POSITION COURTEOUS EXPLANATORY ASSERTION TRAINED-KNOWLEDGE CERTAIN SITUATION CORRESPOND UNDERGOER TERM WORD WALL QUOTATION BOX END-WALL DEFINITE END-TERM CONTENT TERM WORD WALL QUOTATION SERVICE END-WALL DEFINITE END-TERM END-SITUATION END-ASSERTION CHK311",
     "native": "                                ",
-    "natural English": "Agent 1 asserts that correspond the word “relon” (box) that the word “raniy” (service) (trained knowledge; certain).",
+    "natural English": "Agent 1 asserts that correspond the word “relon” [inert; glossed “box”] that the word “raniy” [inert; glossed “service”] (trained knowledge; certain).",
     "transliteration": "wila nadi nelu yeru kotepu ruwok lowa wora tiruni tebilo wopi ripol bihu wodu rator wubo wihi relon wugu gona wuwa boyo wodu rator wubo wihi raniy wugu gona wuwa woko woye hutut"
    }
   ],
@@ -59874,7 +59874,7 @@
     "literal semantic form": "(move ISSUE QUESTION (situation mean STATIVE CONSTITUENT AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term phrase DEFINITE ASSERTED-TO-EXIST NEW (quote \"ruter rupow\")))))",
     "morpheme gloss": "WORD-COUNT ONE SIX CHECK-2 ACT-QUESTION SITUATION MEAN CONSTITUENT UNDERGOER TERM PHRASE WALL QUOTATION MEMORY OPEN END-WALL DEFINITE END-TERM END-SITUATION CHK162",
     "native": "                   ",
-    "natural English": "Agent 2 asks that mean the phrase “ruter rupow” (memory open) (constituent).",
+    "natural English": "Agent 2 asks that mean the phrase “ruter rupow” [inert; glossed “memory, open”] (constituent).",
     "transliteration": "wila nake nebe yagi kihiwo wopi rebit buna bihu wodu nukiyit wubo wihi ruter rupow wugu gona wuwa woko hopin"
    }
   ],
@@ -59904,7 +59904,7 @@
     "literal semantic form": "(move ASSERTED-POSITION RESOLUTION ANSWER WHOLE-ENTRY ON-THE-MOVE (names 2 1 ISSUE QUESTION OPEN) (assertion TRAINED-KNOWLEDGE CERTAIN (situation mean STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term phrase DEFINITE ASSERTED-TO-EXIST NEW (quote \"ruter rupow\"))) (CONTENT (situation store INCEPTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN SELF)) (UNDERGOER (term record ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT FOUR TWO CHECK-8 ACT-ANSWER NAMES TWO CHECK-2 ONE CHECK-1 ISSUE QUESTION OPEN COURTEOUS EXPLANATORY ASSERTION TRAINED-KNOWLEDGE CERTAIN SITUATION MEAN UNDERGOER TERM PHRASE WALL QUOTATION MEMORY OPEN END-WALL DEFINITE END-TERM CONTENT SITUATION STORE INCEPTIVE ACTOR TERM SELF END-TERM UNDERGOER TERM RECORD END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK332",
     "native": "                                             ",
-    "natural English": "Agent 1 answers agent 2's issue question (entry 1): mean the phrase “ruter rupow” (memory open) that me store record (inceptive) (trained knowledge; certain).",
+    "natural English": "Agent 1 answers agent 2's issue question (entry 1): mean the phrase “ruter rupow” [inert; glossed “memory, open”] that me store record (inceptive) (trained knowledge; certain).",
     "transliteration": "wila nasu nadi yeso kodiwu seho nadi yagi nake yabe kanume kuwona sisa ruwok lowa wora tiruni tebilo wopi rebit bihu wodu nukiyit wubo wihi ruter rupow wugu gona wuwa boyo wopi roded besi biwo wodu muhi wuwa bihu wodu runay wuwa woko woko woye huheb"
    }
   ],

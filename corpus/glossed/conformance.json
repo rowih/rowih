@@ -539,7 +539,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INFERENCE PROBABLE (situation mean STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (UNDERGOER (quote \"rudin raniy\")) (CONTENT (situation break PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW))))) (situation interpret PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN (party 2))) (UNDERGOER (quote \"rudin raniy\")) (CONTENT (situation break PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT FOUR NINE CHECK-0 ASSERTED-POSITION ASSERTION INFERENCE PROBABLE SITUATION MEAN POLARITY.NEGATIVE UNDERGOER WALL QUOTATION RUN SERVICE END-WALL CONTENT SITUATION BREAK UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION END-SITUATION SITUATION INTERPRET ACTOR TERM PARTY TWO CHECK-2 END-TERM UNDERGOER WALL QUOTATION RUN SERVICE END-WALL CONTENT SITUATION BREAK UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK141",
     "native": "                                                    ",
-    "natural English": "Agent 1 asserts that not mean the quoted words “rudin raniy” (run service) that break the service and agent 2 interpret the quoted words “rudin raniy” (run service) that break the service (inference; probable).",
+    "natural English": "Agent 1 asserts that not mean the quoted words “rudin raniy” [inert; glossed “run, service”] that break the service and agent 2 interpret the quoted words “rudin raniy” [inert; glossed “run, service”] that break the service (inference; probable).",
     "transliteration": "wila nasu nelu yata kotepu wora tilase tomupu wopi rebit tiyuke bihu wubo wihi rudin raniy wugu boyo wopi resay bihu wodu raniy gona wuwa woko woko wopi rolab biwo wodu laku nadi yagi wuwa bihu wubo wihi rudin raniy wugu boyo wopi resay bihu wodu raniy gona wuwa woko woko woye hogem"
    }
   ],
@@ -599,7 +599,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion REPORT UNCERTAIN (SOURCE (term ASSERTED-TO-EXIST EXTERNAL UNVERIFIED NEW EXTERNAL-SOURCE)) (situation write PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST EXTERNAL UNVERIFIED NEW EXTERNAL-SOURCE)) (UNDERGOER (quote \"kanume kayoti kosiki wopi rosek biwo wodu raniy wuwa woko\")))))",
     "morpheme gloss": "WORD-COUNT THREE THREE CHECK-9 ASSERTED-POSITION ASSERTION REPORT UNCERTAIN SOURCE TERM EXTERNAL-SOURCE EXTERNAL END-TERM SITUATION WRITE ACTOR TERM EXTERNAL-SOURCE EXTERNAL END-TERM UNDERGOER WALL QUOTATION ISSUE REQUEST SPEAKERS-OWN SITUATION EXAMINE ACTOR TERM SERVICE END-TERM END-SITUATION END-WALL END-SITUATION END-ASSERTION CHK291",
     "native": "                                    ",
-    "natural English": "Agent 1 asserts that external source (external) write the quoted words “kanume kayoti kosiki wopi rosek biwo wodu raniy wuwa woko” (issue request speaker's own situation examine actor term service end term end situation) (report; uncertain; source: external source (external)).",
+    "natural English": "Agent 1 asserts that external source (external) write the quoted words “kanume kayoti kosiki wopi rosek biwo wodu raniy wuwa woko” [inert; glossed “issue, request, speaker's own, situation, examine, actor, term, service, end term, end situation”] (report; uncertain; source: external source (external)).",
     "transliteration": "wila namo namo yeru kotepu wora tukika tusido tihidi wodu sena miwi wuwa wopi ruroh biwo wodu sena miwi wuwa bihu wubo wihi kanume kayoti kosiki wopi rosek biwo wodu raniy wuwa woko wugu woko woye hiyok"
    }
   ],
@@ -10703,7 +10703,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation deprecate STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"remamumop\"))) (CONTENT (term dialect DEFINITE ASSERTED-TO-EXIST GIVEN (dialect 1))))))",
     "morpheme gloss": "WORD-COUNT TWO SIX CHECK-3 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION DEPRECATE UNDERGOER TERM WORD WALL QUOTATION SUPPORT-PROCESS END-WALL DEFINITE END-TERM CONTENT TERM DIALECT DIALECT ONE CHECK-1 DEFINITE END-TERM END-SITUATION END-ASSERTION CHK170",
     "native": "                             ",
-    "natural English": "Agent 2 asserts that deprecate the word “remamumop” that the dialect dialect 1 (observation; certain).",
+    "natural English": "Agent 2 asserts that deprecate the word “remamumop” [inert] that the dialect dialect 1 (observation; certain).",
     "transliteration": "wila nadi nebe yano kotepu wora teyuhu tebilo wopi rinud bihu wodu rator wubo wihi remamumop wugu gona wuwa boyo wodu riren yuga nake yabe gona wuwa woko woye hotoy"
    }
   ],
@@ -11940,7 +11940,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion REPORT CERTAIN (SOURCE (term ASSERTED-TO-EXIST GIVEN (party 3))) (situation write PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN (party 3))) (UNDERGOER (quote \"kotepu wora teyuhu wopi rudin wodu raniy wuwa woko woye\")))))",
     "morpheme gloss": "WORD-COUNT THREE FIVE CHECK-2 ASSERTED-POSITION ASSERTION REPORT CERTAIN SOURCE TERM PARTY THREE CHECK-3 END-TERM SITUATION WRITE ACTOR TERM PARTY THREE CHECK-3 END-TERM UNDERGOER WALL QUOTATION ASSERTED-POSITION ASSERTION OBSERVATION SITUATION RUN TERM SERVICE END-TERM END-SITUATION END-ASSERTION END-WALL END-SITUATION END-ASSERTION CHK274",
     "native": "                                      ",
-    "natural English": "Agent 1 asserts that agent 3 write the quoted words “kotepu wora teyuhu wopi rudin wodu raniy wuwa woko woye” (asserted position assertion observation situation run term service end term end situation end assertion) (report; certain; source: agent 3).",
+    "natural English": "Agent 1 asserts that agent 3 write the quoted words “kotepu wora teyuhu wopi rudin wodu raniy wuwa woko woye” [inert; glossed “asserted position, assertion, observation, situation, run, term, service, end term, end situation, end assertion”] (report; certain; source: agent 3).",
     "transliteration": "wila namo neta yagi kotepu wora tukika tebilo tihidi wodu laku namo yano wuwa wopi ruroh biwo wodu laku namo yano wuwa bihu wubo wihi kotepu wora teyuhu wopi rudin wodu raniy wuwa woko woye wugu woko woye horuh"
    }
   ],

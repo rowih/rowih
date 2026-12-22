@@ -180,7 +180,8 @@ class English:
         if k == "wall":
             if "data" in t:
                 return "data of type %s" % t["type"]
-            return "the quoted words " + self.quoted(t)
+            return "the %s words %s" % ("example" if short(t["material"]) == "example"
+                                        else "quoted", self.quoted(t))
         if k == "ref":
             return self.ref(t)
         return k
@@ -323,23 +324,27 @@ class English:
             elif k == "filler":
                 words.append("(%s %s)" % (self.lang.items[p["role"]].name, self.filler(p)))
             elif k == "wall":
-                words.append(self.quoted(p) if "data" not in p
-                             else "data of type %s" % p["type"])
+                if "data" in p:
+                    words.append("data of type %s" % p["type"])
+                else:       # no word before it says which kind the wall holds
+                    words.append(self.quoted(p, "inert example" if short(p["material"])
+                                             == "example" else "inert"))
         text = " ".join(determiners + (words or ["something"]))
         if mods:
             text += " (%s)" % ", ".join(mods)
         return text
 
-    def quoted(self, wall: dict) -> str:
-        """Quoted words in their own forms, with what each means where every one is a word
-        of the lexicon."""
-        text = "“%s”" % " ".join(wall["words"])
+    def quoted(self, wall: dict, standing: str = "inert") -> str:
+        """The words of a quotation or an example in their own forms, marked inert, with the
+        name of each where every one is a word of the lexicon. The names stand in quotation
+        marks and square brackets, since round brackets hold what the speaker states, and
+        nothing within a wall is the speaker's (specification/grammar.md#units)."""
         items = [self.lang.by_form.get(w) for w in wall["words"]]
         if items and all(items):
-            text += " (%s)" % " ".join(
+            standing += "; glossed “%s”" % ", ".join(
                 self.lang.entries[i.identifier]["key"] if i.identifier in self.lang.entries
                 else i.name or i.gloss.lower() for i in items)
-        return text
+        return "“%s” [%s]" % (" ".join(wall["words"]), standing)
 
     def spec(self, s: dict) -> str:
         k = s["kind"]

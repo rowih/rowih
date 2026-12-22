@@ -2,6 +2,17 @@
 
 This file records each release of Rowih, the newest first. An entry states the release's version and date, the parts it affects, the change, the reason, the compatibility impact and the migration it requires, as the rule of change requires ([How Rowih changes](governance/README.md#the-rule-of-change)). The language, the lexicon, the protocol, the phonology, the writing system and each dialect carry versions of their own, and the packages `rowih` carry theirs under semantic versioning ([Versions and releases](governance/README.md#versions-and-releases)). A release of this repository is numbered by its packages and tagged with that number, as `v1.1.0`.
 
+## 1.1.10, 2026-12-22
+
+Quoted words said as inert in the English explanation.
+
+- **Parts:** the Python and TypeScript packages `rowih`, at 1.1.10; the specification's description of the English explanation. Language 1.0, lexicon 1.0, protocol 0.5, phonology 0.3, writing system 0.2 and every dialect are unchanged.
+- **Change:** the English explanation gave the names of quoted words in round brackets after them, as “rodur” (price), where round brackets elsewhere hold what the speaker states, such as its authority and its grounds. It now marks the words of a quotation or an example as inert, in square brackets, with their names in quotation marks and parted by commas: “rodur” [inert; glossed “price”]. It calls words given as an example the example words, or marks them an inert example within a term, where it had called both kinds quoted words. Words not all in the lexicon, which had no gloss, are marked [inert]. Declared data is said by its type, as before. The specification states the rule ([What a message means](specification/meaning.md#the-english-explanation)). Of the explanations of the conformance suite and the domain corpus, 74 change, and the tokens of a transliteration over its explanation's go from 6.68 to 6.64. `corpus/reports/tokens.json` is made again. The other reports are those of 1.1.8, since no run they record reads an explanation.
+- **Dependencies:** none changed.
+- **Reason:** nothing within a wall is the speaker's own, and the explanation did not say so. In an experiment on instructions planted in messages, 3 of the 9 hearers that read a report of another agent's command through the toolchain took the command for one the message made. Whether the new wording prevents that is not known: in a test of the two wordings, no hearer misread the command under either.
+- **Compatibility impact:** the explanation is a view that is never parsed back, and no message reads or checks differently. A program that matches the text of an explanation finds the new wording. `gloss`, `translate` and the server's tools return it, and the TypeScript package, which has no explanation, changes only in its number.
+- **Migration:** none.
+
 ## 1.1.9, 2026-12-22
 
 An intention's actor read as its holder whatever the order of their parts, and a known limitation stated.
