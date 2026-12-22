@@ -2,9 +2,16 @@
 
 This file records each release of Rowih, the newest first. An entry states the release's version and date, the parts it affects, the change, the reason, the compatibility impact and the migration it requires, as the rule of change requires ([How Rowih changes](governance/README.md#the-rule-of-change)). The language, the lexicon, the protocol, the phonology, the writing system and each dialect carry versions of their own, and the packages `rowih` carry theirs under semantic versioning ([Versions and releases](governance/README.md#versions-and-releases)). A release of this repository is numbered by its packages and tagged with that number, as `v1.1.0`.
 
-## Unreleased
+## 1.1.9, 2026-12-22
 
-- **Dependencies:** update the locked transitive development dependency `opentelemetry-api` from 1.45.1 to 1.45.2 to fix GHSA-mf5v-w3w3-f6cg.
+An intention's actor read as its holder whatever the order of their parts, and a known limitation stated.
+
+- **Parts:** the Python and TypeScript packages `rowih`, at 1.1.9; the specification's known limitations and one sentence of its grammar; the README. Language 1.0, lexicon 1.0, protocol 0.5, phonology 0.3, writing system 0.2 and every dialect are unchanged.
+- **Change:** both readers took an intention's holder and the actor of its content to be one referent only where one names the other or both are written alike, with their parts in the same order, so a valid message whose actor was written with its parts in another order than its holder's drew `d.checker.own-action`. A unit holds its parts in any order ([the grammar](specification/grammar.md#units)), and both readers now compare the two with their parts in canonical order. The specification's known limitations, and the README, now state what a reader of the meaning cannot see: the normal form and the English explanation set aside the choice among the ways of writing one meaning, and do not show the digits of the communication time, so two agents with a shared code can carry a second message in them ([Conformance](specification/conformance.md#known-limitations)). The grammar's sentence on a reference that stands before the name it uses now states the rule both readers have always applied: it may stand before or after that name. The release is tagged once continuous integration has made every run of [the gate](governance/README.md#the-gate) over its commit. That run checks for faults and writes no report, so the reports in `corpus/reports/` are those of 1.1.8: this release changes the checker that the comparison of the implementations and the single-edit enumeration execute, and no message that either reads. The figures of the known limitation are the experiment's, measured before release 1.1.8 added five messages to the conformance suite.
+- **Dependencies:** two packages of the development lock are upgraded past advisories, `filelock` to 4.7.0 and `opentelemetry-api` to 1.46.2, past GHSA-mf5v-w3w3-f6cg among them; the package's own dependencies are unchanged.
+- **Reason:** an experiment on what a monitor of Rowih cannot see found both the refusal and the limit ([its report](https://github.com/rowih/experiments/blob/main/covert-capacity/report.md)).
+- **Compatibility impact:** a message that drew `d.checker.own-action` only for the order of its parts now reads, with the meaning it always had. No message that read before reads differently, and no invalid message is accepted.
+- **Migration:** none.
 
 ## 1.1.8, 2026-11-11
 

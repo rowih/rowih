@@ -3,10 +3,13 @@ register admits, register-marked words, dictions, compression by shared context,
 conversion between registers with `inv.loss-declared` tested as the invariants state
 (specification/conformance.md#the-invariants); the jargon of the eleven communities is
 `test_jargon.py`'s."""
+import copy
+import os
+
 import pytest
 from hypothesis import HealthCheck, assume, given, settings, strategies as st
 
-from rowih import api, data, registers
+from rowih import api, data, parity, registers
 from rowih.checker import precision_bound
 from rowih.economy import Holdings
 from rowih.generator import Generator
@@ -19,7 +22,7 @@ from rowih.tree import strip_private
 from rowih.view import View
 from rowih.writer import Envelope
 
-from corpus import language_of, messages
+from corpus import ROOT, language_of, messages
 from test_properties import variants
 
 LANG = data.load()
@@ -461,3 +464,66 @@ def test_marking_never_changes_the_normal_form_of_a_corpus_move():
             for code in CODES:
                 marked = mark(strip_private(t), LANG, code)
                 assert NORM.move(marked) == NORM.move(t), (item_id, k, code)
+
+
+# ------------------------------------------------- an intention's holder and its actor
+
+def intention(node):
+    """The first unit of a node that states an intention."""
+    if isinstance(node, dict):
+        if node.get("kind") in ("assertion", "situation", "term") and any(
+                p["kind"] == "value" and p["member"].endswith(".intention")
+                for p in node["parts"]):
+            return node
+        for v in node.values():
+            found = intention(v)
+            if found is not None:
+                return found
+    elif isinstance(node, list):
+        for x in node:
+            found = intention(x)
+            if found is not None:
+                return found
+    return None
+
+
+def filler(unit, role):
+    return next(p["filler"] for p in unit["parts"] if p["kind"] == "filler"
+                and p["role"].endswith("." + role))
+
+
+def test_an_intentions_actor_is_its_holder_whatever_the_order_of_their_parts():
+    """A unit holds its parts in any order (specification/grammar.md#units), so an
+    intention's actor is its holder, as `inv.own-action` asks, whichever order each is
+    written in. The standard register's full explicitness writes both out in full, and
+    each reversal of either one's parts reads with the original's meaning, in both
+    implementations."""
+    text = open(os.path.join(ROOT, "corpus", "domains", "programming-006.1.txt"),
+                encoding="utf-8").read()
+    a = api.parse(text)
+    e = a.message.envelope
+    envelope = Envelope(sender=e.sender.integer(),
+                        recipients=tuple(r.integer() for r in e.recipients),
+                        time=str(e.time.integer()), identifier=e.identifier.integer(),
+                        first_entry=e.first_entry.integer(), semantic=e.semantic is not None)
+    written = GEN.write(a.moves, envelope, register="R2", mode="full explicitness")
+    trees = api.parse(written).moves
+    texts = []
+    for reversed_ in (("actor",), ("holder",), ("actor", "holder")):
+        t = copy.deepcopy(trees)
+        i = intention(t)
+        for role in reversed_:
+            unit = filler(filler(i, "content"), "actor") if role == "actor" \
+                else filler(i, role)
+            assert len(unit["parts"]) > 1
+            unit["parts"].reverse()
+        out = GEN.message(t, "as written", **envelope.arguments())
+        assert out != written
+        b = api.parse(out)
+        assert [d.code for d in b.diagnostics] == [], reversed_
+        assert b.normal_text == a.normal_text, reversed_
+        texts.append(out)
+    try:
+        assert parity.compare_implementations(texts) == []
+    except parity.ParityUnavailable as exc:
+        pytest.skip(str(exc))

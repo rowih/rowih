@@ -394,7 +394,7 @@ class Checker:
             return bool(subs) and all(self.actions_of(x, holder) for x in subs)
         actors = [p["filler"] for p in parts if p["kind"] == "filler"
                   and short(p["role"]) == "actor"]
-        return bool(actors) and same_referent(actors[0], holder)
+        return bool(actors) and same_referent(actors[0], holder, self.normaliser())
 
     # ------------------------------------------------------------ times
     def spec(self, s: dict, node):
@@ -472,9 +472,11 @@ def fixed_bounds(q: dict) -> bool:
     return short(q.get("comparator")) in ("exactly", "at-least", "at-most")
 
 
-def same_referent(a: dict, b: dict) -> bool:
-    """Two fillers denote the same referent when one stands for the other's name or
-    both are the same term written alike."""
+def same_referent(a: dict, b: dict, normaliser) -> bool:
+    """Two fillers denote the same referent when one stands for the other's name, or both
+    are the same term once each is written with its parts in canonical order: a unit holds
+    its parts in any order (specification/grammar.md#units), so the order in which they
+    are written is no part of the referent a term denotes."""
     from .normal import name_free_key
     if a.get("kind") == "same" and b.get("name") == a.get("name"):
         return True
@@ -482,4 +484,6 @@ def same_referent(a: dict, b: dict) -> bool:
         return True
     if a.get("kind") == "same" and b.get("kind") == "same":
         return a["name"] == b["name"]
-    return name_free_key(a, {}) == name_free_key(b, {})
+    spell = normaliser.spell
+    return name_free_key(normaliser.canonical(a), {}, spell) == \
+        name_free_key(normaliser.canonical(b), {}, spell)

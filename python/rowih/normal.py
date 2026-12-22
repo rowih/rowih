@@ -314,6 +314,24 @@ class Normaliser:
         visit(t)
         return changed
 
+    def canonical(self, node):
+        """A copy of a node with every list of siblings in canonical order, the deepest
+        first, and no default supplied. A unit holds its parts in any order
+        (specification/grammar.md#units), so two terms that differ only in the order their
+        parts are written in have one canonical copy. A SAME stands for its name's number,
+        as the name-free key writes it without the named units, so one pass settles every
+        list: a sibling's key reads only what lies beneath it."""
+        if isinstance(node, list):
+            return [self.canonical(x) for x in node]
+        if not isinstance(node, dict):
+            return node
+        out = {k: self.canonical(v) for k, v in node.items()}
+        for key in ("parts", "constituents", "readings"):
+            if isinstance(out.get(key), list):
+                out[key] = sorted(out[key], key=lambda p: (
+                    self.rank(p), name_free_key(p, {}, self.spell)))
+        return out
+
     # ------------------------------------------------------------ names
     def renumber(self, t: dict):
         """Number the shared nodes in the order the normal form's traversal reaches them."""

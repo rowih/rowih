@@ -454,7 +454,7 @@ export class Checker {
     }
     const actors = parts.filter((p) => p.kind === "filler" && pyShort(p.role) === "actor")
       .map((p) => p.filler as Tree);
-    return actors.length > 0 && sameReferent(actors[0], holder, this.spell);
+    return actors.length > 0 && sameReferent(actors[0], holder, this.normaliser());
   }
 
   // ------------------------------------------------------------ times
@@ -529,11 +529,15 @@ export function fixedBounds(q: Tree): boolean {
   return c === "exactly" || c === "at-least" || c === "at-most";
 }
 
-/** Two fillers denote the same referent when one stands for the other's name or both
- * are the same term written alike. */
-export function sameReferent(a: Tree, b: Tree, spell: Spell): boolean {
+/** Two fillers denote the same referent when one stands for the other's name, or both
+ * are the same term once each is written with its parts in canonical order: a unit holds
+ * its parts in any order (specification/grammar.md#units), so the order in which they are
+ * written is no part of the referent a term denotes. */
+export function sameReferent(a: Tree, b: Tree, normaliser: Normaliser): boolean {
   if (get(a, "kind") === "same" && get(b, "name") === get(a, "name")) return true;
   if (get(b, "kind") === "same" && get(a, "name") === get(b, "name")) return true;
   if (get(a, "kind") === "same" && get(b, "kind") === "same") return a.name === b.name;
-  return nameFreeKey(a, new Map(), spell) === nameFreeKey(b, new Map(), spell);
+  const spell = normaliser.spell;
+  return nameFreeKey(normaliser.canonical(a) as Tree, new Map(), spell) ===
+    nameFreeKey(normaliser.canonical(b) as Tree, new Map(), spell);
 }

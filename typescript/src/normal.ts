@@ -2,6 +2,9 @@
 // value stated on every unit that bears it, the siblings of every unit in canonical
 // order, and the shared nodes numbered in the normal form's traversal. Normalisation
 // reads the move, the grammar and the lexicon release, and nothing any participant holds.
+// Longer than 500 lines only by TypeScript's spelling of the canonical `normal.py`, which
+// is shorter, and by helpers for what Python supplies: the order of tuples, `rsplit` and
+// `isinstance`.
 
 import { type Language } from "./data.ts";
 import * as dialects from "./dialects.ts";
@@ -340,6 +343,29 @@ export class Normaliser {
     };
     visit(t);
     return changed;
+  }
+
+  /** A copy of a node with every list of siblings in canonical order, the deepest first,
+   * and no default supplied. A unit holds its parts in any order
+   * (specification/grammar.md#units), so two terms that differ only in the order their
+   * parts are written in have one canonical copy. A SAME stands for its name's number, as
+   * the name-free key writes it without the named units, so one pass settles every list:
+   * a sibling's key reads only what lies beneath it. */
+  canonical(node: unknown): unknown {
+    if (Array.isArray(node)) return node.map((x) => this.canonical(x));
+    if (!isObject(node)) return node;
+    const out: Tree = {};
+    for (const [k, v] of Object.entries(node)) out[k] = this.canonical(v);
+    for (const key of SIBLING_KEYS) {
+      const list = out[key];
+      if (Array.isArray(list)) {
+        const keyed = list.map((p: Tree) => ({ p, rank: this.rank(p),
+          key: nameFreeKey(p, new Map(), this.spell) }));
+        keyed.sort((a, b) => compareRanks(a.rank, b.rank) || compareCodePoints(a.key, b.key));
+        out[key] = keyed.map((x) => x.p);
+      }
+    }
+    return out;
   }
 
   // ------------------------------------------------------------ names

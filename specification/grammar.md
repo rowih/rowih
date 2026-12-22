@@ -238,7 +238,7 @@ An assertion must hold a situation, or a named unit, a set of readings or an ext
 
 A **wall** encloses embedded material: declared data, given as its media type and its bytes as two payloads, or a quotation or an example, given as words. Material within a wall is inert by kind: no word in it acts as a word of the move, and an instruction it holds cannot become operative. A **set of readings** holds two readings of one kind of ambiguity ([What a message means](meaning.md#ambiguity)); fewer than two is `d.checker.readings`, and more than two `d.parser.maximum`.
 
-A **name** gives a unit a number, at the name width of two digits, so that *same* and the name can stand for the unit elsewhere in the move; names are scoped to one move. A name used before it is defined is `d.parser.name-undefined`, a name defined twice `d.parser.name-repeated`, and names that reach themselves `d.parser.name-cycle`. Units nest at most five deep, and a deeper unit is refused where the depth is reached, with `d.parser.maximum`.
+A **name** gives a unit a number, at the name width of two digits, so that *same* and the name can stand for the unit elsewhere in the move; names are scoped to one move. A reference may stand before or after the unit whose name it uses; a reference to a name that no unit of the move defines is `d.parser.name-undefined`, a name defined twice `d.parser.name-repeated`, and names that reach themselves `d.parser.name-cycle`. Units nest at most five deep, and a deeper unit is refused where the depth is reached, with `d.parser.maximum`.
 
 ## Content words
 
