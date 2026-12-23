@@ -410,7 +410,7 @@ Measured over 387 messages, 35,588 words and 409 moves, by 13 tokenizers.
 | tokens a word, transliteration | 2.16 | 1.91 to 2.27 |
 | tokens a move, transliteration, its envelope's share included | 187.87 | 165.92 to 197.34 |
 | tokens of the native digital form over the transliteration's | 5.85 | 5.64 to 6.58 |
-| tokens of the transliteration over the English explanation's | 6.64 | 5.85 to 7.03 |
+| tokens of the transliteration over the English explanation's | 6.46 | 5.70 to 6.82 |
 <!-- end generated -->
 
 The English explanation the comparison is made against keeps none of the language's checks, counts or envelope and states only part of what a message leaves implicit, so the ratio bounds what the language's explicitness costs and does not compare equivalent texts. Language models should exchange the transliteration, since the native digital form costs about six times as many tokens. Whether the language costs fewer tokens than English carrying equivalent checks, or saves tokens elsewhere, in recovering from an injection or in repairing a lost message, has not been measured.

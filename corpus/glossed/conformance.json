@@ -351,7 +351,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION PROBABLE (readings CREATIVE (situation confine STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term service DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW))) (situation confine STATIVE AT-ISSUE AFFIRMATIVE ACTUAL METAPHOR (ACTOR (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation capable STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (CONTENT (situation use PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (INSTRUMENT (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW))))))))))",
     "morpheme gloss": "WORD-COUNT SIX ONE CHECK-8 ASSERTED-POSITION PLAYFUL ASSERTION OBSERVATION PROBABLE READINGS CREATIVE SITUATION CONFINE ACTOR TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION SITUATION CONFINE METAPHOR ACTOR TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM TARGET-CONTENT SITUATION CAPABLE POLARITY.NEGATIVE HOLDER TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM CONTENT SITUATION USE ACTOR TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM INSTRUMENT TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-READINGS END-ASSERTION CHK11",
     "native": "                                                                ",
-    "natural English": "Agent 1 asserts that either the service confine the ‹runayirosek› or the service confine the ‹runayirosek› (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek›) (metaphor) (creative ambiguity) (observation; probable).",
+    "natural English": "Agent 1 asserts that either the service confine the ‹runayirosek› (record + examine) or the service confine the ‹runayirosek› (record + examine) (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (record + examine)) (metaphor) (creative ambiguity) (observation; probable).",
     "transliteration": "wila nebe nake yeso kotepu lobo wora teyuhu tomupu wuhe soto wopi riwiy biwo wodu raniy gona wuwa bihu wodu runayirosek gona wuwa woko wopi riwiy suye biwo wodu raniy gona wuwa bihu wodu runayirosek gona wuwa wana wopi riwop tiyuke bori wodu sama sewi wuwa boyo wopi rinar biwo wodu sama sewi wuwa bose wodu runayirosek gona wuwa woko woko woko wuti woye hakes"
    }
   ],
@@ -446,7 +446,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION PROBABLE (situation confine STATIVE AT-ISSUE AFFIRMATIVE ACTUAL METAPHOR (ACTOR (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation capable STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (CONTENT (situation use PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (INSTRUMENT (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))))",
     "morpheme gloss": "WORD-COUNT FOUR FIVE CHECK-3 ASSERTED-POSITION EXPLANATORY ASSERTION OBSERVATION PROBABLE SITUATION CONFINE METAPHOR ACTOR TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM TARGET-CONTENT SITUATION CAPABLE POLARITY.NEGATIVE HOLDER TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM CONTENT SITUATION USE ACTOR TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM INSTRUMENT TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-ASSERTION CHK168",
     "native": "                                                ",
-    "natural English": "Agent 1 asserts that the service confine the ‹runayirosek› (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek›) (metaphor) (observation; probable).",
+    "natural English": "Agent 1 asserts that the service confine the ‹runayirosek› (record + examine) (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (record + examine)) (metaphor) (observation; probable).",
     "transliteration": "wila nasu neta yano kotepu lowa wora teyuhu tomupu wopi riwiy suye biwo wodu raniy gona wuwa bihu wodu runayirosek gona wuwa wana wopi riwop tiyuke bori wodu sama sewi wuwa boyo wopi rinar biwo wodu sama sewi wuwa bose wodu runayirosek gona wuwa woko woko woko woye hosun"
    }
   ],
@@ -509,7 +509,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION PROBABLE (situation capable STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (CONTENT (situation use PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (INSTRUMENT (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT TWO NINE CHECK-9 ASSERTED-POSITION ASSERTION OBSERVATION PROBABLE SITUATION CAPABLE POLARITY.NEGATIVE HOLDER TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM CONTENT SITUATION USE ACTOR TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM INSTRUMENT TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK208",
     "native": "                                ",
-    "natural English": "Agent 1 asserts that inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (observation; probable).",
+    "natural English": "Agent 1 asserts that inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (record + examine) (observation; probable).",
     "transliteration": "wila nadi nelu yeru kotepu wora teyuhu tomupu wopi riwop tiyuke bori wodu sama sewi wuwa boyo wopi rinar biwo wodu sama sewi wuwa bose wodu runayirosek gona wuwa woko woko woye hures"
    }
   ],
@@ -6205,7 +6205,7 @@
     "literal semantic form": "(move SETTING DEFINITION SPEAKERS-OWN (term (unknown \"robogaheh\") ASSERTED-TO-EXIST NEW) (term (data \"text/prs.rowih\" \"rapeb\")))",
     "morpheme gloss": "WORD-COUNT ONE EIGHT CHECK-6 ACT-DEFINITION SPEAKERS-OWN TERM WALL DECLARED-DATA ONE FOUR CHECK-9 PAYLOAD FIVE CHECK-5 PAYLOAD END-WALL END-TERM TERM DETECT-AGENT END-TERM CHK41",
     "native": "            xq5z532   jqxzc      ",
-    "natural English": "Agent 2 declares that ‹robogaheh›; data of type text/prs.rowih (authority: speaker's own) [operative].",
+    "natural English": "Agent 2 declares that ‹robogaheh› (detect + the one that does it); data of type text/prs.rowih (authority: speaker's own) [operative].",
     "transliteration": "wila nake neno yede kotage kosiki wodu wubo wito nake nasu yeru orsxq5bpobzhgltsn53ws2a neta yeka ojqxazlc wugu wuwa wodu robogaheh wuwa hebar"
    }
   ],
@@ -6612,7 +6612,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation (unknown \"rohulasey\") PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"robogaheh\") DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE FOUR CHECK-9 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION FILE-VERBALISATION ACTOR TERM DETECT-AGENT DEFINITE END-TERM END-SITUATION END-ASSERTION CHK298",
     "native": "                 ",
-    "natural English": "Agent 1 asserts that the ‹robogaheh› ‹rohulasey› (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹robogaheh› (detect + the one that does it) ‹rohulasey› (file + to act by it) (observation; certain).",
     "transliteration": "wila nake nasu yeru kotepu wora teyuhu tebilo wopi rohulasey biwo wodu robogaheh gona wuwa woko woye hokew"
    },
    {
@@ -6634,7 +6634,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation (unknown \"renihuyik\") STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term (unknown \"ruterirunay\") DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE FOUR CHECK-9 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION WATER-ADJECTIVISATION UNDERGOER TERM MEMORY-LINK-RECORD DEFINITE END-TERM END-SITUATION END-ASSERTION CHK306",
     "native": "                 ",
-    "natural English": "Agent 1 asserts that ‹renihuyik› the ‹ruterirunay› (observation; certain).",
+    "natural English": "Agent 1 asserts that ‹renihuyik› (water + of that kind) the ‹ruterirunay› (memory + record) (observation; certain).",
     "transliteration": "wila nake nasu yeru kotepu wora teyuhu tebilo wopi renihuyik bihu wodu ruterirunay gona wuwa woko woye hiwan"
    },
    {
@@ -6656,7 +6656,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INFERENCE PROBABLE (situation support STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"rosekumop\") DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (situation (unknown \"rumubiruter\") PROGRESSIVE AT-ISSUE AFFIRMATIVE ACTUAL)))))",
     "morpheme gloss": "WORD-COUNT ONE EIGHT CHECK-6 ASSERTED-POSITION ASSERTION INFERENCE PROBABLE SITUATION SUPPORT ACTOR TERM EXAMINE-PROCESS DEFINITE END-TERM CONTENT SITUATION BURN-LINK-MEMORY END-SITUATION END-SITUATION END-ASSERTION CHK10",
     "native": "                     ",
-    "natural English": "Agent 1 asserts that the ‹rosekumop› support that ‹rumubiruter› (inference; probable).",
+    "natural English": "Agent 1 asserts that the ‹rosekumop› (examine + process) support that ‹rumubiruter› (burn + memory) (inference; probable).",
     "transliteration": "wila nake neno yede kotepu wora tilase tomupu wopi remam biwo wodu rosekumop gona wuwa boyo wopi rumubiruter woko woko woye hakam"
    }
   ],
@@ -6755,7 +6755,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INFERENCE PROBABLE (situation cause STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"rabokarur\") ASSERTED-TO-EXIST NEW)) (CONTENT (term (unknown \"raniyusap\") ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE SEVEN CHECK-4 ASSERTED-POSITION ASSERTION INFERENCE PROBABLE SITUATION CAUSE ACTOR TERM QUIET-PROPERTY END-TERM CONTENT TERM SERVICE-ABSTRACTION END-TERM END-SITUATION END-ASSERTION CHK190",
     "native": "                    ",
-    "natural English": "Agent 1 asserts that ‹rabokarur› cause that ‹raniyusap› (inference; probable).",
+    "natural English": "Agent 1 asserts that ‹rabokarur› (quiet + property) cause that ‹raniyusap› (service + abstraction) (inference; probable).",
     "transliteration": "wila nake negi yalu kotepu wora tilase tomupu wopi rigis biwo wodu rabokarur wuwa boyo wodu raniyusap wuwa woko woye huhat"
    },
    {
@@ -6799,7 +6799,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INTROSPECTION CERTAIN (situation BASIS.UNSTATED STRENGTH.UNSTATED BELIEF STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN SELF)) (CONTENT (term (unknown \"rudinekoh\") ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE SEVEN CHECK-4 ASSERTED-POSITION ASSERTION INTROSPECTION CERTAIN SITUATION BELIEF HOLDER TERM SELF END-TERM CONTENT TERM RUN-NOMINALISATION END-TERM END-SITUATION END-ASSERTION CHK282",
     "native": "                    ",
-    "natural English": "Agent 1 asserts that me belief that ‹rudinekoh› (introspection; certain).",
+    "natural English": "Agent 1 asserts that me belief that ‹rudinekoh› (run + that it holds) (introspection; certain).",
     "transliteration": "wila nake negi yalu kotepu wora tadowe tebilo wopi paka bori wodu muhi wuwa boyo wodu rudinekoh wuwa woko woye hiror"
    }
   ],
@@ -7535,7 +7535,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation (unknown \"resayiraniy\") PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (EVENT-TIME 2 MINUTE AGO))))",
     "morpheme gloss": "WORD-COUNT ONE FOUR CHECK-9 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION BREAK-LINK-SERVICE EVENT-TIME TWO CHECK-2 MINUTE AGO END-SITUATION END-ASSERTION CHK88",
     "native": "                 ",
-    "natural English": "Agent 1 asserts that ‹resayiraniy› (event time 2 minute ago) (observation; certain).",
+    "natural English": "Agent 1 asserts that ‹resayiraniy› (break + service) (event time 2 minute ago) (observation; certain).",
     "transliteration": "wila nake nasu yeru kotepu wora teyuhu tebilo wopi resayiraniy dugewi nadi yagi deguna dadoka woko woye hibaw"
    }
   ],
@@ -7612,7 +7612,7 @@
     "literal semantic form": "(move ISSUE REQUEST SPEAKERS-OWN (situation (unknown \"rigisirudin\") EXECUTION-PHASE.UNSTATED STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN (party 2)))))",
     "morpheme gloss": "WORD-COUNT ONE TWO CHECK-5 ACT-REQUEST SPEAKERS-OWN SITUATION CAUSE-LINK-RUN ACTOR TERM PARTY TWO CHECK-2 END-TERM END-SITUATION CHK135",
     "native": "               ",
-    "natural English": "Agent 1 requests that agent 2 ‹rigisirudin› (authority: speaker's own) [pending].",
+    "natural English": "Agent 1 requests that agent 2 ‹rigisirudin› (cause + run) (authority: speaker's own) [pending].",
     "transliteration": "wila nake nadi yeka kiyetu kosiki wopi rigisirudin biwo wodu laku nadi yagi wuwa woko hobod"
    }
   ],
@@ -7705,7 +7705,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion REPORT CERTAIN (SOURCE (term (unknown \"robogawen\") DEFINITE ASSERTED-TO-EXIST NEW)) (situation detect PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"robogawen\") DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term fault INDEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT TWO FOUR CHECK-10 ASSERTED-POSITION ASSERTION REPORT CERTAIN SOURCE TERM DETECT-INSTRUMENT DEFINITE END-TERM SITUATION DETECT ACTOR TERM DETECT-INSTRUMENT DEFINITE END-TERM UNDERGOER TERM FAULT INDEFINITE END-TERM END-SITUATION END-ASSERTION CHK144",
     "native": "                           ",
-    "natural English": "Agent 2 asserts that the ‹robogawen› detect a fault (report; certain; source: the ‹robogawen›).",
+    "natural English": "Agent 2 asserts that the ‹robogawen› (detect + instrument) detect a fault (report; certain; source: the ‹robogawen› (detect + instrument)).",
     "transliteration": "wila nadi nasu yiba kotepu wora tukika tebilo tihidi wodu robogawen gona wuwa wopi robog biwo wodu robogawen gona wuwa bihu wodu repur gole wuwa woko woye hoguy"
    }
   ],
@@ -7773,7 +7773,7 @@
     "literal semantic form": "(move ISSUE REQUEST SPEAKERS-OWN (situation (unknown \"rubomirunay\") EXECUTION-PHASE.UNSTATED PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN (party 1)))))",
     "morpheme gloss": "WORD-COUNT ONE TWO CHECK-5 ACT-REQUEST SPEAKERS-OWN SITUATION FIND-LINK-RECORD ACTOR TERM PARTY ONE CHECK-1 END-TERM END-SITUATION CHK116",
     "native": "               ",
-    "natural English": "Agent 2 requests that agent 1 ‹rubomirunay› (authority: speaker's own) [pending].",
+    "natural English": "Agent 2 requests that agent 1 ‹rubomirunay› (find + record) (authority: speaker's own) [pending].",
     "transliteration": "wila nake nadi yeka kiyetu kosiki wopi rubomirunay biwo wodu laku nake yabe wuwa woko hipak"
    }
   ],
@@ -8374,7 +8374,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INFERENCE PROBABLE (situation analogous STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (situation cause STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (situation break PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term network DEFINITE ASSERTED-TO-EXIST NEW)))) (CONTENT (situation run PROGRESSIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)))))) (CONTENT (situation cause STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (situation break PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)))) (CONTENT (situation run PROGRESSIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))))",
     "morpheme gloss": "WORD-COUNT FIVE FIVE CHECK-4 ASSERTED-POSITION ASSERTION INFERENCE PROBABLE SITUATION ANALOGOUS UNDERGOER SITUATION CAUSE ACTOR SITUATION BREAK UNDERGOER TERM NETWORK DEFINITE END-TERM END-SITUATION CONTENT SITUATION RUN POLARITY.NEGATIVE UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION END-SITUATION CONTENT SITUATION CAUSE ACTOR SITUATION BREAK UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION CONTENT SITUATION RUN POLARITY.NEGATIVE UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-ASSERTION CHK203",
     "native": "                                                          ",
-    "natural English": "Agent 1 asserts that analogous break the network cause that not run the service that break the service cause that not run the ‹runayirosek› (inference; probable).",
+    "natural English": "Agent 1 asserts that analogous break the network cause that not run the service that break the service cause that not run the ‹runayirosek› (record + examine) (inference; probable).",
     "transliteration": "wila neta neta yalu kotepu wora tilase tomupu wopi relat bihu wopi rigis biwo wopi resay bihu wodu rewoh gona wuwa woko boyo wopi rudin tiyuke bihu wodu raniy gona wuwa woko woko boyo wopi rigis biwo wopi resay bihu wodu raniy gona wuwa woko boyo wopi rudin tiyuke bihu wodu runayirosek gona wuwa woko woko woko woye humuk"
    }
   ],
@@ -8589,7 +8589,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION PROBABLE (situation confine STATIVE AT-ISSUE AFFIRMATIVE ACTUAL METAPHOR (ACTOR (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation capable STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (CONTENT (situation use PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (INSTRUMENT (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))))",
     "morpheme gloss": "WORD-COUNT FOUR FIVE CHECK-3 ASSERTED-POSITION EXPLANATORY ASSERTION OBSERVATION PROBABLE SITUATION CONFINE METAPHOR ACTOR TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM TARGET-CONTENT SITUATION CAPABLE POLARITY.NEGATIVE HOLDER TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM CONTENT SITUATION USE ACTOR TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM INSTRUMENT TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-ASSERTION CHK168",
     "native": "                                                ",
-    "natural English": "Agent 1 asserts that the service confine the ‹runayirosek› (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek›) (metaphor) (observation; probable).",
+    "natural English": "Agent 1 asserts that the service confine the ‹runayirosek› (record + examine) (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (record + examine)) (metaphor) (observation; probable).",
     "transliteration": "wila nasu neta yano kotepu lowa wora teyuhu tomupu wopi riwiy suye biwo wodu raniy gona wuwa bihu wodu runayirosek gona wuwa wana wopi riwop tiyuke bori wodu sama sewi wuwa boyo wopi rinar biwo wodu sama sewi wuwa bose wodu runayirosek gona wuwa woko woko woko woye hosun"
    }
   ],
@@ -8706,7 +8706,7 @@
     "literal semantic form": "(move ASSERTED-POSITION NONE (names 1 1 ASSERTED-POSITION EXPECTED-STATUS-OF-AN-ENTRY.IN-FORCE) elaborates (assertion INTROSPECTION CERTAIN SAME-SOURCE (situation AT-ISSUE AFFIRMATIVE ACTUAL CONJUNCTION (CONTENT (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (term (unknown \"riwiyaheh\") MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)))) (CONTENT (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (term (unknown \"riwiyudim\") MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)))))))",
     "morpheme gloss": "WORD-COUNT FOUR SIX CHECK-5 ASSERTED-POSITION NONE NAMES ONE CHECK-1 ONE CHECK-1 ASSERTED-POSITION EXPECTED-STATUS-OF-AN-ENTRY.IN-FORCE ELABORATES ASSERTION INTROSPECTION CERTAIN SITUATION CONJUNCTION CONTENT SITUATION CORRESPOND UNDERGOER TERM SERVICE DEFINITE END-TERM CONTENT TERM CONFINE-AGENT MENTIONED-WITHOUT-EXISTENCE-ASSERTED END-TERM END-SITUATION CONTENT SITUATION CORRESPOND UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM CONTENT TERM CONFINE-UNDERGOER MENTIONED-WITHOUT-EXISTENCE-ASSERTED END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK335",
     "native": "                                                 ",
-    "natural English": "Agent 1 asserts its own asserted position (entry 1): correspond the service that ‹riwiyaheh› (mentioned without existence asserted) conjunction correspond the ‹runayirosek› that ‹riwiyudim› (mentioned without existence asserted) (introspection; certain) (relation: elaborates).",
+    "natural English": "Agent 1 asserts its own asserted position (entry 1): correspond the service that ‹riwiyaheh› (confine + the one that does it) (mentioned without existence asserted) conjunction correspond the ‹runayirosek› (record + examine) that ‹riwiyudim› (confine + the one it happens to) (mentioned without existence asserted) (introspection; certain) (relation: elaborates).",
     "transliteration": "wila nasu nebe yeka kotepu kitapi seho nake yabe nake yabe kotepu sire romuk wora tadowe tebilo wopi gewo boyo wopi ripol bihu wodu raniy gona wuwa boyo wodu riwiyaheh mahu wuwa woko boyo wopi ripol bihu wodu runayirosek gona wuwa boyo wodu riwiyudim mahu wuwa woko woko woye heyal"
    }
   ],
@@ -8801,7 +8801,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION PROBABLE (situation confine STATIVE AT-ISSUE AFFIRMATIVE ACTUAL METAPHOR (ACTOR (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation capable STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (CONTENT (situation use PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (INSTRUMENT (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))))",
     "morpheme gloss": "WORD-COUNT FOUR FIVE CHECK-3 ASSERTED-POSITION EXPLANATORY ASSERTION OBSERVATION PROBABLE SITUATION CONFINE METAPHOR ACTOR TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM TARGET-CONTENT SITUATION CAPABLE POLARITY.NEGATIVE HOLDER TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM CONTENT SITUATION USE ACTOR TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM INSTRUMENT TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-ASSERTION CHK168",
     "native": "                                                ",
-    "natural English": "Agent 1 asserts that the service confine the ‹runayirosek› (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek›) (metaphor) (observation; probable).",
+    "natural English": "Agent 1 asserts that the service confine the ‹runayirosek› (record + examine) (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (record + examine)) (metaphor) (observation; probable).",
     "transliteration": "wila nasu neta yano kotepu lowa wora teyuhu tomupu wopi riwiy suye biwo wodu raniy gona wuwa bihu wodu runayirosek gona wuwa wana wopi riwop tiyuke bori wodu sama sewi wuwa boyo wopi rinar biwo wodu sama sewi wuwa bose wodu runayirosek gona wuwa woko woko woko woye hosun"
    }
   ],
@@ -8894,7 +8894,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation cause STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (situation run PROGRESSIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)))) (CONTENT (situation possess STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)) (HOLDER (term service DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT THREE THREE CHECK-9 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION CAUSE ACTOR SITUATION RUN POLARITY.NEGATIVE UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION CONTENT SITUATION POSSESS HOLDER TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK167",
     "native": "                                    ",
-    "natural English": "Agent 1 asserts that not run the service cause that the service possess the ‹runayirosek› (observation; certain).",
+    "natural English": "Agent 1 asserts that not run the service cause that the service possess the ‹runayirosek› (record + examine) (observation; certain).",
     "transliteration": "wila namo namo yeru kotepu wora teyuhu tebilo wopi rigis biwo wopi rudin tiyuke bihu wodu raniy gona wuwa woko boyo wopi radah bori wodu raniy gona wuwa bihu wodu runayirosek gona wuwa woko woko woye hosog"
    }
   ],
@@ -8989,7 +8989,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation cause STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (situation run PROGRESSIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)))) (CONTENT (situation possess STATIVE AT-ISSUE AFFIRMATIVE ACTUAL METAPHOR (UNDERGOER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (HOLDER (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation shut PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))))",
     "morpheme gloss": "WORD-COUNT FOUR FOUR CHECK-1 ASSERTED-POSITION EXPLANATORY ASSERTION OBSERVATION CERTAIN SITUATION CAUSE ACTOR SITUATION RUN POLARITY.NEGATIVE UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION CONTENT SITUATION POSSESS METAPHOR HOLDER TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM TARGET-CONTENT SITUATION SHUT UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-ASSERTION CHK86",
     "native": "                                               ",
-    "natural English": "Agent 1 asserts that not run the service cause that the service possess the ‹runayirosek› (target-content: shut the ‹runayirosek›) (metaphor) (observation; certain).",
+    "natural English": "Agent 1 asserts that not run the service cause that the service possess the ‹runayirosek› (record + examine) (target-content: shut the ‹runayirosek› (record + examine)) (metaphor) (observation; certain).",
     "transliteration": "wila nasu nasu yabe kotepu lowa wora teyuhu tebilo wopi rigis biwo wopi rudin tiyuke bihu wodu raniy gona wuwa woko boyo wopi radah suye bori wodu raniy gona wuwa bihu wodu runayirosek gona wuwa wana wopi rimel bihu wodu runayirosek gona wuwa woko woko woko woye heyot"
    }
   ],
@@ -9116,7 +9116,7 @@
     "literal semantic form": "(move ISSUE REQUEST SPEAKERS-OWN (situation open AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN (party 2))) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)) (CONDITION (situation confine STATIVE AT-ISSUE AFFIRMATIVE ACTUAL METAPHOR (ACTOR (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation capable STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (CONTENT (situation use PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (INSTRUMENT (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW))))))))))",
     "morpheme gloss": "WORD-COUNT FIVE EIGHT CHECK-10 ISSUE REQUEST SPEAKERS-OWN EXPLANATORY SITUATION OPEN ACTOR TERM PARTY TWO CHECK-2 END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM CONDITION SITUATION CONFINE METAPHOR ACTOR TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM TARGET-CONTENT SITUATION CAPABLE POLARITY.NEGATIVE HOLDER TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM CONTENT SITUATION USE ACTOR TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM INSTRUMENT TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-SITUATION CHK264",
     "native": "                                                             ",
-    "natural English": "Agent 1 requests that agent 2 open the ‹runayirosek› if the service confine the ‹runayirosek› (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek›) (metaphor) (authority: speaker's own) [pending].",
+    "natural English": "Agent 1 requests that agent 2 open the ‹runayirosek› (record + examine) if the service confine the ‹runayirosek› (record + examine) (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (record + examine)) (metaphor) (authority: speaker's own) [pending].",
     "transliteration": "wila neta neno yiba kanume kayoti kosiki lowa wopi rupow biwo wodu laku nadi yagi wuwa bihu wodu runayirosek gona wuwa gise wopi riwiy suye biwo wodu raniy gona wuwa bihu wodu runayirosek gona wuwa wana wopi riwop tiyuke bori wodu sama sewi wuwa boyo wopi rinar biwo wodu sama sewi wuwa bose wodu runayirosek gona wuwa woko woko woko woko holed"
    }
   ],
@@ -9241,7 +9241,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION PROBABLE (situation possess STATIVE AT-ISSUE AFFIRMATIVE ACTUAL HYPERBOLE (UNDERGOER (term fault MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW (q EXACTLY 1000000))) (HOLDER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation possess STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term fault ASSERTED-TO-EXIST NEW (q AT-LEAST 10))) (HOLDER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT FOUR SIX CHECK-5 ASSERTED-POSITION PLAYFUL ASSERTION OBSERVATION PROBABLE SITUATION POSSESS HYPERBOLE HOLDER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM UNDERGOER TERM FAULT EXACTLY ONE ZERO ZERO ZERO ZERO ZERO ZERO CHECK-1 END-TERM TARGET-CONTENT SITUATION POSSESS HOLDER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM UNDERGOER TERM FAULT AT-LEAST ONE ZERO CHECK-1 END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK183",
     "native": "                                                 ",
-    "natural English": "Agent 1 asserts that the ‹runayirosek› possess fault exactly 1000000 (target-content: the ‹runayirosek› possess fault at least 10) (hyperbole) (observation; probable).",
+    "natural English": "Agent 1 asserts that the ‹runayirosek› (record + examine) possess fault exactly 1000000 (target-content: the ‹runayirosek› (record + examine) possess fault at least 10) (hyperbole) (observation; probable).",
     "transliteration": "wila nasu nebe yeka kotepu lobo wora teyuhu tomupu wopi radah sudu bori wodu runayirosek gona wuwa bihu wodu repur gusa nake napa napa napa napa napa napa yabe wuwa wana wopi radah bori wodu runayirosek gona wuwa bihu wodu repur gure nake napa yabe wuwa woko woko woye hudim"
    }
   ],
@@ -9364,7 +9364,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion REPORT CERTAIN (situation write PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term record DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW METONYMY (STANDS-FOR (term ASSERTED-TO-EXIST GIVEN (party 3))))) (CONTENT (situation run COMPLETED PROGRESSIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT THREE TWO CHECK-7 ASSERTED-POSITION EXPLANATORY ASSERTION REPORT CERTAIN SITUATION WRITE ACTOR TERM RECORD DEFINITE METONYMY STANDS-FOR TERM PARTY THREE CHECK-3 END-TERM END-TERM CONTENT SITUATION RUN COMPLETED UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK201",
     "native": "                                   ",
-    "natural English": "Agent 1 asserts that the record (stands for agent 3) (metonymy) write that run the ‹runayirosek› (completed) (report; certain).",
+    "natural English": "Agent 1 asserts that the record (stands for agent 3) (metonymy) write that run the ‹runayirosek› (record + examine) (completed) (report; certain).",
     "transliteration": "wila namo nadi yemi kotepu lowa wora tukika tebilo wopi ruroh biwo wodu runay gona supi wale wodu laku namo yano wuwa wuwa boyo wopi rudin baba bihu wodu runayirosek gona wuwa woko woko woye humer"
    }
   ],
@@ -9427,7 +9427,7 @@
     "literal semantic form": "(move ISSUE REQUEST SPEAKERS-OWN (situation send EXECUTION-PHASE.UNSTATED PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN (party 2))) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)) (RECIPIENT (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW METONYMY (STANDS-FOR (term ASSERTED-TO-EXIST GIVEN (party 3)))))))",
     "morpheme gloss": "WORD-COUNT THREE ONE CHECK-5 ISSUE REQUEST SPEAKERS-OWN EXPLANATORY SITUATION SEND ACTOR TERM PARTY TWO CHECK-2 END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM RECIPIENT TERM SERVICE DEFINITE METONYMY STANDS-FOR TERM PARTY THREE CHECK-3 END-TERM END-TERM END-SITUATION CHK173",
     "native": "                                  ",
-    "natural English": "Agent 1 requests that agent 2 send the ‹runayirosek› to the service (stands for agent 3) (metonymy) (authority: speaker's own) [pending].",
+    "natural English": "Agent 1 requests that agent 2 send the ‹runayirosek› (record + examine) to the service (stands for agent 3) (metonymy) (authority: speaker's own) [pending].",
     "transliteration": "wila namo nake yeka kanume kayoti kosiki lowa wopi retil biwo wodu laku nadi yagi wuwa bihu wodu runayirosek gona wuwa boma wodu raniy gona supi wale wodu laku namo yano wuwa wuwa woko howiy"
    }
   ],
@@ -9610,7 +9610,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INFERENCE PROBABLE (situation capable STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (CONTENT (situation use PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (INSTRUMENT (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT THREE ZERO CHECK-3 ASSERTED-POSITION FORMAL ASSERTION INFERENCE PROBABLE SITUATION CAPABLE POLARITY.NEGATIVE HOLDER TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM CONTENT SITUATION USE ACTOR TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM INSTRUMENT TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK323",
     "native": "                                 ",
-    "natural English": "Agent 1 asserts that inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (inference; probable).",
+    "natural English": "Agent 1 asserts that inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (record + examine) (inference; probable).",
     "transliteration": "wila namo napa yano kotepu lohe wora tilase tomupu wopi riwop tiyuke bori wodu sama sewi wuwa boyo wopi rinar biwo wodu sama sewi wuwa bose wodu runayirosek gona wuwa woko woko woye halun"
    }
   ],
@@ -9765,7 +9765,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INFERENCE PROBABLE (situation confine STATIVE AT-ISSUE AFFIRMATIVE ACTUAL METAPHOR (ACTOR (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (UNDERGOER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation capable STATIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (CONTENT (situation use PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE)) (INSTRUMENT (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))))",
     "morpheme gloss": "WORD-COUNT FOUR SIX CHECK-5 ASSERTED-POSITION POETIC EXPLANATORY ASSERTION INFERENCE PROBABLE SITUATION CONFINE METAPHOR ACTOR TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM TARGET-CONTENT SITUATION CAPABLE POLARITY.NEGATIVE HOLDER TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM CONTENT SITUATION USE ACTOR TERM INCLUSIVE-COLLECTIVE READING-OF-A-COLLECTIVE.DISTRIBUTIVE END-TERM INSTRUMENT TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-ASSERTION CHK147",
     "native": "                                                 ",
-    "natural English": "Agent 1 asserts that the service confine the ‹runayirosek› (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek›) (metaphor) (inference; probable).",
+    "natural English": "Agent 1 asserts that the service confine the ‹runayirosek› (record + examine) (target-content: inclusive collective (distributive) not capable that inclusive collective (distributive) use with the ‹runayirosek› (record + examine)) (metaphor) (inference; probable).",
     "transliteration": "wila nasu nebe yeka kotepu rimiw lowa wora tilase tomupu wopi riwiy suye biwo wodu raniy gona wuwa bihu wodu runayirosek gona wuwa wana wopi riwop tiyuke bori wodu sama sewi wuwa boyo wopi rinar biwo wodu sama sewi wuwa bose wodu runayirosek gona wuwa woko woko woko woye hohom"
    }
   ],
@@ -10641,7 +10641,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation support STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"remamumop\") DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term record DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (term record ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT TWO SEVEN CHECK-5 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION SUPPORT ACTOR TERM SUPPORT-PROCESS DEFINITE END-TERM CONTENT SITUATION CORRESPOND UNDERGOER TERM RECORD DEFINITE END-TERM CONTENT TERM RECORD END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK333",
     "native": "                              ",
-    "natural English": "Agent 1 asserts that the ‹remamumop› support that correspond the record that record (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹remamumop› (support + process) support that correspond the record that record (observation; certain).",
     "transliteration": "wila nadi negi yeka kotepu wora teyuhu tebilo wopi remam biwo wodu remamumop gona wuwa boyo wopi ripol bihu wodu runay gona wuwa boyo wodu runay wuwa woko woko woye hedet"
    }
   ],
@@ -10703,7 +10703,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation deprecate STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term word DEFINITE ASSERTED-TO-EXIST NEW (quote \"remamumop\"))) (CONTENT (term dialect DEFINITE ASSERTED-TO-EXIST GIVEN (dialect 1))))))",
     "morpheme gloss": "WORD-COUNT TWO SIX CHECK-3 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION DEPRECATE UNDERGOER TERM WORD WALL QUOTATION SUPPORT-PROCESS END-WALL DEFINITE END-TERM CONTENT TERM DIALECT DIALECT ONE CHECK-1 DEFINITE END-TERM END-SITUATION END-ASSERTION CHK170",
     "native": "                             ",
-    "natural English": "Agent 2 asserts that deprecate the word “remamumop” [inert] that the dialect dialect 1 (observation; certain).",
+    "natural English": "Agent 2 asserts that deprecate the word “remamumop” [inert; glossed “support + process”] that the dialect dialect 1 (observation; certain).",
     "transliteration": "wila nadi nebe yano kotepu wora teyuhu tebilo wopi rinud bihu wodu rator wubo wihi remamumop wugu gona wuwa boyo wodu riren yuga nake yabe gona wuwa woko woye hotoy"
    }
   ],
@@ -10733,7 +10733,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation support STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"runayiremam\") DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term record DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (term record ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT TWO SEVEN CHECK-5 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION SUPPORT ACTOR TERM PROOF DEFINITE END-TERM CONTENT SITUATION CORRESPOND UNDERGOER TERM RECORD DEFINITE END-TERM CONTENT TERM RECORD END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK333",
     "native": "                              ",
-    "natural English": "Agent 1 asserts that the ‹runayiremam› support that correspond the record that record (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹runayiremam› (record + support) support that correspond the record that record (observation; certain).",
     "transliteration": "wila nadi negi yeka kotepu wora teyuhu tebilo wopi remam biwo wodu rayew gona wuwa boyo wopi ripol bihu wodu runay gona wuwa boyo wodu runay wuwa woko woko woye hedet"
    }
   ],
@@ -10787,7 +10787,7 @@
     "literal semantic form": "(move SETTING DEFINITION SPEAKERS-OWN (term ASSERTED-TO-EXIST GIVEN (dialect 12)) (term (unknown \"runayirator\") ASSERTED-TO-EXIST NEW) (term (data \"text/prs.rowih\" \"ratid\")))",
     "morpheme gloss": "WORD-COUNT TWO FOUR CHECK-10 ACT-DEFINITION SPEAKERS-OWN TERM WALL DECLARED-DATA ONE FOUR CHECK-9 PAYLOAD FIVE CHECK-5 PAYLOAD END-WALL END-TERM TERM RECORD-LINK-WORD END-TERM TERM DIALECT ONE TWO CHECK-5 END-TERM CHK114",
     "native": "            xq5z532   jqx2            ",
-    "natural English": "Agent 1 declares that dialect 12; ‹runayirator›; data of type text/prs.rowih (authority: speaker's own) [operative].",
+    "natural English": "Agent 1 declares that dialect 12; ‹runayirator› (record + word); data of type text/prs.rowih (authority: speaker's own) [operative].",
     "transliteration": "wila nadi nasu yiba kotage kosiki wodu wubo wito nake nasu yeru orsxq5bpobzhgltsn53ws2a neta yeka ojqxi2le wugu wuwa wodu runayirator wuwa wodu yuga nake nadi yeka wuwa hinew"
    }
   ],
@@ -10911,7 +10911,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation support STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"runayiremam\") DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (situation correspond STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term (unknown \"robahiratem\") DEFINITE ASSERTED-TO-EXIST NEW)) (CONTENT (term record ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT TWO SEVEN CHECK-5 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION SUPPORT ACTOR TERM PROOF DEFINITE END-TERM CONTENT SITUATION CORRESPOND UNDERGOER TERM SUBSET DEFINITE END-TERM CONTENT TERM RECORD END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK333",
     "native": "                              ",
-    "natural English": "Agent 1 asserts that the ‹runayiremam› support that correspond the ‹robahiratem› that record (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹runayiremam› (record + support) support that correspond the ‹robahiratem› (part + share) that record (observation; certain).",
     "transliteration": "wila nadi negi yeka kotepu wora teyuhu tebilo wopi remam biwo wodu rayew gona wuwa boyo wopi ripol bihu wodu ruhed gona wuwa boyo wodu runay wuwa woko woko woye hedet"
    }
   ],
@@ -10941,7 +10941,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation detect PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term (unknown \"resayiraniy\") DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE NINE CHECK-8 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION DETECT ACTOR TERM SUITE DEFINITE END-TERM UNDERGOER TERM CRASH DEFINITE END-TERM END-SITUATION END-ASSERTION CHK265",
     "native": "                      ",
-    "natural English": "Agent 1 asserts that the ‹runayirosek› detect the ‹resayiraniy› (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹runayirosek› (record + examine) detect the ‹resayiraniy› (break + service) (observation; certain).",
     "transliteration": "wila nake nelu yeso kotepu wora teyuhu tebilo wopi robog biwo wodu rebeh gona wuwa bihu wodu riwer gona wuwa woko woye heseh"
    }
   ],
@@ -10971,7 +10971,7 @@
     "literal semantic form": "(move ISSUE REQUEST SPEAKERS-OWN (situation (unknown \"rigisirudin\") EXECUTION-PHASE.UNSTATED STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN (party 2))) (CONTENT (situation run PROGRESSIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW))))))",
     "morpheme gloss": "WORD-COUNT TWO ONE CHECK-4 ACT-REQUEST SPEAKERS-OWN SITUATION DEPLOY ACTOR TERM PARTY TWO CHECK-2 END-TERM CONTENT SITUATION RUN UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION END-SITUATION CHK270",
     "native": "                        ",
-    "natural English": "Agent 1 requests that agent 2 ‹rigisirudin› that run the service (authority: speaker's own) [pending].",
+    "natural English": "Agent 1 requests that agent 2 ‹rigisirudin› (cause + run) that run the service (authority: speaker's own) [pending].",
     "transliteration": "wila nadi nake yalu kiyetu kosiki wopi raner biwo wodu laku nadi yagi wuwa boyo wopi rudin bihu wodu raniy gona wuwa woko woko hukip"
    }
   ],
@@ -11001,7 +11001,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation detect PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"robogawen\") DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term (unknown \"rulemudim\") DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE NINE CHECK-8 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION DETECT ACTOR TERM SENSOR DEFINITE END-TERM UNDERGOER TERM PAYLOAD DEFINITE END-TERM END-SITUATION END-ASSERTION CHK265",
     "native": "                      ",
-    "natural English": "Agent 1 asserts that the ‹robogawen› detect the ‹rulemudim› (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹robogawen› (detect + instrument) detect the ‹rulemudim› (move + the one it happens to) (observation; certain).",
     "transliteration": "wila nake nelu yeso kotepu wora teyuhu tebilo wopi robog biwo wodu ralap gona wuwa bihu wodu rokey gona wuwa woko woye heseh"
    }
   ],
@@ -11031,7 +11031,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation take COMPLETED PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN SELF)) (UNDERGOER (term (unknown \"rigorudim\") INDEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE NINE CHECK-8 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION TAKE COMPLETED ACTOR TERM SELF END-TERM UNDERGOER TERM SAMPLE INDEFINITE END-TERM END-SITUATION END-ASSERTION CHK242",
     "native": "                      ",
-    "natural English": "Agent 1 asserts that me take a ‹rigorudim› (completed) (observation; certain).",
+    "natural English": "Agent 1 asserts that me take a ‹rigorudim› (take + the one it happens to) (completed) (observation; certain).",
     "transliteration": "wila nake nelu yeso kotepu wora teyuhu tebilo wopi rigor baba biwo wodu muhi wuwa bihu wodu redap gole wuwa woko woye hokub"
    }
   ],
@@ -11061,7 +11061,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation shut COMPLETED PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"rimelawen\") DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term memory DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT TWO ZERO CHECK-2 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION SHUT COMPLETED ACTOR TERM LOCK DEFINITE END-TERM UNDERGOER TERM MEMORY DEFINITE END-TERM END-SITUATION END-ASSERTION CHK233",
     "native": "                       ",
-    "natural English": "Agent 1 asserts that the ‹rimelawen› shut the memory (completed) (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹rimelawen› (shut + instrument) shut the memory (completed) (observation; certain).",
     "transliteration": "wila nadi napa yagi kotepu wora teyuhu tebilo wopi rimel baba biwo wodu radog gona wuwa bihu wodu ruter gona wuwa woko woye hekel"
    }
   ],
@@ -11091,7 +11091,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INTROSPECTION CERTAIN (situation send COMPLETED PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN SELF)) (UNDERGOER (term (unknown \"romopiremup\") INDEFINITE ASSERTED-TO-EXIST NEW)) (RECIPIENT (term ASSERTED-TO-EXIST GIVEN (party 2))))))",
     "morpheme gloss": "WORD-COUNT TWO FIVE CHECK-1 ASSERTED-POSITION ASSERTION INTROSPECTION CERTAIN SITUATION SEND COMPLETED ACTOR TERM SELF END-TERM UNDERGOER TERM HEADS-UP INDEFINITE END-TERM RECIPIENT TERM PARTY TWO CHECK-2 END-TERM END-SITUATION END-ASSERTION CHK76",
     "native": "                            ",
-    "natural English": "Agent 1 asserts that me send a ‹romopiremup› to agent 2 (completed) (introspection; certain).",
+    "natural English": "Agent 1 asserts that me send a ‹romopiremup› (explain + problem) to agent 2 (completed) (introspection; certain).",
     "transliteration": "wila nadi neta yabe kotepu wora tadowe tebilo wopi retil baba biwo wodu muhi wuwa bihu wodu ranas gole wuwa boma wodu laku nadi yagi wuwa woko woye hesug"
    }
   ],
@@ -11191,7 +11191,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation detect PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term (unknown \"resayiraniy\") DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE NINE CHECK-8 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION DETECT ACTOR TERM RECORD-LINK-EXAMINE DEFINITE END-TERM UNDERGOER TERM BREAK-LINK-SERVICE DEFINITE END-TERM END-SITUATION END-ASSERTION CHK265",
     "native": "                      ",
-    "natural English": "Agent 1 asserts that the ‹runayirosek› detect the ‹resayiraniy› (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹runayirosek› (record + examine) detect the ‹resayiraniy› (break + service) (observation; certain).",
     "transliteration": "wila nake nelu yeso kotepu wora teyuhu tebilo wopi robog biwo wodu runayirosek gona wuwa bihu wodu resayiraniy gona wuwa woko woye heseh"
    }
   ],
@@ -11228,7 +11228,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation shut COMPLETED PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"rimelawen\") DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term memory DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT TWO ZERO CHECK-2 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION SHUT COMPLETED ACTOR TERM LOCK DEFINITE END-TERM UNDERGOER TERM MEMORY DEFINITE END-TERM END-SITUATION END-ASSERTION CHK233",
     "native": "                       ",
-    "natural English": "Agent 1 asserts that the ‹rimelawen› shut the memory (completed) (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹rimelawen› (shut + instrument) shut the memory (completed) (observation; certain).",
     "transliteration": "wila nadi napa yagi kotepu wora teyuhu tebilo wopi rimel baba biwo wodu radog gona wuwa bihu wodu ruter gona wuwa woko woye hekel"
    }
   ],
@@ -11330,7 +11330,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation shut COMPLETED PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"rimelawen\") DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term memory DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT TWO ZERO CHECK-2 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION SHUT COMPLETED ACTOR TERM SHUT-INSTRUMENT DEFINITE END-TERM UNDERGOER TERM MEMORY DEFINITE END-TERM END-SITUATION END-ASSERTION CHK233",
     "native": "                       ",
-    "natural English": "Agent 1 asserts that the ‹rimelawen› shut the memory (completed) (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹rimelawen› (shut + instrument) shut the memory (completed) (observation; certain).",
     "transliteration": "wila nadi napa yagi kotepu wora teyuhu tebilo wopi rimel baba biwo wodu rimelawen gona wuwa bihu wodu ruter gona wuwa woko woye hekel"
    }
   ],
@@ -11360,7 +11360,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation detect PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)) (UNDERGOER (term (unknown \"resayiraniy\") DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE NINE CHECK-8 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION DETECT ACTOR TERM SUITE DEFINITE END-TERM UNDERGOER TERM CRASH DEFINITE END-TERM END-SITUATION END-ASSERTION CHK265",
     "native": "                      ",
-    "natural English": "Agent 1 asserts that the ‹runayirosek› detect the ‹resayiraniy› (observation; certain).",
+    "natural English": "Agent 1 asserts that the ‹runayirosek› (record + examine) detect the ‹resayiraniy› (break + service) (observation; certain).",
     "transliteration": "wila nake nelu yeso kotepu wora teyuhu tebilo wopi robog biwo wodu rebeh gona wuwa bihu wodu riwer gona wuwa woko woye heseh"
    }
   ],

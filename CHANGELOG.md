@@ -2,6 +2,20 @@
 
 This file records each release of Rowih, the newest first. An entry states the release's version and date, the parts it affects, the change, the reason, the compatibility impact and the migration it requires, as the rule of change requires ([How Rowih changes](governance/README.md#the-rule-of-change)). The language, the lexicon, the protocol, the phonology, the writing system and each dialect carry versions of their own, and the packages `rowih` carry theirs under semantic versioning ([Versions and releases](governance/README.md#versions-and-releases)). A release of this repository is numbered by its packages and tagged with that number, as `v1.1.0`.
 
+## 1.1.12, 2026-12-23
+
+The English explanation shows what a new word is made of.
+
+- **Parts:** the Python package `rowih`, at 1.1.12; the specification's description of the explanation ([The English explanation](specification/meaning.md#the-english-explanation)). The TypeScript package changes only in its number. Language 1.0, lexicon 1.0, protocol 0.5, phonology 0.3, writing system 0.2 and every dialect are unchanged.
+- **Change:**
+  - A derivation or a compound the lexicon does not list is followed by its parts, as in `‹runayinuyuyulaniw› (record + true + not)`. It was given in its form alone. A listed word within it is one part, and most suffixes are said in plain words: *not* for the privative, *the one that does it* for the agent.
+  - A quotation or an example that holds such a word is glossed, with the word named by its parts. It was marked `[inert]` with no gloss for any of its words.
+  - A word the reader does not know is still given in its form alone.
+- **Dependencies:** none changed.
+- **Reason:** agents build words of their own, and a person who read only the English could not see into them, though the morpheme gloss beside it showed their parts. Whether readers understand new words better for the change has not been tested.
+- **Compatibility impact:** no message reads or checks differently, and the explanation is never read back. A program that matches an explanation's text finds the new wording. The explanations are longer, so a message now costs about 6.5 times the tokens of its explanation, where the ratio was 6.6; the messages cost what they did.
+- **Migration:** none.
+
 ## 1.1.11, 2026-12-23
 
 A move that would not say what its writer stated is refused.

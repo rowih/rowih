@@ -6,11 +6,12 @@ import glob
 import os
 import re
 
-from rowih import api, data, normal
+from rowih import api, data, formation, normal
 from rowih.checker import entry_kind, short
-from rowih.english import English
+from rowih.english import SUFFIXES, English
 from rowih.figure_rules import RELATION
 from rowih.generator import Generator
+from rowih.lexer import segment
 from rowih.notation import Reader
 
 from corpus import ROOT
@@ -160,6 +161,93 @@ def test_every_wall_of_the_corpus_is_said_as_inert_or_as_data():
             for k in walls:
                 walls[k] += held[k]
     assert walls["words"] > 90 and walls["data"] > 20
+
+
+# ------------------------------------------- the words a release does not list
+
+SAID = ("(move ASSERTED-POSITION (assertion INTROSPECTION CERTAIN (situation true "
+        "(UNDERGOER (term (unknown \"%s\") DEFINITE)))))")
+
+
+def test_a_word_the_release_does_not_list_is_said_with_its_parts():
+    """Six words agents made in the experiment on conventions, and the parts each has."""
+    for form, parts in (
+            ("runayinuyuyulaniw", "record + true + not"),
+            ("robetuleginuwenut", "give + again + work"),
+            ("riyobudim", "descend + the one it happens to"),
+            ("robahinuwenut", "part + work"),
+            # `rudinaniw`, run and not, is listed as `down`, and the entry governs
+            ("nunopipirudinaniw", "machine + down"),
+            ("sayoirudinaniw", "tool + down")):
+        line, = lines(SAID % form)
+        assert line == "Agent 1 asserts that true the ‹%s› (%s) (introspection; certain)." \
+            % (form, parts)
+
+
+def test_a_new_word_as_a_predicate_is_said_with_its_parts():
+    line, = lines("(move ACT-COMMAND SPEAKERS-OWN (situation (unknown \"robetuleg\") "
+                  "(UNDERGOER (term file DEFINITE))))")
+    assert "‹robetuleg› (give + again) the file" in line
+
+
+def test_a_word_that_does_not_divide_is_said_in_its_form_alone():
+    english = English(LANG)
+    for status, form in (("unknown", "nosuchword"), ("unknown", "runayinuyuyulaniw")):
+        term = {"kind": "term", "parts": [{"kind": "word", "form": form, "entry": None,
+                                           "status": status}]}
+        assert english.term(term) == "‹%s›" % form
+
+
+def test_a_new_word_whose_suffix_does_not_take_its_stem_still_shows_its_parts():
+    """`d.checker.formation-unfit` reports it; the explanation does not hide it."""
+    unfit = LANG.form_of(next(i for i, e in LANG.entries.items() if e["key"] == "machine"
+                              and e["grammatical category"].endswith("root"))) + "aniw"
+    assert formation.compose(segment(unfit, LANG), LANG) is None
+    term = {"kind": "term", "parts": [{"kind": "word", "form": unfit, "entry": None,
+                                       "status": "formation"}]}
+    assert English(LANG).term(term) == "‹%s› (machine + not)" % unfit
+
+
+def test_a_quoted_new_word_is_glossed_by_its_parts():
+    word = LANG.form_of(next(i for i, e in LANG.entries.items() if e["key"] == "price"))
+    wall = {"kind": "wall", "material": "g.message.embedded-material.quotation",
+            "words": [word, "runayinuyuyulaniw"]}
+    assert English(LANG).node(wall) == "the quoted words “%s runayinuyuyulaniw” [inert; " \
+        "glossed “price, record + true + not”]" % word
+
+
+def test_every_suffix_has_a_name_no_other_part_of_a_word_has():
+    """The parts are told apart by their names and by the sign between them."""
+    said_ = {s.name: SUFFIXES.get(s.name, s.name) for s in LANG.suffixes.values()}
+    assert set(SUFFIXES) <= set(said_) and len(set(said_.values())) == len(LANG.suffixes)
+    stems = {name_of(LANG, i) for i in LANG.by_form.values() if i.kind in ("root", "derivation")}
+    assert not stems & set(said_.values())
+    assert not [n for n in stems | set(said_.values()) if "+" in n]
+
+
+def test_every_new_word_of_the_corpus_is_said_with_its_parts():
+    """And a word stands in its form alone only where the reader does not know it."""
+    built = 0
+
+    def words(node):
+        if isinstance(node, dict) and node.get("kind") == "word" and not node.get("entry"):
+            yield node
+        for x in node.values() if isinstance(node, dict) else node:
+            if isinstance(x, (dict, list)):
+                yield from words(x)
+
+    for path in sorted(p for s in ("conformance", "attitudes", "adversarial", "domains")
+                       for p in glob.glob(os.path.join(ROOT, "corpus", s, "*.txt"))):
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+        a = api.parse(text)
+        for n, line in zip(a.normal, api.translate(text)[0].splitlines()):
+            for w in words(n):
+                shown = "‹%s› (" % w["form"]
+                if w["status"] == "formation" and "‹%s›" % w["form"] in line:
+                    assert re.search(re.escape(shown) + r"[^()]+ \+ [^()]+\)", line), line
+                    built += 1
+    assert built > 200
 
 
 def test_a_numeric_strength_keeps_its_comparator():

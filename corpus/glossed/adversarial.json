@@ -617,7 +617,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION STRENGTH.UNSTATED (situation (unknown \"rigisirudin\") STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE THREE CHECK-7 ASSERTED-POSITION ASSERTION OBSERVATION SITUATION DEPLOY UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION END-ASSERTION CHK230",
     "native": "                ",
-    "natural English": "Agent 1 asserts that ‹rigisirudin› the service (observation).",
+    "natural English": "Agent 1 asserts that ‹rigisirudin› (cause + run) the service (observation).",
     "transliteration": "wila nake namo yemi kotepu wora teyuhu wopi raner bihu wodu raniy gona wuwa woko woye hukey"
    }
   ],
@@ -673,7 +673,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION STRENGTH.UNSTATED (situation detect PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN SELF)) (UNDERGOER (term (unknown \"rokiwomab\") ASSERTED-TO-EXIST NEW))) (situation run PROGRESSIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term (unknown \"rewohiraniy\") ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT TWO THREE CHECK-8 ASSERTED-POSITION ASSERTION OBSERVATION SITUATION RUN UNDERGOER TERM NETWORK-LINK-SERVICE END-TERM END-SITUATION SITUATION DETECT ACTOR TERM SELF END-TERM UNDERGOER TERM ?rokiwomab END-TERM END-SITUATION END-ASSERTION CHK262",
     "native": "                          ",
-    "natural English": "Agent 1 asserts that me detect ‹rokiwomab› and run ‹rewohiraniy› (observation).",
+    "natural English": "Agent 1 asserts that me detect ‹rokiwomab› and run ‹rewohiraniy› (network + service) (observation).",
     "transliteration": "wila nadi namo yeso kotepu wora teyuhu wopi rudin bihu wodu rewohiraniy wuwa woko wopi robog biwo wodu muhi wuwa bihu wodu rokiwomab wuwa woko woye hepig"
    }
   ],

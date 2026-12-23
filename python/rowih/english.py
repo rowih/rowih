@@ -8,10 +8,11 @@ leaves to a default is left unsaid in English too and nothing a speaker or an en
 expansion states is dropped."""
 from __future__ import annotations
 
-from . import normal, senses
+from . import formation, normal, senses
 from .checker import entry_kind, move_class, short
 from .data import Language, load
 from .figure_rules import RELATION, figure_type
+from .lexer import segment
 
 WORLD = "g.situations-and-contents.world-of-evaluation"
 QUANTIFIER = "g.situations-and-contents.quantifier"
@@ -20,6 +21,13 @@ QUANTIFIER = "g.situations-and-contents.quantifier"
 DETERMINERS = {"definite": "the", "indefinite": "a", "universal": "every",
                "existential": "some", "distributive": "each"}
 PERSONS = {"self": "me", "interlocutor": "you"}
+# what a suffix is said as, where its name in the lexicon is a grammarian's term or, as
+# *agent* does, reads as something else among agents
+SUFFIXES = {"agent": "the one that does it", "undergoer": "the one it happens to",
+            "privative": "not", "nominalisation": "that it holds",
+            "verbalisation": "to act by it", "adjectivisation": "of that kind",
+            "honorific": "with deference", "causative": "make it happen",
+            "reversative": "undo it", "repetitive": "again", "potential": "can be done"}
 # the classes whose value is said as its situation's predicate
 PREDICATES = ("g.attitudes-and-aims.kind-of-attitude", "g.force.kind-of-normative-entry",
               "g.situations-and-contents.structural-relation")
@@ -95,6 +103,38 @@ class English:
         if unit is not None and not self.in_source:
             ident = senses.entry_read(unit, self.lang) or ident
         return self.lang.entries[ident]["key"]
+
+    def word(self, p: dict, unit: dict) -> str:
+        """A word by its entry's key; one the release does not list in its own form, with
+        the parts it is built from, so that a reader of the English alone meets no word it
+        cannot see into; and an unknown word in its form alone."""
+        if p.get("entry"):
+            return self.key(p["entry"], unit)
+        parts = self.parts(p["form"]) if p.get("status") == "formation" else None
+        return "‹%s›" % p["form"] + (" (%s)" % parts if parts else "")
+
+    def parts(self, form: str) -> str | None:
+        """The names of the parts a word is read from, in their order, each suffix after
+        the stem it changes; None where the word does not divide. A listed word within it
+        is one part, since its entry governs (specification/lexicon.md#word-formation)."""
+        def names(meaning: dict) -> list:
+            if "entry" in meaning:
+                ident = meaning["entry"]
+                return [self.key(ident) if ident in self.lang.entries
+                        else self.lang.items[ident].name]
+            base, last = meaning["parts"]
+            if meaning["mechanism"] == "compound":
+                return names(base) + names(last)
+            return names(base) + [SUFFIXES.get(meaning["mechanism"], self.key(last))]
+
+        morphemes = segment(form, self.lang)
+        if morphemes is None:
+            return None
+        meaning = formation.compose(morphemes, self.lang)
+        # a word whose suffix does not take its stem has parts and no meaning
+        return " + ".join(names(meaning) if meaning else [
+            SUFFIXES.get(m.name, m.name) if m.kind == "suffix" else m.name
+            for m in morphemes if m != "linker"])
 
     def act(self, t: dict) -> str:
         adds, sub = entry_kind(t["adds"])
@@ -229,7 +269,7 @@ class English:
         connective = None
         for p in t["parts"]:
             if p["kind"] == "word":
-                pred = self.key(p["entry"], t) if p.get("entry") else "‹%s›" % p["form"]
+                pred = self.word(p, t)
             elif p["kind"] == "filler":
                 roles.setdefault(short(p["role"]), []).append(self.filler(p))
             elif p["kind"] == "value":
@@ -292,8 +332,7 @@ class English:
         for p in t["parts"]:
             k = p["kind"]
             if k == "word":
-                words.append(self.key(p["entry"], t) if p.get("entry")
-                             else "‹%s›" % p["form"])
+                words.append(self.word(p, t))
             elif k == "party":
                 words.append("me" if p["number"] == self.sender else "agent %s" % p["number"])
             elif k == "dialect":
@@ -336,14 +375,20 @@ class English:
 
     def quoted(self, wall: dict, standing: str = "inert") -> str:
         """The words of a quotation or an example in their own forms, marked inert, with the
-        name of each where every one is a word of the lexicon. The names stand in quotation
-        marks and square brackets, since round brackets hold what the speaker states, and
-        nothing within a wall is the speaker's (specification/grammar.md#units)."""
-        items = [self.lang.by_form.get(w) for w in wall["words"]]
-        if items and all(items):
-            standing += "; glossed “%s”" % ", ".join(
-                self.lang.entries[i.identifier]["key"] if i.identifier in self.lang.entries
-                else i.name or i.gloss.lower() for i in items)
+        name of each where every one is a word of the lexicon or is built from its words,
+        and then named by its parts. The names stand in quotation marks and square
+        brackets, since round brackets hold what the speaker states, and nothing within a
+        wall is the speaker's (specification/grammar.md#units)."""
+        def name(form: str) -> str | None:
+            i = self.lang.by_form.get(form)
+            if i is None:
+                return self.parts(form)
+            return self.lang.entries[i.identifier]["key"] \
+                if i.identifier in self.lang.entries else i.name or i.gloss.lower()
+
+        names = [name(w) for w in wall["words"]]
+        if names and all(names):
+            standing += "; glossed “%s”" % ", ".join(names)
         return "“%s” [%s]" % (" ".join(wall["words"]), standing)
 
     def spec(self, s: dict) -> str:
