@@ -1701,7 +1701,7 @@
     "literal semantic form": "(move SUPPOSITION (assertion BASIS.UNSTATED STRENGTH.UNSTATED (situation break PERFECTIVE AT-ISSUE AFFIRMATIVE WORLD-OF-EVALUATION.WITHIN-A-SUPPOSITION (UNDERGOER (term network DEFINITE EXISTENCE-COMMITMENT.WITHIN-A-SUPPOSITION NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE TWO CHECK-5 SUPPOSITION ASSERTION SITUATION BREAK UNDERGOER TERM NETWORK DEFINITE END-TERM END-SITUATION END-ASSERTION CHK250",
     "native": "               ",
-    "natural English": "Agent 1 supposes that break the network.",
+    "natural English": "Agent 1 supposes that break the network (basis and strength not stated).",
     "transliteration": "wila nake nadi yeka keguge wora wopi resay bihu wodu rewoh gona wuwa woko woye hageb"
    }
   ],
@@ -5492,7 +5492,7 @@
     "literal semantic form": "(move SUPPOSITION (assertion BASIS.UNSTATED STRENGTH.UNSTATED (situation run PROGRESSIVE AT-ISSUE AFFIRMATIVE WORLD-OF-EVALUATION.WITHIN-A-SUPPOSITION (UNDERGOER (term network DEFINITE EXISTENCE-COMMITMENT.WITHIN-A-SUPPOSITION NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE TWO CHECK-5 SUPPOSITION ASSERTION SITUATION RUN UNDERGOER TERM NETWORK DEFINITE END-TERM END-SITUATION END-ASSERTION CHK250",
     "native": "               ",
-    "natural English": "Agent 1 supposes that run the network.",
+    "natural English": "Agent 1 supposes that run the network (basis and strength not stated).",
     "transliteration": "wila nake nadi yeka keguge wora wopi rudin bihu wodu rewoh gona wuwa woko woye hageb"
    }
   ],
@@ -7535,7 +7535,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation (unknown \"resayiraniy\") PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (EVENT-TIME 2 MINUTE AGO))))",
     "morpheme gloss": "WORD-COUNT ONE FOUR CHECK-9 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION BREAK-LINK-SERVICE EVENT-TIME TWO CHECK-2 MINUTE AGO END-SITUATION END-ASSERTION CHK88",
     "native": "                 ",
-    "natural English": "Agent 1 asserts that ‹resayiraniy› (break + service) (event time 2 minute ago) (observation; certain).",
+    "natural English": "Agent 1 asserts that ‹resayiraniy› (break + service) (event time 2 minute ago, actor not stated) (observation; certain).",
     "transliteration": "wila nake nasu yeru kotepu wora teyuhu tebilo wopi resayiraniy dugewi nadi yagi deguna dadoka woko woye hibaw"
    }
   ],
@@ -7902,7 +7902,7 @@
     "literal semantic form": "(move ASSERTED-POSITION PRECISION-BOUND (assertion OBSERVATION CERTAIN (situation run PROGRESSIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)))))",
     "morpheme gloss": "WORD-COUNT ONE FIVE CHECK-0 ASSERTED-POSITION PRECISION-BOUND ASSERTION OBSERVATION CERTAIN SITUATION RUN UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION END-ASSERTION CHK109",
     "native": "                  ",
-    "natural English": "Agent 1 asserts that run the service (observation; certain).",
+    "natural English": "Agent 1 asserts that run the service (observation; certain) [precision-bound].",
     "transliteration": "wila nake neta yata kotepu sura wora teyuhu tebilo wopi rudin bihu wodu raniy gona wuwa woko woye himes"
    }
   ],
@@ -8494,7 +8494,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation receive PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (term ASSERTED-TO-EXIST GIVEN SELF)) (UNDERGOER (term storm ASSERTED-TO-EXIST NEW (CONTENT (term record ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT TWO ONE CHECK-4 ASSERTED-POSITION ASSERTION OBSERVATION CERTAIN SITUATION RECEIVE ACTOR TERM SELF END-TERM UNDERGOER TERM STORM CONTENT TERM RECORD END-TERM END-TERM END-SITUATION END-ASSERTION CHK194",
     "native": "                        ",
-    "natural English": "Agent 1 asserts that me receive burst (content record) (observation; certain).",
+    "natural English": "Agent 1 asserts that me receive burst (content record) (recipient not stated) (observation; certain).",
     "transliteration": "wila nadi nake yalu kotepu wora teyuhu tebilo wopi reris biwo wodu muhi wuwa bihu wodu rosid boyo wodu runay wuwa wuwa woko woye hukok"
    }
   ],
@@ -8989,7 +8989,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation cause STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (ACTOR (situation run PROGRESSIVE AT-ISSUE POLARITY.NEGATIVE ACTUAL (UNDERGOER (term service DEFINITE ASSERTED-TO-EXIST NEW)))) (CONTENT (situation possess STATIVE AT-ISSUE AFFIRMATIVE ACTUAL METAPHOR (UNDERGOER (term (unknown \"runayirosek\") DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (HOLDER (term service DEFINITE MENTIONED-WITHOUT-EXISTENCE-ASSERTED NEW)) (TARGET-CONTENT (situation shut PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term (unknown \"runayirosek\") DEFINITE ASSERTED-TO-EXIST NEW)))))))))",
     "morpheme gloss": "WORD-COUNT FOUR FOUR CHECK-1 ASSERTED-POSITION EXPLANATORY ASSERTION OBSERVATION CERTAIN SITUATION CAUSE ACTOR SITUATION RUN POLARITY.NEGATIVE UNDERGOER TERM SERVICE DEFINITE END-TERM END-SITUATION CONTENT SITUATION POSSESS METAPHOR HOLDER TERM SERVICE DEFINITE END-TERM UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM TARGET-CONTENT SITUATION SHUT UNDERGOER TERM RECORD-LINK-EXAMINE DEFINITE END-TERM END-SITUATION END-SITUATION END-SITUATION END-ASSERTION CHK86",
     "native": "                                               ",
-    "natural English": "Agent 1 asserts that not run the service cause that the service possess the ‹runayirosek› (record + examine) (target-content: shut the ‹runayirosek› (record + examine)) (metaphor) (observation; certain).",
+    "natural English": "Agent 1 asserts that not run the service cause that the service possess the ‹runayirosek› (record + examine) (target-content: shut the ‹runayirosek› (record + examine) (actor not stated)) (metaphor) (observation; certain).",
     "transliteration": "wila nasu nasu yabe kotepu lowa wora teyuhu tebilo wopi rigis biwo wopi rudin tiyuke bihu wodu raniy gona wuwa woko boyo wopi radah suye bori wodu raniy gona wuwa bihu wodu runayirosek gona wuwa wana wopi rimel bihu wodu runayirosek gona wuwa woko woko woko woye heyot"
    }
   ],

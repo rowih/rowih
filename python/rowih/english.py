@@ -5,7 +5,9 @@ receiver's, never an encoding and never parsed back into the language.
 It says each unit's predicate and participants and every value the normal form holds that
 is not the default the normaliser supplies where the value stands, so that what a speaker
 leaves to a default is left unsaid in English too and nothing a speaker or an entry's
-expansion states is dropped."""
+expansion states is dropped. What a speaker leaves out that has no default is said to be
+left out, where a reader would otherwise fill it in: the participant a predicate leads with,
+and the grounds of a position."""
 from __future__ import annotations
 
 import re
@@ -36,6 +38,11 @@ USUAL_TIME = re.compile(r"0|-?[1-9][0-9]{0,11}|(0|[1-9][0-9]{0,11})\.[0-9]{1,3}"
 # the classes whose value is said as its situation's predicate
 PREDICATES = ("g.attitudes-and-aims.kind-of-attitude", "g.force.kind-of-normative-entry",
               "g.situations-and-contents.structural-relation")
+# the role each of them leads with, as a word's entry gives its roles in their order
+LEADS = dict(zip(PREDICATES, ("holder", "holder", "undergoer")))
+STANDING = ("g.standing.basis", "g.standing.strength")
+# what a move adds that its speaker answers for with a basis and a strength
+POSITIONS = ("asserted-position", "conceded-position", "summary")
 
 ACT_NAMES = [
     # (adds, sub, change, outcome) -> act; None matches anything
@@ -132,9 +139,29 @@ class English:
         one (specification/lexicon.md#figurative-senses-and-conceptual-mappings), and in
         its basic sense inside a figure's source, which the figure's mark asks to be read
         by comparison with it."""
-        if unit is not None and not self.in_source:
-            ident = senses.entry_read(unit, self.lang) or ident
-        return self.lang.entries[ident]["key"]
+        return self.lang.entries[self.read_as(ident, unit)]["key"]
+
+    def read_as(self, ident, unit: dict | None):
+        """The entry a word of a unit is read as: a sense its unit's frame selects is the
+        sense of the word that heads the unit, and of no other word in it."""
+        head = senses.head_word(unit) if unit is not None and not self.in_source else None
+        if head is not None and head["entry"] == ident:
+            return senses.sense_of(unit, self.lang) or ident
+        return ident
+
+    def lead(self, p: dict, unit: dict) -> str | None:
+        """The role a predicate's entry gives first, or its formation's meaning: the
+        participant the situation is foremost about, which is the actor of *examine* and
+        the undergoer of *run*. None for a word that takes no role or that is unknown."""
+        if p.get("entry"):
+            entry = self.lang.entries.get(self.read_as(p["entry"], unit))
+            roles = entry["argument structure"] if entry else []
+        else:
+            morphemes = segment(p["form"], self.lang) \
+                if p.get("status") == "formation" else None
+            meaning = formation.compose(morphemes, self.lang) if morphemes else None
+            roles = meaning["arguments"] if meaning else []
+        return roles[0]["role"] if roles else None
 
     def word(self, p: dict, unit: dict) -> str:
         """A word by its entry's key; one the release does not list in its own form, with
@@ -192,7 +219,10 @@ class English:
         if t.get("named"):
             bits.append(self.ref(t["named"]))
         bits += [self.ref(r) for r in t.get("also_named", [])]
-        content = "; ".join(self.node(c) for c in t["constituents"])
+        position = entry_kind(t["adds"])[0] in POSITIONS
+        content = "; ".join(self.node(c) + (
+            " (not in an assertion: no basis or strength)" if position and bare(c) else "")
+            for c in t["constituents"])
         sentence = "%s %s" % (speaker, verb)
         if bits:
             sentence += " " + ", ".join(bits)
@@ -208,6 +238,8 @@ class English:
         if t.get("deadline"):
             sentence += " (deadline: %s)" % self.spec(t["deadline"])
         tags = [k for k in ("operative", "pending", "de-escalating") if cls[k]]
+        if t.get("precision_bound"):
+            tags.append("precision-bound")
         if tags:
             sentence += " [%s]" % ", ".join(tags)
         return sentence + "."
@@ -261,17 +293,16 @@ class English:
     def assertion(self, t: dict) -> str:
         grounds = []
         sits = []
+        if not any(p["kind"] == "quantity" or p["kind"] == "value"
+                   and p["member"].rsplit(".", 1)[0] in STANDING
+                   and not self.is_default(p["member"], t) for p in t["parts"]):
+            grounds.append("basis and strength not stated")
         for p in t["parts"]:
             if p["kind"] == "value":
                 if not self.is_default(p["member"], t):
                     grounds.append(self.value_word(p["member"]))
             elif p["kind"] == "quantity":
-                calibrated = " as agent %s calibrates it" % p["calibration"] \
-                    if p.get("calibration") else ""
-                number = p["number"].replace("~", " to ")
-                if p.get("comparator") and not self.is_default(p["comparator"], t):
-                    number = "%s %s" % (self.value_word(p["comparator"]), number)
-                grounds.append("with strength %s%s" % (number, calibrated))
+                grounds.append(self.strength(p, t))
             elif p["kind"] == "time":
                 grounds.append("%s %s" % (self.lang.items[p["index"]].name, self.spec(p["spec"])))
             elif p["kind"] == "filler":
@@ -282,6 +313,15 @@ class English:
         if grounds:
             text += " (%s)" % "; ".join(grounds)
         return text
+
+    def strength(self, p: dict, unit: dict) -> str:
+        """A strength given as a number, of an assertion or of the attitude it reports."""
+        calibrated = " as agent %s calibrates it" % p["calibration"] \
+            if p.get("calibration") else ""
+        number = p["number"].replace("~", " to ")
+        if p.get("comparator") and not self.is_default(p["comparator"], unit):
+            number = "%s %s" % (self.value_word(p["comparator"]), number)
+        return "with strength %s%s" % (number, calibrated)
 
     def situation(self, t: dict) -> str:
         """The situation in its world, which the values of its contents are read in."""
@@ -294,14 +334,16 @@ class English:
             self.world = outer
 
     def _situation(self, t: dict, outer: str) -> str:
-        pred = None
+        # every word a situation is headed by, where it holds more than one
+        preds, leads = [], []
         relation = negative = False
         roles = {}
         mods = []
         connective = None
         for p in t["parts"]:
             if p["kind"] == "word":
-                pred = self.word(p, t)
+                preds.append(self.word(p, t))
+                leads.append(self.lead(p, t))
             elif p["kind"] == "filler":
                 roles.setdefault(short(p["role"]), []).append(self.filler(p))
             elif p["kind"] == "value":
@@ -313,16 +355,22 @@ class English:
                 elif c == "g.situations-and-contents.connective":
                     connective = self.value_word(ident)
                 elif c in PREDICATES:
-                    pred = self.value_word(ident)
-                    relation = c == PREDICATES[2]
+                    preds.append(self.value_word(ident))
+                    leads.append(LEADS[c])
+                    relation = relation or c == PREDICATES[2]
                 elif self.is_default(ident, t):
                     continue
                 elif ident.endswith("polarity.negative"):
                     negative = True
                 else:
                     mods.append(self.value_word(ident))
+            elif p["kind"] == "quantity":
+                mods.append(self.strength(p, t))
             elif p["kind"] == "time":
                 mods.append("%s %s" % (self.lang.items[p["index"]].name, self.spec(p["spec"])))
+        mods += [unfilled(r, roles) for r in dict.fromkeys(leads) if r and r not in roles]
+        if not preds and connective is None:
+            mods.append("predicate not stated")
         if connective and "content" in roles:
             core = (" %s " % connective).join(roles.pop("content"))
             if negative:
@@ -332,14 +380,14 @@ class English:
             subjects = ("actor", "holder") + (("undergoer",) if relation else ())
             subject = next((r for r in subjects if r in roles), None)
             pieces = [roles[subject].pop(0) if subject else "", "not" if negative else "",
-                      pred or ""]
+                      " + ".join(preds)]
             if subject and not roles[subject]:
                 del roles[subject]
             for role in ("undergoer", "recipient", "instrument", "content"):
                 prefix = {"recipient": "to ", "instrument": "with ",
                           "content": "" if relation else "that "}.get(role, "")
                 pieces += [prefix + v for v in roles.pop(role, [])]
-            core = " ".join(x for x in pieces if x)
+            core = " ".join(x for x in pieces if x) or "something"
         if "condition" in roles:
             core += " if " + " and ".join(roles.pop("condition"))
         for role, vals in roles.items():
@@ -449,6 +497,22 @@ class English:
                 return "%s%s per %s" % (bound, s["number"], unit)
             return "for %s%s %s" % (bound, s["number"], unit)
         return "from %s until %s" % (self.spec(s["from"]), self.spec(s["until"]))
+
+
+def unfilled(lead: str, roles: dict) -> str:
+    """What is said of a role a predicate leads with that nothing fills. An actor given
+    where the word takes a holder, or a holder where it takes an actor, is the subject the
+    explanation names, so its role is said in place of the one left out."""
+    other = {"actor": "holder", "holder": "actor"}.get(lead)
+    if other in roles:
+        return "stated as %s, not %s" % (other, lead)
+    return "%s not stated" % lead
+
+
+def bare(t: dict) -> bool:
+    """Whether a constituent is a situation that stands outside an assertion, or a set of
+    readings that are."""
+    return t["kind"] == "situation" or t["kind"] == "readings" and all(map(bare, t["readings"]))
 
 
 def sent(time: str) -> str:

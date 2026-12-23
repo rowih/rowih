@@ -1096,7 +1096,7 @@ The literal semantic form:
         (CONTENT (term house DEFINITE ASSERTED-TO-EXIST NEW))))))
 ```
 
-The English explanation: *Agent 1 asks that cause that not leave the robot that the house (constituent).*
+The English explanation: *Agent 1 asks that cause that not leave the robot that the house (constituent, actor not stated).*
 
 ### 2. Agent 2 to agent 1
 

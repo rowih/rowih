@@ -52,7 +52,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion REPORT CERTAIN (situation COMPUTATION CREDENCE STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (q EXACTLY 0.3) (HOLDER (term ASSERTED-TO-EXIST GIVEN (party 2))) (CONTENT (situation break PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term network DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT THREE ZERO CHECK-3 ASSERTED-POSITION ASSERTION REPORT CERTAIN SITUATION CREDENCE COMPUTATION EXACTLY ZERO DECIMAL-POINT THREE CHECK-6 HOLDER TERM PARTY TWO CHECK-2 END-TERM CONTENT SITUATION BREAK UNDERGOER TERM NETWORK DEFINITE END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK100",
     "native": "                                 ",
-    "natural English": "Agent 1 asserts that agent 2 credence that break the network (computation) (report; certain).",
+    "natural English": "Agent 1 asserts that agent 2 credence that break the network (computation, with strength exactly 0.3) (report; certain).",
     "transliteration": "wila namo napa yano kotepu wora tukika tebilo wopi pade tinopo gusa napa nika namo yede bori wodu laku nadi yagi wuwa boyo wopi resay bihu wodu rewoh gona wuwa woko woko woye hihet"
    }
   ],
@@ -142,7 +142,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INTROSPECTION CERTAIN (situation BASIS.UNSTATED STRENGTH.UNSTATED DESIRE PRINCIPALS STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN SELF)) (CONTENT (situation store PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term data DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT TWO THREE CHECK-8 ASSERTED-POSITION ASSERTION INTROSPECTION CERTAIN SITUATION DESIRE PRINCIPALS HOLDER TERM SELF END-TERM CONTENT SITUATION STORE UNDERGOER TERM DATA DEFINITE END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK86",
     "native": "                          ",
-    "natural English": "Agent 1 asserts that me desire that store the data (principal's) (introspection; certain).",
+    "natural English": "Agent 1 asserts that me desire that store the data (actor not stated) (principal's) (introspection; certain).",
     "transliteration": "wila nadi namo yeso kotepu wora tadowe tebilo wopi paru piro bori wodu muhi wuwa boyo wopi roded bihu wodu ronaw gona wuwa woko woko woye heyot"
    }
   ],
@@ -172,7 +172,7 @@
     "literal semantic form": "(move ASSERTED-POSITION (assertion INTROSPECTION CERTAIN (situation BASIS.UNSTATED STRENGTH.UNSTATED GOAL INSTRUCTION-RECEIVED STATIVE AT-ISSUE AFFIRMATIVE ACTUAL (HOLDER (term ASSERTED-TO-EXIST GIVEN SELF)) (CONTENT (situation find PERFECTIVE AT-ISSUE AFFIRMATIVE ACTUAL (UNDERGOER (term fault DEFINITE ASSERTED-TO-EXIST NEW)))))))",
     "morpheme gloss": "WORD-COUNT TWO THREE CHECK-8 ASSERTED-POSITION ASSERTION INTROSPECTION CERTAIN SITUATION GOAL INSTRUCTION-RECEIVED HOLDER TERM SELF END-TERM CONTENT SITUATION FIND UNDERGOER TERM FAULT DEFINITE END-TERM END-SITUATION END-SITUATION END-ASSERTION CHK86",
     "native": "                          ",
-    "natural English": "Agent 1 asserts that me goal that find the fault (instruction received) (introspection; certain).",
+    "natural English": "Agent 1 asserts that me goal that find the fault (actor not stated) (instruction received) (introspection; certain).",
     "transliteration": "wila nadi namo yeso kotepu wora tadowe tebilo wopi peba piyu bori wodu muhi wuwa boyo wopi rubom bihu wodu repur gona wuwa woko woko woye heyot"
    }
   ],

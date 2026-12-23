@@ -2,6 +2,20 @@
 
 This file records each release of Rowih, the newest first. An entry states the release's version and date, the parts it affects, the change, the reason, the compatibility impact and the migration it requires, as the rule of change requires ([How Rowih changes](governance/README.md#the-rule-of-change)). The language, the lexicon, the protocol, the phonology, the writing system and each dialect carry versions of their own, and the packages `rowih` carry theirs under semantic versioning ([Versions and releases](governance/README.md#versions-and-releases)). A release of this repository is numbered by its packages and tagged with that number, as `v1.1.0`.
 
+## 1.1.15, 2026-12-23
+
+The English explanation says what a message leaves out.
+
+- **Parts:** the Python package `rowih`, at 1.1.15; the specification's description of the explanation ([The English explanation](specification/meaning.md#the-english-explanation)), and the explanations and token measurements stored with the corpus. The TypeScript package, which makes no explanation, changes only in its number. Language 1.0, lexicon 1.0, protocol 0.5, phonology 0.3, writing system 0.2 and every dialect are unchanged.
+- **Change:**
+  - Where a message does not name the participant its predicate is foremost about, the explanation says so: *examine the fault (actor not stated)*. Where an agent is given as actor and the word takes a holder, or the other way round, it is named and its role is said: *agent 2 lack permission (stated as actor, not holder)*.
+  - A claim that states neither a basis nor a strength is marked *basis and strength not stated*, and one written outside any assertion *not in an assertion: no basis or strength*. The two have different normal forms and had one explanation.
+  - The explanation says three things it dropped: every content word of a situation that holds two, the number of a reported credence, and a speaker's mark that a move is precision-bound.
+- **Dependencies:** none changed.
+- **Reason:** in an [experiment on brief messages](https://github.com/rowih/experiments), outside readers mistook which agent a message was about in 35 cases and the agents' own partners in 21, always where the message named no agent, and the explanation gave no sign of it. The new notes stand in every one of those messages. Whether they reduce such mistakes has not been tested. The number and the mark were found by taking each part of each message of the corpus out in turn and looking for explanations that did not change; the only parts still not shown are names that nothing refers to.
+- **Compatibility impact:** no message reads or checks differently, and the explanation is never read back. A program that matches an explanation's text finds the new wording; 65 of the corpus's 2,910 explanations change. A message of the conformance suite costs 6.43 times the tokens of the explanation of its moves at the median, where it cost 6.46.
+- **Migration:** none.
+
 ## 1.1.14, 2026-12-23
 
 A relayed position is one its hearer can read, and does not give away its author's clock.

@@ -261,6 +261,22 @@ def test_a_numeric_strength_keeps_its_comparator():
                    "strength approximately 0.6)."
 
 
+def test_the_number_of_a_credence_is_said():
+    """A strength in an attitude is the holder's, and the assertion's stands apart."""
+    line = asserted("(assertion REPORT CERTAIN (situation CREDENCE (q EXACTLY 0.3) (HOLDER "
+                    "(term (party 2))) (CONTENT (situation break (UNDERGOER (term network "
+                    "DEFINITE))))))")
+    assert line == "Agent 1 asserts that agent 2 credence that break the network (with " \
+                   "strength exactly 0.3) (report; certain)."
+
+
+def test_a_move_marked_precision_bound_is_said_to_be():
+    situation = "(assertion OBSERVATION CERTAIN (situation run (UNDERGOER (term service))))"
+    plain, = lines("(move ASSERTED-POSITION %s)" % situation)
+    marked, = lines("(move ASSERTED-POSITION PRECISION-BOUND %s)" % situation)
+    assert marked == plain[:-1] + " [precision-bound]."
+
+
 def test_a_moves_discourse_relation_is_said():
     line, = lines("(move ASSERTED-POSITION NONE (names 1 1 ASSERTED-POSITION "
                   "EXPECTED-STATUS-OF-AN-ENTRY.IN-FORCE) contrasts (assertion RETRIEVAL "
@@ -286,6 +302,69 @@ def test_a_world_is_said_where_it_is_written_and_not_again_inside_it():
                   "(situation defend (ACTOR (term dog DEFINITE)) (UNDERGOER (term house "
                   "DEFINITE)))))))")
     assert line.count("(within a fiction)") == 1
+
+
+# ------------------------------------------------------- what a speaker leaves out
+
+def asserted(content: str) -> str:
+    line, = lines("(move ASSERTED-POSITION %s)" % content)
+    return line
+
+
+def test_the_participant_a_predicate_leads_with_is_said_to_be_left_out():
+    """Who did what is done, who holds what is held, and what is so of nothing named."""
+    ground = "(assertion OBSERVATION CERTAIN %s)"
+    for situation, said in (
+            ("(situation examine (UNDERGOER (term fault DEFINITE)))",
+             "examine the fault (actor not stated)"),
+            ("(situation work INTERRUPTED)", "work (interrupted, actor not stated)"),
+            ("(situation lack-permission)", "lack permission (holder not stated)"),
+            ("(situation run)", "run (undergoer not stated)")):
+        assert asserted(ground % situation) == \
+            "Agent 1 asserts that %s (observation; certain)." % said
+
+
+def test_a_participant_that_is_named_or_that_a_predicate_does_not_lead_with_is_not():
+    """*Break* and *run* lead with what breaks and runs: that nobody is said to have
+    brought it about is what such a sentence says in English too."""
+    for situation in ("(situation examine (ACTOR (term (party 2))))",
+                      "(situation break (UNDERGOER (term network DEFINITE)))",
+                      "(situation run (UNDERGOER (term service DEFINITE)))"):
+        assert "not stated" not in asserted("(assertion OBSERVATION CERTAIN %s)" % situation)
+
+
+def test_an_agent_given_in_the_other_leading_role_is_not_said_to_be_left_out():
+    line = asserted("(assertion OBSERVATION CERTAIN (situation lack-permission (ACTOR (term "
+                    "(party 2)))))")
+    assert line == "Agent 1 asserts that agent 2 lack permission (stated as actor, not " \
+                   "holder) (observation; certain)."
+
+
+def test_a_situation_with_no_predicate_is_said_to_have_none():
+    assert asserted("(situation INTERRUPTED (ACTOR (term SELF)))").startswith(
+        "Agent 1 asserts that me (interrupted, predicate not stated)")
+    assert "that something (predicate not stated)" in asserted("(situation)")
+
+
+def test_a_situation_with_two_content_words_says_both():
+    line = asserted("(situation forbid examine (ACTOR (term (party 2))))")
+    assert "agent 2 forbid + examine (" in line
+
+
+def test_a_position_outside_an_assertion_and_one_with_no_grounds_are_said_apart():
+    """The two have two normal forms, and neither gives a basis or a strength."""
+    situation = "(situation work (ACTOR (term SELF)))"
+    assert asserted(situation) == "Agent 1 asserts that me work (not in an assertion: no " \
+                                  "basis or strength)."
+    assert asserted("(assertion %s)" % situation) == \
+        "Agent 1 asserts that me work (basis and strength not stated)."
+    assert asserted("(assertion OBSERVATION %s)" % situation) == \
+        "Agent 1 asserts that me work (observation)."
+
+
+def test_what_is_no_position_is_not_said_to_want_an_assertion():
+    line, = lines("(move SUPPOSITION (situation run (UNDERGOER (term service DEFINITE))))")
+    assert line == "Agent 1 supposes that run the service."
 
 
 def test_the_reading_of_a_collective_is_said():
@@ -376,6 +455,48 @@ def test_every_value_not_left_to_a_default_is_said_over_the_corpus():
                 if not said(english, member, line):
                     unsaid.append((os.path.basename(path), member, line))
     assert paths == len(files) > 2000 and checked > 10000 and unsaid == []
+
+
+def leads(n: dict, lang) -> list:
+    """The leading role of every situation of a move's normal form that leaves it empty,
+    for the words the lexicon lists, read without the senses a frame selects."""
+    out = []
+
+    def walk(t):
+        if isinstance(t, list):
+            for x in t:
+                walk(x)
+        elif isinstance(t, dict):
+            if t.get("kind") == "situation":
+                filled = {short(p["role"]) for p in t["parts"] if p["kind"] == "filler"}
+                for p in t["parts"]:
+                    if p["kind"] == "word" and p.get("entry"):
+                        roles = lang.entries[p["entry"]]["argument structure"]
+                        if roles and roles[0]["role"] not in filled:
+                            out.append(roles[0]["role"])
+            for v in t.values():
+                walk(v)
+    walk(n["constituents"])
+    return out
+
+
+def test_every_leading_participant_left_out_is_said_over_the_corpus():
+    """Over the messages of the current releases, which `LANG` reads."""
+    found, unsaid = 0, []
+    for s in ("conformance", "attitudes", "adversarial", "domains"):
+        for path in sorted(glob.glob(os.path.join(ROOT, "corpus", s, "*.txt"))):
+            with open(path, encoding="utf-8") as f:
+                a = api.parse(f.read())
+            if a.message is None or a.diagnostics:
+                continue
+            english = English(LANG, a.message.envelope.sender.text)
+            for n in a.normal:
+                empty = leads(n, LANG)
+                found += len(empty)
+                line = english.move(n) if empty else ""
+                unsaid += [(os.path.basename(path), role, line) for role in set(empty)
+                           if line.count("%s not stated" % role) < empty.count(role)]
+    assert found > 50 and unsaid == []
 
 
 # ---------------------------------------------------------------- the envelope

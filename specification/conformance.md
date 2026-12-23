@@ -410,7 +410,7 @@ Measured over 387 messages, 35,588 words and 409 moves, by 13 tokenizers.
 | tokens a word, transliteration | 2.16 | 1.91 to 2.27 |
 | tokens a move, transliteration, its envelope's share included | 187.87 | 165.92 to 197.34 |
 | tokens of the native digital form over the transliteration's | 5.85 | 5.64 to 6.58 |
-| tokens of the transliteration over the English explanation's, its line on the envelope left out | 6.46 | 5.70 to 6.82 |
+| tokens of the transliteration over the English explanation's, its line on the envelope left out | 6.43 | 5.67 to 6.79 |
 | tokens of the transliteration over the whole English explanation's | 1.95 | 1.85 to 2.32 |
 <!-- end generated -->
 
