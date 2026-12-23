@@ -144,7 +144,7 @@ def corpus_texts() -> list:
 def measure(panel: dict) -> dict:
     """Tokens against the language's units for every corpus message: its words, its
     moves and the nodes of its normal form, in the transliteration, the native digital
-    form and the English gloss."""
+    form, the English of its moves and that English with the line that says its envelope."""
     from rowih import api
     from rowih.english import English
     texts = corpus_texts()
@@ -152,20 +152,23 @@ def measure(panel: dict) -> dict:
     for text in texts:
         a = api.parse(text)
         native = api.convert(text, "native")[0]
+        e = English(sender=a.message.envelope.sender.text)
+        english = "".join(e.move(n) + "\n" for n in a.normal)
         rows.append({"words": len(a.words), "moves": len(a.moves),
                      "nodes": sum(_nodes(n) for n in a.normal), "transliteration": text,
-                     "native": native, "english": "".join(
-                         English(sender=a.message.envelope.sender.text).move(n) + "\n"
-                         for n in a.normal)})
+                     "native": native, "english": english,
+                     "explanation": english + e.envelope(a.message.envelope,
+                                                         a.confidence) + "\n"})
+    forms = ("transliteration", "native", "english", "explanation")
     totals = {k: sum(r[k] for r in rows) for k in ("words", "moves", "nodes")}
     out = {"panel": "%s %d" % (panel["name"], panel["version"]), "messages": len(rows),
            "units": totals, "characters": {k: sum(len(r[k]) for r in rows)
-                                           for k in ("transliteration", "native", "english")},
+                                           for k in forms},
            "tokenizers": {}}
     for m in panel["members"]:
         tok = tokenizer(m)
         counts = {k: sum(len(tok.encode(r[k], add_special_tokens=False).ids) for r in rows)
-                  for k in ("transliteration", "native", "english")}
+                  for k in forms}
         out["tokenizers"][m["name"]] = {
             "family": m["family"], "tokens": counts,
             "tokens per word": round(counts["transliteration"] / totals["words"], 3),
@@ -175,7 +178,9 @@ def measure(panel: dict) -> dict:
             "native over transliteration": round(counts["native"]
                                                  / counts["transliteration"], 3),
             "transliteration over English": round(counts["transliteration"]
-                                                  / counts["english"], 3)}
+                                                  / counts["english"], 3),
+            "transliteration over English with the envelope": round(
+                counts["transliteration"] / counts["explanation"], 3)}
     return out
 
 

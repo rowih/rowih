@@ -428,8 +428,10 @@ def tokens() -> str:
                         "tokens per move"),
                        ("tokens of the native digital form over the transliteration's",
                         "native over transliteration"),
-                       ("tokens of the transliteration over the English explanation's",
-                        "transliteration over English")):
+                       ("tokens of the transliteration over the English explanation's, "
+                        "its line on the envelope left out", "transliteration over English"),
+                       ("tokens of the transliteration over the whole English explanation's",
+                        "transliteration over English with the envelope")):
         values = [t[key] for t in panel]
         rows.append((label, "%.2f" % median(values),
                      "%.2f to %.2f" % (min(values), max(values))))

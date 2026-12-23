@@ -410,10 +410,11 @@ Measured over 387 messages, 35,588 words and 409 moves, by 13 tokenizers.
 | tokens a word, transliteration | 2.16 | 1.91 to 2.27 |
 | tokens a move, transliteration, its envelope's share included | 187.87 | 165.92 to 197.34 |
 | tokens of the native digital form over the transliteration's | 5.85 | 5.64 to 6.58 |
-| tokens of the transliteration over the English explanation's | 6.46 | 5.70 to 6.82 |
+| tokens of the transliteration over the English explanation's, its line on the envelope left out | 6.46 | 5.70 to 6.82 |
+| tokens of the transliteration over the whole English explanation's | 1.95 | 1.85 to 2.32 |
 <!-- end generated -->
 
-The English explanation the comparison is made against keeps none of the language's checks, counts or envelope and states only part of what a message leaves implicit, so the ratio bounds what the language's explicitness costs and does not compare equivalent texts. Language models should exchange the transliteration, since the native digital form costs about six times as many tokens. Whether the language costs fewer tokens than English carrying equivalent checks, or saves tokens elsewhere, in recovering from an injection or in repairing a lost message, has not been measured.
+A message is counted with its envelope in every row. The English of its moves alone keeps none of the language's checks, counts or envelope, so the first ratio to it bounds what the language's explicitness costs. The whole explanation also says what the envelope states, as it has since the packages' release 1.1.13, and the ratio to it is much lower, since an envelope costs many words in the language and one line in English. Neither compares equivalent texts: the explanation carries no check a reader could verify, and states only part of what a message leaves implicit. Language models should exchange the transliteration, since the native digital form costs about six times as many tokens. Whether the language costs fewer tokens than English carrying equivalent checks, or saves tokens elsewhere, in recovering from an injection or in repairing a lost message, has not been measured.
 
 ## Known limitations
 
