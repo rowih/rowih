@@ -364,8 +364,11 @@ def test_the_page_s_figures_are_the_specification_s():
     for figure in ("7,191,009", "85,446,810", "140,393", "14 messages", "2.16", "5.85",
                    "387 messages", "thirteen tokenizers"):
         assert figure in page, figure
-    ratio = re.search(r"English explanation's \| ([0-9.]+) \|", spec).group(1)
-    assert "about %.1f times" % float(ratio) in page
+    moves = re.search(r"explanation's, its line on the envelope left out \| ([0-9.]+) \|", spec)
+    whole = re.search(r"whole English explanation's \| ([0-9.]+) \|", spec)
+    assert ("about %.1f times the tokens of an English explanation of its moves"
+            % float(moves.group(1))) in page
+    assert round(float(whole.group(1))) == 2 and "about twice those of the whole" in page
     assert "make 60 demands" in spec and "60 demands" in page
     assert "all 94 planted defects are caught" in spec and "all 94 are caught" in page
     assert "| **entries in all** | 874 |" in lexicon and "874 entries" in page
