@@ -5,8 +5,10 @@ view over fault runs (`inv.precedence-agreed`); relays that keep provenance
 (`inv.provenance-monotone`); and the external origin of what an agent read kept on what it
 asks (`inv.external-origin-kept`). Each invariant test cites the requirements its
 invariant serves."""
+import json
 import random
 
+import pytest
 from hypothesis import given, settings, strategies as st
 
 from rowih import api, conventions as C, coordination as K, relay as R
@@ -458,6 +460,36 @@ def test_a_relay_written_by_a_view_is_the_corpus_relay():
     written = GEN.message([R.relay_position(view.entries[("1", "1")])], sender=2,
                           recipients=(3,), time=str(T0 + 60))
     assert api.parse(written).normal_text == api.parse(TEXTS[(item["id"], 2)]).normal_text
+
+
+def test_a_position_too_deep_to_relay_is_refused_and_its_message_relayed():
+    """A report puts a position two units deeper than its author did. One that would pass
+    the maximum of nesting was written all the same, and every hearer refused it."""
+    view = View("2")
+    view.hear(TEXTS[("d01-simple-fact", 1)])
+    (entry,) = view.entries.values()
+    with pytest.raises(ValueError, match="d.parser.maximum.*relayed byte for byte"):
+        R.relay_position(entry)
+    whole = GEN.message([R.relay_message(TEXTS[("d01-simple-fact", 1)],
+                                        entry.handle[0])], sender=2,
+                        recipients=(3,))
+    assert api.parse(whole).diagnostics == []
+
+
+def test_a_relayed_position_holds_no_digit_of_its_author_s_clock_past_the_millisecond():
+    """A time worked out from the author's clock ("twenty minutes ago") carried every digit
+    of it into the relay, where the relay is otherwise free of how its author wrote."""
+    def relayed(time):
+        view = View("2")
+        assert view.hear(GEN.message(READ.moves(
+            "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (OBSERVATION-TIME 1 "
+            "MINUTE AGO) %s))" % CONTENTS[1]), sender=1, recipients=(2,), time=time)) == []
+        return GEN.message([R.relay_position(view.entries[("1", "1")])], sender=2,
+                           recipients=(3,), time=str(T0 + 60))
+    texts = [relayed("%d.%s" % (T0, f)) for f in ("1231", "123456", "1239")]
+    assert len(set(texts)) == 1 and relayed("%d.123" % T0) != texts[0]
+    assert api.parse(texts[0]).diagnostics == []
+    assert '"%d.124"' % (T0 - 60) in json.dumps(api.parse(texts[0]).normal)
 
 
 def test_vouching_leaves_the_original_source():

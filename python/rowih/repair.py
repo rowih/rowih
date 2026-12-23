@@ -30,11 +30,10 @@ lacks of it, with what it understands
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from decimal import ROUND_CEILING, Decimal
 
 from .checker import move_class
 from .data import load
-from .temporal import moment
+from .temporal import moment, to_the_millisecond
 from .view import View
 
 OPEN, ACKNOWLEDGED, UNACKNOWLEDGED = "open", "acknowledged", "unacknowledged"
@@ -459,6 +458,5 @@ def _parts(wanted: list) -> list:
 def _time_text(when: float) -> str:
     """A clock's reading as a message states it: to the millisecond, rounded up, so that
     nothing the message says was observed or inferred by then comes after it."""
-    text = str(Decimal(repr(float(when))).quantize(Decimal("0.001"), ROUND_CEILING))
-    return text.rstrip("0").rstrip(".")
+    return to_the_millisecond(when)
 

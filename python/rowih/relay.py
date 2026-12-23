@@ -25,7 +25,7 @@ from .data import load
 from .lexer import decode_payload
 from .moves import resolve_deixis
 from .notation import Printer, Reader
-from .temporal import UNIT_SECONDS
+from .temporal import UNIT_SECONDS, to_the_millisecond
 
 UNSTATED = {"g.standing.basis.unstated", "g.standing.strength.unstated"}
 
@@ -34,7 +34,9 @@ def relay_position(entry, lang=None) -> dict:
     """The relayer's move reporting `entry`, a position its author asserted, as a move
     tree for the generator: an assertion on report from the author, the relayer added,
     no strength claimed, and the author's assertions carried whole as what the author
-    holds."""
+    holds. The report puts the position two units deeper than its author did, so one
+    that would pass a maximum of the protocol there, or whose words its register would
+    not admit there, is refused: its message is relayed byte for byte."""
     lang = lang or load()
     printer = Printer(lang)
     author = entry.handle[0]
@@ -51,7 +53,22 @@ def relay_position(entry, lang=None) -> dict:
                           % (author, h) for h in held)
     notation = ("(move ASSERTED-POSITION (assertion REPORT (SOURCE (term (party %s))) "
                 "(RELAYER (term SELF)) %s))" % (author, situations))
-    return Reader(lang).moves(notation)[0]
+    move = Reader(lang).moves(notation)[0]
+    refused = _unreadable(move, author, lang)
+    if refused:
+        raise ValueError("a hearer would refuse this position relayed (%s); its message is "
+                         "relayed byte for byte" % ", ".join(refused))
+    return move
+
+
+def _unreadable(move: dict, author: str, lang) -> list:
+    """The diagnostics that a relay draws by being one: the maxima it passes, and the
+    devices its register excludes."""
+    from .api import parse
+    from .generator import Generator
+    text = Generator(lang).message([move], sender=int(author) + 1, recipients=(int(author),))
+    return sorted({d.code for d in parse(text).diagnostics} & {
+        "d.parser.maximum", "d.checker.register-excludes-device"})
 
 
 def relay_message(text: str, sender: str, lang=None) -> dict:
@@ -94,26 +111,25 @@ def anchor_times(node, time: float):
     """The content with every time that depends on its move's communication time, now,
     an offset from it, or the communication time itself, written as the absolute time
     it denotes in the author's move, so that a relay sent later means what the author
-    meant. An offset in months or years has no exact length, and is not relayed so."""
+    meant. An offset in months or years has no exact length, and is not relayed so. A time
+    worked out from the author's clock is written to the millisecond, since the digits
+    beyond are the envelope's and no part of what the author asserted."""
     if isinstance(node, list):
         return [anchor_times(x, time) for x in node]
     if not isinstance(node, dict):
         return node
     kind = node.get("kind")
     if kind == "now" or (kind == "index" and short(node.get("index")) == "communication-time"):
-        return {"kind": "absolute", "number": _number(time)}
+        return {"kind": "absolute", "number": to_the_millisecond(time)}
     if kind == "offset":
         unit = short(node["unit"])
         if unit in ("month", "year"):
             raise ValueError("an offset in %ss is not relayed as a position" % unit)
         span = float(node["number"]) * UNIT_SECONDS[unit]
         hence = short(node["anchor"]) == "hence"
-        return {"kind": "absolute", "number": _number(time + span if hence else time - span)}
+        return {"kind": "absolute", "number": to_the_millisecond(time + span if hence
+                                                                 else time - span)}
     return {k: anchor_times(v, time) for k, v in node.items()}
-
-
-def _number(x: float) -> str:
-    return str(int(x)) if float(x).is_integer() else repr(float(x))
 
 
 # ---------------------------------------------------------------- the provenance graph

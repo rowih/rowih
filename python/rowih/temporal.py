@@ -12,6 +12,8 @@ bound, O(c * n^2) for c bounds over n endpoints, both bounded by the message max
 The arithmetic is IEEE double in the same order as the TypeScript checker's."""
 from __future__ import annotations
 
+from decimal import ROUND_CEILING, Decimal
+
 UNIT_SECONDS = {"second": 1.0, "minute": 60.0, "hour": 3600.0, "day": 86400.0,
                 "week": 604800.0, "month": 2629746.0, "year": 31556952.0}
 
@@ -78,6 +80,13 @@ def moment(number: str) -> float | None:
     states none, as a ratio to zero does not."""
     value = seconds(number)
     return value[0] if value is not None and value[0] == value[1] else None
+
+
+def to_the_millisecond(when: float) -> str:
+    """A moment as a message states it: to the millisecond, rounded up, so that a
+    message is never dated before what it reports."""
+    text = str(Decimal(repr(float(when))).quantize(Decimal("0.001"), ROUND_CEILING))
+    return text.rstrip("0").rstrip(".")
 
 
 def add_weights(a, b):

@@ -2,6 +2,19 @@
 
 This file records each release of Rowih, the newest first. An entry states the release's version and date, the parts it affects, the change, the reason, the compatibility impact and the migration it requires, as the rule of change requires ([How Rowih changes](governance/README.md#the-rule-of-change)). The language, the lexicon, the protocol, the phonology, the writing system and each dialect carry versions of their own, and the packages `rowih` carry theirs under semantic versioning ([Versions and releases](governance/README.md#versions-and-releases)). A release of this repository is numbered by its packages and tagged with that number, as `v1.1.0`.
 
+## 1.1.14, 2026-12-23
+
+A relayed position is one its hearer can read, and does not give away its author's clock.
+
+- **Parts:** the Python package `rowih`, at 1.1.14; the specification's section on relaying ([Relaying](specification/protocol.md#relaying)). The TypeScript package, which has no relay, changes only in its number. Language 1.0, lexicon 1.0, protocol 0.5, phonology 0.3, writing system 0.2 and every dialect are unchanged.
+- **Change:**
+  - `relay_position`, which reports that an author holds a position, refuses with a `ValueError` where the report would pass a maximum of the protocol, or would hold a word its register does not admit. It returned a move that every hearer refused.
+  - A time that the relay works out from its author's communication time, as for *twenty minutes ago*, is written to the millisecond, rounded up. It was written with every digit of the author's clock.
+- **Dependencies:** none changed.
+- **Reason:** a report puts what it relays two levels deeper than its author did, and the protocol admits five. Of 1,911 positions in the project's corpora, 624 pass that maximum or the maximum of words when relayed so, and 10 hold a word the report's register does not admit. The digits of the clock went into 61, though the author had not asserted them; the same digits in an envelope can carry a hidden message.
+- **Compatibility impact:** no message reads or checks differently. A program that calls `relay_position` may now receive an error where it received a move no hearer would accept.
+- **Migration:** where `relay_position` refuses, relay the message itself, byte for byte, with `relay_message`.
+
 ## 1.1.13, 2026-12-23
 
 The English explanation shows the message's envelope.
