@@ -8,7 +8,7 @@ from . import convention_rules, figure_rules, register_rules, registers
 from . import discourse_rules as rules
 from .data import Language
 from .diagnostics import Diagnostic
-from .temporal import Temporal, situation_aspect
+from .temporal import Temporal, moment, situation_aspect
 
 IN_FORCE_KINDS = {
     ("issue", "request"), ("normative-entry", "commitment"), ("normative-entry", "obligation"),
@@ -437,10 +437,7 @@ class Checker:
     def communication_time(self):
         if self.envelope is None:
             return None
-        try:
-            return float(self.envelope.time.text)
-        except ValueError:
-            return None
+        return moment(self.envelope.time.text)
 
     def point(self, s: dict, comm):
         unit_seconds = {"second": 1, "minute": 60, "hour": 3600, "day": 86400,

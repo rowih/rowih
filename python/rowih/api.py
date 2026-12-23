@@ -456,15 +456,10 @@ def analyze(text: str) -> dict:
     derived times, the entries and messages it depends on, and what its speaker answers
     for and mentions through its figures (specification/meaning.md#figures)."""
     from .figures import answers_for, sources
-    from .temporal import derived
+    from .temporal import derived, moment
     from .view import dependencies
     a = parse(text)
-    comm = None
-    if a.message is not None:
-        try:
-            comm = float(a.message.envelope.time.text)
-        except ValueError:
-            comm = None
+    comm = moment(a.message.envelope.time.text) if a.message is not None else None
     lang = data.load()
     return {"analysis": a, "measurements": {"words": len(a.words), "moves": len(a.moves),
                                             "diagnostics": len(a.diagnostics)},
@@ -508,6 +503,7 @@ def translate(text: str, to: str = "english", record: dict | None = None) -> tup
         return "", [], a.diagnostics
     e = English(sender=a.message.envelope.sender.text)
     lines = [e.move(n) for n in a.normal]
+    lines.append(e.envelope(a.message.envelope, a.confidence))
     lines.append("(an explanation made by this receiver; a view, not the language)")
     return "".join(line + "\n" for line in lines), [], a.diagnostics
 

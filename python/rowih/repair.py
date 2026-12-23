@@ -30,9 +30,11 @@ lacks of it, with what it understands
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from decimal import ROUND_CEILING, Decimal
 
 from .checker import move_class
 from .data import load
+from .temporal import moment
 from .view import View
 
 OPEN, ACKNOWLEDGED, UNACKNOWLEDGED = "open", "acknowledged", "unacknowledged"
@@ -144,7 +146,9 @@ class Participant:
             if a.statement is None or a.diagnostics or \
                     env.recipients[0].text != self.number:
                 return a.diagnostics
-            self.answer(env.sender.text, a.statement, float(env.time.text))
+            when = moment(env.time.text)
+            if when is not None:        # a statement of no moment settles nothing
+                self.answer(env.sender.text, a.statement, when)
             return []
         diags = self.view.receive(a)
         sender = env.sender.text
@@ -453,5 +457,8 @@ def _parts(wanted: list) -> list:
 
 
 def _time_text(when: float) -> str:
-    return str(int(when)) if float(when).is_integer() else repr(float(when))
+    """A clock's reading as a message states it: to the millisecond, rounded up, so that
+    nothing the message says was observed or inferred by then comes after it."""
+    text = str(Decimal(repr(float(when))).quantize(Decimal("0.001"), ROUND_CEILING))
+    return text.rstrip("0").rstrip(".")
 

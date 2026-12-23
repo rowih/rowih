@@ -11,7 +11,7 @@ import { Diagnostic, Span } from "./diagnostics.ts";
 import { type Envelope } from "./syntax.ts";
 import { nameFreeKey } from "./normal.ts";
 import { pyFloat, pyStr, sortedStrings } from "./pyformat.ts";
-import { situationAspect, Temporal } from "./temporal.ts";
+import { moment, situationAspect, Temporal } from "./temporal.ts";
 import { get, Spell, type Tree, truthy } from "./tree.ts";
 import * as conventions from "./conventionRules.ts";
 import * as figureRules from "./figureRules.ts";
@@ -502,7 +502,7 @@ export class Checker {
 
   communicationTime(): number | null {
     if (this.envelope === null) return null;
-    return pyFloat(this.envelope.time.text);
+    return moment(this.envelope.time.text);
   }
 
   point(s: Tree, comm: number | null): number | null {

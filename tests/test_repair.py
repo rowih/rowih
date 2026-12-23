@@ -10,7 +10,7 @@ import pytest
 from rowih import api
 from rowih.data import load
 from rowih.notation import Reader
-from rowih.repair import ACKNOWLEDGED, UNACKNOWLEDGED, Participant
+from rowih.repair import ACKNOWLEDGED, UNACKNOWLEDGED, Participant, _time_text
 from rowih.writer import Writer
 
 import fault_runs as F
@@ -60,6 +60,29 @@ def test_a_protocol_message_takes_no_serial_and_adds_no_entry():
     env = W.envelope(sender=2, recipients=(1,), identifier=0, first_entry=0)
     codes = [d.code for d in api.parse(W.message(env, [statement], integrity=False)).diagnostics]
     assert codes == ["d.checker.integrity-value-required"]
+
+
+@pytest.mark.parametrize("time,answered", [
+    ("1759622431", True), ("3519244862/2", True), ("1759622431.12345", True), ("1/0", False)])
+def test_a_statement_is_answered_whatever_form_its_time_takes(time, answered):
+    """A time may be any number, a ratio among them, and a participant that receives one
+    neither fails on it nor loses the acknowledgement; one that states no moment settles
+    nothing."""
+    p = Participant("1", lambda: 1759622400.0)
+    p.send(READ.moves("(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation "
+                      "run (UNDERGOER (term service)))))"), ["2"])
+    env = W.envelope(sender=2, recipients=(1,), time=time, identifier=0, first_entry=0)
+    text = W.message(env, [W.statement("holds", [("channel", (2,), (1,))])])
+    assert api.parse(text).diagnostics == []
+    assert p.receive(text) == []
+    assert (p.state_of(1)["2"] == ACKNOWLEDGED) is answered
+
+
+@pytest.mark.parametrize("when,text", [
+    (1759622400.0, "1759622400"), (1759622400.5, "1759622400.5"), (0.0, "0"), (10.0, "10"),
+    (1761300000.123456, "1761300000.124"), (1761300000.123, "1761300000.123")])
+def test_a_participant_states_its_time_to_the_millisecond_rounded_up(when, text):
+    assert _time_text(when) == text
 
 
 def test_a_statement_is_read_whatever_version_its_message_states():

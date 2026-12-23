@@ -17,6 +17,7 @@ from .register_rules import shared_context
 from .moves import (UNITS, _bare, _nodes, deadline_of, dependencies, find_named,  # noqa: F401
                     participant_binding, precedes, references, resolve_deixis, restates,
                     strip_name)
+from .temporal import moment
 from .tree import strip_private
 
 
@@ -156,10 +157,7 @@ class View:
         self.messages.add((sender, str(first)))
         self.participants.add(sender)
         self.participants.update(recipients)
-        try:
-            time = float(env.time.text)
-        except ValueError:
-            time = None
+        time = moment(env.time.text)
         diags = []
         dialects = tuple(d[0] for d in analysis.named.get("dialects", ()))
         for i, (t, n) in enumerate(zip(analysis.moves, analysis.normal)):

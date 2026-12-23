@@ -5,6 +5,9 @@ what a speaker leaves to a default is left unsaid and nothing stated is dropped.
 import glob
 import os
 import re
+from datetime import datetime
+
+import pytest
 
 from rowih import api, data, formation, normal
 from rowih.checker import entry_kind, short
@@ -373,3 +376,84 @@ def test_every_value_not_left_to_a_default_is_said_over_the_corpus():
                 if not said(english, member, line):
                     unsaid.append((os.path.basename(path), member, line))
     assert paths == len(files) > 2000 and checked > 10000 and unsaid == []
+
+
+# ---------------------------------------------------------------- the envelope
+
+MOVE = "(move ASSERTED-POSITION (assertion OBSERVATION CERTAIN (situation run " \
+    "(UNDERGOER (term service)))))"
+
+
+def envelope_line(time="1759622400", recipients=(2,), first_entry=1, **options) -> str:
+    text = GEN.message(READ.moves(MOVE), sender=1, recipients=recipients, identifier=7,
+                       first_entry=first_entry, time=time, **options)
+    assert api.parse(text).diagnostics == []
+    explained = api.translate(text)[0].splitlines()
+    assert len(explained) == 3      # the move, the envelope and the mark of a view
+    return explained[1]
+
+
+def test_the_envelope_is_said_after_the_moves():
+    assert envelope_line() == (
+        "(envelope: agent 1 to agent 2, sent 2025-10-05T00:00:00Z; message 7 on this "
+        "channel, its first entry 1; language 1.0, lexicon 1.0, protocol 0.5; integrity "
+        "check value matches)")
+
+
+@pytest.mark.parametrize("time,said", [
+    ("0", "sent 1970-01-01T00:00:00Z;"),
+    ("-86400", "sent 1969-12-31T00:00:00Z;"),
+    ("1759622400.5", "sent 2025-10-05T00:00:00.5Z;"),
+    ("1759622400.120", "sent 2025-10-05T00:00:00.120Z;"),
+])
+def test_a_time_in_the_usual_form_is_said_as_a_date(time, said):
+    assert said in envelope_line(time=time)
+
+
+@pytest.mark.parametrize("time", [
+    "1759622400.1234", "1759622400.0000", "17596224001234567e-7", "1.7596224e9",
+    "3519244800/2", "-1.5", "999999999999", "9" * 40])
+def test_a_time_in_any_other_form_is_given_as_written_and_said_to_be_unusual(time):
+    """Each of these is valid and holds digits, or a form, a date would not show."""
+    assert "sent at %s, a time not in the usual form;" % time in envelope_line(time=time)
+
+
+def test_no_number_of_the_envelope_is_left_unsaid():
+    """The numbers a sender could fill with more than they need: before the envelope was
+    said, a message carrying one had the same explanation as a message without it."""
+    number = 7 * (10 ** 39)
+    assert "to agents 2, %d, sent" % number in envelope_line(recipients=(2, number))
+    assert "its first entry %d;" % number in envelope_line(first_entry=number)
+
+
+def test_what_else_an_envelope_states_is_said():
+    conformance = os.path.join(ROOT, "corpus", "conformance", "%s.txt")
+    negative = os.path.join(ROOT, "corpus", "negative", "%s.txt")
+    for path, said in [
+            (conformance % "e8-acknowledgement.4", "; a protocol message; "),
+            (conformance % "e8-authenticated-forward.1",
+             "; signed by scheme 1 in 64 bytes, not verified here; "),
+            (conformance % "s02-infer.1", "; semantic check value stated; "),
+            (negative % "n100-register-bound-without-integrity", "; no integrity check value)"),
+            (negative % "n23-integrity-value-wrong", "; integrity check value does not match)"),
+            (negative % "n123-dialect-under-another-digest",
+             "; dialect 2 0.2; integrity check value not compared)")]:
+        with open(path, encoding="utf-8") as f:
+            assert said in api.translate(f.read())[0].splitlines()[-2], path
+
+
+def test_two_messages_whose_envelopes_differ_never_have_one_explanation():
+    """Over the corpus: every message's envelope line gives back the envelope's values."""
+    for path in sorted(glob.glob(os.path.join(ROOT, "corpus", "conformance", "*.txt"))):
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+        env, line = api.parse(text).message.envelope, api.translate(text)[0].splitlines()[-2]
+        found = re.match(r"\(envelope: agent (\d+) to agents? ([\d, ]+), sent (\S+)Z; ", line)
+        assert found.group(1) == env.sender.text
+        assert found.group(2).split(", ") == [r.text for r in env.recipients]
+        date = datetime.fromisoformat(found.group(3) + "+00:00")
+        assert date.timestamp() == float(env.time.text)
+        assert env.is_protocol or "message %d on this channel, its first entry %s; " % (
+            env.identifier.integer(), env.first_entry.text) in line
+        assert "language %s, lexicon %s, protocol %s;" % tuple(
+            v.text for v in env.version) in line

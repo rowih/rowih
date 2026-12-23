@@ -8,6 +8,9 @@ leaves to a default is left unsaid in English too and nothing a speaker or an en
 expansion states is dropped."""
 from __future__ import annotations
 
+import re
+from datetime import datetime, timedelta
+
 from . import formation, normal, senses
 from .checker import entry_kind, move_class, short
 from .data import Language, load
@@ -28,6 +31,8 @@ SUFFIXES = {"agent": "the one that does it", "undergoer": "the one it happens to
             "verbalisation": "to act by it", "adjectivisation": "of that kind",
             "honorific": "with deference", "causative": "make it happen",
             "reversative": "undo it", "repetitive": "again", "potential": "can be done"}
+# the usual form of a communication time: whole seconds, or a fraction to the millisecond
+USUAL_TIME = re.compile(r"0|-?[1-9][0-9]{0,11}|(0|[1-9][0-9]{0,11})\.[0-9]{1,3}")
 # the classes whose value is said as its situation's predicate
 PREDICATES = ("g.attitudes-and-aims.kind-of-attitude", "g.force.kind-of-normative-entry",
               "g.situations-and-contents.structural-relation")
@@ -66,6 +71,33 @@ class English:
         self.sender = sender
         self.in_source = False      # within the source of a marked figure
         self.world = "actual"       # the world of the enclosing content
+
+    def envelope(self, env, confidence: str) -> str:
+        """What the envelope states, each value of it, since the moves' explanations hold
+        none: a reader of the English alone would otherwise not see a time, a number or a
+        signature that carries more than it needs to."""
+        to = [r.text for r in env.recipients]
+        parts = ["agent %s to agent%s %s, sent %s"
+                 % (env.sender.text, "s" if len(to) > 1 else "", ", ".join(to),
+                    sent(env.time.text)),
+                 "a protocol message" if env.is_protocol else
+                 "message %d on this channel, its first entry %s"
+                 % (env.identifier.integer(), env.first_entry.text),
+                 "language %s, lexicon %s, protocol %s"
+                 % tuple(v.text for v in env.version)]
+        parts += ["dialect %s %s" % (n.text, v.text) for n, v, _ in env.dialects]
+        if env.forwarded is not None:
+            parts.append("forwarded")
+        if env.semantic is not None:
+            parts.append("semantic check value stated")
+        if env.authentication is not None:
+            parts.append("signed by scheme %s in %d bytes, not verified here"
+                         % (env.authentication.scheme.text, len(env.authentication.signature)))
+        parts.append("no integrity check value" if env.integrity is None else
+                     "integrity check value %s" % {
+                         "verified": "matches", "lowered": "does not match"}.get(
+                             confidence, "not compared"))
+        return "(envelope: %s)" % "; ".join(parts)
 
     def value_word(self, member: str) -> str:
         """The words a value is said with."""
@@ -417,3 +449,17 @@ class English:
                 return "%s%s per %s" % (bound, s["number"], unit)
             return "for %s%s %s" % (bound, s["number"], unit)
         return "from %s until %s" % (self.spec(s["from"]), self.spec(s["until"]))
+
+
+def sent(time: str) -> str:
+    """A communication time as a date, where it is in the usual form; otherwise as the
+    message writes it, and said to be unusual, whether by its digits or by its form."""
+    if USUAL_TIME.fullmatch(time):
+        whole, _, fraction = time.partition(".")
+        try:
+            date = datetime(1970, 1, 1) + timedelta(seconds=int(whole))
+        except OverflowError:
+            pass
+        else:
+            return date.isoformat() + ("." + fraction if fraction else "") + "Z"
+    return "at %s, a time not in the usual form" % time

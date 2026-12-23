@@ -86,6 +86,13 @@ function seconds(number: string): [number, number] | null {
   return v === null ? null : [v, v];
 }
 
+/** The moment a communication time states, a ratio being its quotient; null where it
+ * states none, as a ratio to zero does not. */
+export function moment(number: string): number | null {
+  const value = seconds(number);
+  return value !== null && value[0] === value[1] ? value[0] : null;
+}
+
 class Network {
   nodes: string[] = [];
   dist = new Map<string, Map<string, Weight>>();

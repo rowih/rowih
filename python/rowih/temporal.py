@@ -73,6 +73,13 @@ def seconds(number: str):
         return None
 
 
+def moment(number: str) -> float | None:
+    """The moment a communication time states, a ratio being its quotient; None where it
+    states none, as a ratio to zero does not."""
+    value = seconds(number)
+    return value[0] if value is not None and value[0] == value[1] else None
+
+
 def add_weights(a, b):
     return (a[0] + b[0], a[1] + b[1])
 

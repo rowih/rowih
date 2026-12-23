@@ -512,7 +512,7 @@ def move_check_forms() -> str:
 def features() -> str:
     rows = [(f["number"], f["name"], f["flag"], f["introduced"], f["reason"])
             for f in load("language", "protocol.json")["features"]]
-    return table(("Number", "Feature", "Flag", "Since protocol", "Why"), rows)
+    return table(("Number", "Feature", "Flag", "Since language", "Why"), rows)
 
 
 def maxima() -> str:

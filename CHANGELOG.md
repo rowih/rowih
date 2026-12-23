@@ -2,6 +2,22 @@
 
 This file records each release of Rowih, the newest first. An entry states the release's version and date, the parts it affects, the change, the reason, the compatibility impact and the migration it requires, as the rule of change requires ([How Rowih changes](governance/README.md#the-rule-of-change)). The language, the lexicon, the protocol, the phonology, the writing system and each dialect carry versions of their own, and the packages `rowih` carry theirs under semantic versioning ([Versions and releases](governance/README.md#versions-and-releases)). A release of this repository is numbered by its packages and tagged with that number, as `v1.1.0`.
 
+## 1.1.13, 2026-12-23
+
+The English explanation shows the message's envelope.
+
+- **Parts:** the packages `rowih` for Python and TypeScript, at 1.1.13; the specification's description of the explanation ([The English explanation](specification/meaning.md#the-english-explanation)) and of what a reader of the meaning cannot see, and one heading in its table of features. Language 1.0, lexicon 1.0, protocol 0.5, phonology 0.3, writing system 0.2 and every dialect are unchanged.
+- **Change:**
+  - The explanation of a message ends with a line that says what its envelope states: sender, recipients, time, serial, first entry, releases, dialects, signature and check values. A time in the usual form is given as a date. A time with more than three decimal places, an exponent, a ratio, or a date outside the years 1 to 9999 is given as written and said not to be in the usual form.
+  - A `Participant` of the Python package that received a protocol message whose time was a ratio failed with a `ValueError`. It now reads the ratio as its quotient.
+  - Both packages compare a time written as a ratio with the times of what the message says. They left it out.
+  - A `Participant` states its own time to the millisecond, rounded up. It stated every digit of its clock.
+  - The protocol's table of features said *Since protocol* over releases of the language. It now says *Since language*.
+- **Dependencies:** none changed.
+- **Reason:** neither the normal form nor the explanation showed the envelope, whose numbers can carry far more than the message needs: 226 bits at the median in the decimal places of the time alone. The same digits fit in an exponent, a first entry or the number of a recipient that does not exist, so a limit on the time would not have been enough. A person or a program that reads the explanation now sees all of them. It must still judge whether a recipient exists, a number is due or a signature is good.
+- **Compatibility impact:** the explanation is never read back, but a program that takes its last line but one for a move's now finds the envelope's. A message whose time is a ratio, and whose content is dated after it, was accepted or refused as `d.checker.times-inconsistent`; it is now refused as `d.checker.ordered-times`. Every other message reads and checks as it did.
+- **Migration:** none.
+
 ## 1.1.12, 2026-12-23
 
 The English explanation shows what a new word is made of.

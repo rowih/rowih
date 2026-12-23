@@ -226,7 +226,7 @@ From major version 1, a language release reads every earlier release of its majo
 A **feature** is a mechanism added after the first release, which a reader may lack. A word belongs to a feature by its class, its own identifier or the grammatical category of its lexicon entry, and a conventional sense where a frame selects it. A reader lacking a **may-ignore** feature passes over its words in a move's head and keeps a word of it standing as content opaque; a reader lacking a **must-understand** feature rejects every move that uses it, `d.parser.feature-lacking`.
 
 <!-- generated: features -->
-| Number | Feature | Flag | Since protocol | Why |
+| Number | Feature | Flag | Since language | Why |
 |---|---|---|---|---|
 | 1 | time spans | must-understand | 0.2 | an interval's end, a time |
 | 2 | act words | must-understand | 0.5 | a word that stands for force values |

@@ -39,6 +39,29 @@ def test_negative_items_draw_their_codes_in_typescript():
         assert items[os.path.basename(path)[:-4]] in codes, path
 
 
+def test_both_implementations_order_a_standing_s_times_whatever_form_the_message_s_takes():
+    """`inv.ordered-times` under a communication time written as a ratio, which once
+    switched the comparison with it off."""
+    from rowih import data
+    from rowih.writer import Writer
+    writer = Writer(data.load())
+    texts = []
+    for name in ("n05-observation-after-inference", "n06-inference-after-communication"):
+        with open(os.path.join(ROOT, "corpus", "negative", name + ".txt"),
+                  encoding="utf-8") as f:
+            text = f.read()
+        env = api.parse(text).message.envelope
+        words = writer.envelope(env.sender.text, [r.text for r in env.recipients],
+                                "%d/2" % (2 * env.time.integer()),
+                                identifier=env.identifier.integer(),
+                                first_entry=env.first_entry.integer())
+        texts.append(writer.message(words, [text.splitlines()[1].split(" ")]))
+    for text, line in zip(texts, parity.typescript_records(texts)):
+        for codes in ([d.code for d in api.parse(text).diagnostics],
+                      [d["code"] for d in json.loads(line)["diagnostics"]]):
+            assert codes == ["d.checker.ordered-times"]
+
+
 def test_the_comparison_finds_a_planted_disagreement(monkeypatch):
     original = api.render
 
