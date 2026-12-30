@@ -24,9 +24,12 @@ def _read(path):
     return sys.stdin.read()
 
 
-def _report(diags) -> int:
+def _report(diags, warnings=()) -> int:
+    """Diagnostics and warnings on standard error. A warning leaves the status as it is."""
     for d in diags:
         print(d.as_text(), file=sys.stderr)
+    for w in warnings:
+        print("warning: " + w.as_text(), file=sys.stderr)
     return 1 if diags else 0
 
 
@@ -180,10 +183,10 @@ def main(argv=None) -> int:
         return _report(diags)
     a = api.parse(text, lexicon=getattr(args, "lexicon", None))
     if args.command == "validate":
-        return _report(a.diagnostics)
+        return _report(a.diagnostics, a.warnings)
     if args.command == "parse":
         sys.stdout.write(a.canonical)
-        return _report(a.diagnostics)
+        return _report(a.diagnostics, a.warnings)
     if args.command == "gloss":
         print(gloss_lines(a))
         return _report(a.diagnostics)
@@ -194,7 +197,7 @@ def main(argv=None) -> int:
             print("move %d: %s" % (i, ", ".join(k for k, v in c.items() if v)))
         print("normal form:")
         sys.stdout.write(a.normal_text)
-        return _report(a.diagnostics)
+        return _report(a.diagnostics, a.warnings)
     if args.command == "translate":
         out, changes, diags = api.translate(text, args.to)
         sys.stdout.write(out)
@@ -242,7 +245,7 @@ def _write(args) -> int:
         return 2
     if args.command == "write":
         sys.stdout.write(text)
-        return _report(diags)
+        return _report(diags, api.parse(text).warnings)
     for key in ("canonical form", "standard form", "compressed form",
                 "human-readable gloss", "transliteration", "native-script rendering"):
         print("== %s" % key)

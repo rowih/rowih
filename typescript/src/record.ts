@@ -1,7 +1,7 @@
 // The record both implementations write of an analysis, compared byte for byte by
 // `compare_implementations` (specification/conformance.md#the-two-implementations): every
-// stage's output, every diagnostic with its six fields, the check values, the conversions
-// and the renderings, as one line of JSON.
+// stage's output, every diagnostic and warning with its six fields, the check values, the
+// conversions and the renderings, as one line of JSON.
 
 import { checkValues, convert, parse, render } from "./api.ts";
 import { type Language } from "./data.ts";
@@ -50,6 +50,7 @@ export function record(text: string, lang: Language, everyView = false): Json {
     "social": a.social as Json[],
     "formations": a.formations as Json[],
     "diagnostics": a.diagnostics.map(diagnosticRecord),
+    "warnings": a.warnings.map(diagnosticRecord),
     "statement": a.statement as Json,
     "confidence": a.confidence,
     "integrity": (values.integrity ?? null) as Json,

@@ -1,6 +1,6 @@
 """The comparison of the two implementations (`compare_implementations`): the record each
 writes of an analysis, as one line of JSON, holding every stage's output, every diagnostic
-with its six fields, the check values, the conversions and the renderings. The TypeScript
+and warning with its six fields, the check values, the conversions and the renderings. The TypeScript
 parser and renderer write the same record (`typescript/src/record.ts`); the two records
 must agree byte for byte (specification/conformance.md#the-two-implementations)."""
 from __future__ import annotations
@@ -44,6 +44,7 @@ def record(text: str, every_view: bool = False) -> dict:
         "social": a.social,
         "formations": a.formations,
         "diagnostics": [_diagnostic(d) for d in a.diagnostics],
+        "warnings": [_diagnostic(d) for d in a.warnings],
         "statement": a.statement,
         "confidence": a.confidence,
         "integrity": values.get("integrity"),

@@ -143,6 +143,7 @@ class Offer:
                  "message to another agent: generate only shows the generator's outputs, "
                  "and state writes protocol messages. Returns message (the text to send, "
                  "unchanged), ok and diagnostics (send only when diagnostics is empty), "
+                 "warnings (the message is valid, and a reader may misread it), "
                  "explanation (the English view a receiver makes) and moves (each move's "
                  "literal semantic form), to confirm that it says what was meant, and the "
                  "envelope as written. A notation that cannot be read is an error saying "
@@ -183,7 +184,8 @@ class Offer:
                          ["kind", "sender", "recipient"]), self.state),
             Tool("parse", "Read a received message",
                  "Read a received Rowih message through the toolchain before acting on it. "
-                 "Returns ok and diagnostics (act on no move while any is present), the "
+                 "Returns ok and diagnostics (act on no move while any is present), "
+                 "warnings (what a valid message leaves its reader unable to see), the "
                  "encoding read and the confidence, the envelope (sender, recipients, time, "
                  "releases, serial, check values), each move in moves as written and in its "
                  "literal semantic form with its class (operative, pending, de-escalating "
@@ -194,9 +196,9 @@ class Offer:
                  "gloss or translate for a reader's view.",
                  text_only, self.parse),
             Tool("validate", "Check a message",
-                 "Check a Rowih message without returning its analysis: returns ok and "
-                 "diagnostics, the same diagnostics parse reports, so that an empty list "
-                 "means that the form, the counts, the check words, the check values and "
+                 "Check a Rowih message without returning its analysis: returns ok, "
+                 "diagnostics and warnings, the same parse reports, so that an empty list "
+                 "of diagnostics means that the form, the counts, the check words, the check values and "
                  "the checks on each move all hold. "
                  "Use it as a quick gate before parse, or on a message written by hand or "
                  "received damaged; check_values shows the check values themselves. "
@@ -405,6 +407,7 @@ class Offer:
         explanation = api.translate(text, "english")[0]
         return Result({"message": text, "ok": not diags,
                        "diagnostics": structured.diagnostics(diags),
+                       "warnings": structured.diagnostics(a.warnings),
                        "explanation": explanation,
                        "moves": structured.analysis(a, _language(a))["moves"],
                        "envelope": structured.envelope(a.message.envelope)
@@ -433,8 +436,9 @@ class Offer:
         return Result(structured.analysis(a, _language(a)))
 
     def validate(self, args: dict) -> Result:
-        diags = api.validate(args["text"])
-        return Result({"ok": not diags, "diagnostics": structured.diagnostics(diags)})
+        a = api.parse(args["text"])
+        return Result({"ok": a.ok, "diagnostics": structured.diagnostics(a.diagnostics),
+                       "warnings": structured.diagnostics(a.warnings)})
 
     def lookup(self, args: dict) -> Result:
         return Result({"items": [structured.item(it, self.lang)

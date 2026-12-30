@@ -2,6 +2,21 @@
 
 This file records each release of Rowih, the newest first. An entry states the release's version and date, the parts it affects, the change, the reason, the compatibility impact and the migration it requires, as the rule of change requires ([How Rowih changes](governance/README.md#the-rule-of-change)). The language, the lexicon, the protocol, the phonology, the writing system and each dialect carry versions of their own, and the packages `rowih` carry theirs under semantic versioning ([Versions and releases](governance/README.md#versions-and-releases)). A release of this repository is numbered by its packages and tagged with that number, as `v1.1.0`.
 
+## 1.2.0, 2026-12-30
+
+The tools warn when a conclusion does not say what it was drawn from.
+
+- **Parts:** the Python package `rowih` and the TypeScript package, both at 1.2.0; the specification's new section on [warnings](specification/conformance.md#the-warnings) and its paragraph on provenance ([Meaning](specification/meaning.md)); the skill. Language 1.0, lexicon 1.0, protocol 0.5, phonology 0.3, writing system 0.2 and every dialect are unchanged.
+- **Change:**
+  - The tools can now give warnings as well as diagnostics. A diagnostic refuses a message. A warning is advice about a valid one.
+  - There is one warning so far, `w.checker.premise-not-named`. It is given when a move claims something by inference and names no premise. Withdrawals, summaries and moves with the relation *concludes* draw none.
+  - An analysis holds its warnings in `warnings`. The server gives them with `write`, `parse`, `validate` and `analyze`. The commands of those names print them on standard error, and the exit status stays as it was.
+  - The specification says that an inference should name its premise, and the skill tells writers to name it.
+- **Dependencies:** none changed.
+- **Reason:** an agent may use a word in a sense of its own without knowing it, and then it cannot warn its reader. In an experiment, 91 of 96 readers came to believe something false when an answer named no premise, and 29 of 96 when it named one. An unrelated clause in the same place left 86 misled. One small language model played every reader, and the answers turned on twelve words, so the warning is advice and not a rule.
+- **Compatibility impact:** no message reads or checks differently, and every message that was valid still is. A program that compares the whole result of `parse`, or of the server's tools, finds one more field, `warnings`. `validate` and `write` of the Python package return what they returned before. The number rises to 1.2 because the packages offer something new.
+- **Migration:** none is needed. A writer that sees the warning names the premise with `(PREMISE (names A N KIND STATUS))`, or states the fact itself with `(PREMISE (situation ...))`.
+
 ## 1.1.15, 2026-12-23
 
 The English explanation says what a message leaves out.

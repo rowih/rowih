@@ -22,6 +22,10 @@ export class Span {
   }
 }
 
+/** What a warning says of the message it is about, in the field where a diagnostic says
+ * how the message can be recovered. */
+export const STANDS = "the message is valid";
+
 export interface DiagnosticFields {
   expected?: string[];
   detected?: string[];

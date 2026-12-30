@@ -326,6 +326,24 @@ A diagnostic has a **code**, `d.` followed by the stage that raised it and its n
 
 The registry is that of the canonical implementation, and a test holds every code in it to a rule that raises it. The canonical implementation's participant also reports the diagnostics of its view, `d.view.held`, `d.view.expectation-not-met`, `d.view.crossing`, `d.view.crossed`, `d.view.handle-repeated`, `d.view.forwarded`, `d.view.damaged`, `d.view.applied-before`, `d.view.serial-reused`, `d.view.summary-standing`, `d.view.deadline-passed`, `d.view.participant-bound`, `d.view.term-defined` and `d.view.authentication-failed` ([The record and discourse](discourse.md)), and its conversion between registers reports `d.convert.ill-formed`, `d.convert.record-needed` and `d.convert.register-cannot-carry`.
 
+### The warnings
+
+A **warning** is advice about a valid message. It points to something the message leaves out that its reader may need. It refuses nothing: the message keeps its meaning, a hearer applies it as usual, and a program that asks only for diagnostics sees no difference. A warning has the same fields as a diagnostic, its code begins with `w.`, and its recoverability says *the message is valid*. A message that draws a diagnostic therefore draws no warning. An implementation need not give warnings, and none may refuse a message because of one.
+
+<!-- generated: warnings -->
+| Code | Condition |
+|---|---|
+| `w.checker.premise-not-named` | a claim made by inference that names no premise, so that a reader cannot see what it was drawn from |
+<!-- end generated -->
+
+There is one warning so far. An agent that says *the file is safe* by inference, and does not say what it inferred this from, may mean something else by *safe* than its reader does, and the reader has no way to notice. The writer mends this by naming the premise: `(PREMISE (names 1 4 ASSERTED-POSITION EXPECTED-STATUS-OF-AN-ENTRY.IN-FORCE))` points to an entry of the record, and `(PREMISE (situation ...))` states the fact itself.
+
+Three kinds of move draw no warning, although they state an inference and no premise:
+
+- a move that withdraws a claim, since it has to repeat the claim as it was made;
+- a summary, since it names the entries it sums up;
+- a move that names an entry with the relation *concludes*, since it says there what it concludes from.
+
 ## The interfaces
 
 ### The Python package
@@ -334,8 +352,8 @@ The package `rowih` needs Python 3.12 or later and has no dependency at run time
 
 | Function | What it does |
 |---|---|
-| `parse(text, encoding=None, lexicon=None, reader=None)` | Analyses a message, under the releases it names and those the reader holds, and returns its analysis: words, moves, classes, normal forms, social components, diagnostics, check values, what the reader lacked, the deprecated words used and the reader's confidence |
-| `validate(text)` | Returns the diagnostics |
+| `parse(text, encoding=None, lexicon=None, reader=None)` | Analyses a message, under the releases it names and those the reader holds, and returns its analysis: words, moves, classes, normal forms, social components, diagnostics, warnings, check values, what the reader lacked, the deprecated words used and the reader's confidence |
+| `validate(text)` | Returns the diagnostics; the warnings are in `parse(text).warnings` |
 | `normalise(text)` | Returns the normal text and the diagnostics |
 | `check_values(text)` | Returns each check value stated and computed |
 | `convert(text, to)` | Converts to the transliteration, the canonical serialisation, the native digital form, or a JSON export marked as a view |
@@ -357,12 +375,12 @@ An `Envelope` holds the values a writer gives beside the moves: the sender, the 
 
 ### The command line
 
-The command `rowih` reads a file, or standard input where none is given, prints diagnostics to standard error, and exits with status 0 where no diagnostic was drawn, 1 where one was, and 2 on misuse.
+The command `rowih` reads a file, or standard input where none is given, prints diagnostics to standard error, and exits with status 0 where no diagnostic was drawn, 1 where one was, and 2 on misuse. The commands `parse`, `validate`, `analyze` and `write` also print warnings there, each after the word *warning*. A warning does not change the status.
 
 | Command | What it does |
 |---|---|
 | `rowih parse [FILE] [--lexicon V]` | Prints the canonical serialisation of what was received |
-| `rowih validate [FILE]` | Prints only diagnostics |
+| `rowih validate [FILE]` | Prints only diagnostics and warnings |
 | `rowih tokenize [FILE] [--lexicon V]` | Prints each word's location, form and identifier |
 | `rowih gloss [FILE]` | Prints the gloss of each move |
 | `rowih analyze [FILE]` | Prints the encoding, the words, each move's class and the normal form |
@@ -388,7 +406,7 @@ The TypeScript package exports `parse`, `validate`, `normalise`, `checkValues`, 
 
 The command `rowih serve` is a server of the Model Context Protocol over standard input and output, written on Python's standard library. It serves revision 2026-07-28, in which every request states its protocol version and the client's capabilities in its `_meta` and no session is opened, and, for a client that opens with `initialize`, the revisions 2025-11-25, 2025-06-18, 2025-03-26 and 2024-11-05 that open a session with that handshake. A request that states another version is refused with the versions the server supports.
 
-Its tools are the functions of the Python package, one each, under the functions' names: `write`, `state`, `parse`, `validate`, `lookup`, `translate`, `gloss`, `normalise`, `check_values`, `analyze`, `discourse`, `generate`, `convert`, `render`, `speak`, `sound`, `tokenize` and `version`. Each checks its arguments against its schema, calls its function and gives the result as structured data, adding nothing to it; `write` also gives the message's English explanation and the literal semantic form of each move, so that a writer can confirm that the message says what was meant, and `parse` gives each move as written and in its literal semantic form with its class. A `write` that states no time takes the current time. An argument that does not meet the schema, or a writer's input that cannot be written, is a tool error that names what is wrong, and an unknown tool is an error of the protocol. `translate` takes no record of entries, so a conversion that needs one reports `d.convert.record-needed`. Every tool reads only and touches nothing outside the process.
+Its tools are the functions of the Python package, one each, under the functions' names: `write`, `state`, `parse`, `validate`, `lookup`, `translate`, `gloss`, `normalise`, `check_values`, `analyze`, `discourse`, `generate`, `convert`, `render`, `speak`, `sound`, `tokenize` and `version`. Each checks its arguments against its schema, calls its function and gives the result as structured data, adding nothing to it; `write` also gives the message's English explanation and the literal semantic form of each move, so that a writer can confirm that the message says what was meant, and `parse` gives each move as written and in its literal semantic form with its class. `write`, `parse`, `validate` and `analyze` also give the warnings. A `write` that states no time takes the current time. An argument that does not meet the schema, or a writer's input that cannot be written, is a tool error that names what is wrong, and an unknown tool is an error of the protocol. `translate` takes no record of entries, so a conversion that needs one reports `d.convert.record-needed`. Every tool reads only and touches nothing outside the process.
 
 Its resources are the grammar summary, `rowih://grammar`, which lists every grammatical class a writer names with its members as the notation writes them, the act words and the function words; the lexicon listing, `rowih://lexicon`, which gives every word a writer can name, with how the notation writes it, its form and its meaning; and each chapter of this specification, `rowih://specification/` and the chapter's file name, such as `rowih://specification/notation`. The command `rowih summary` prints the first two, which `rowih.summary` generates from the data.
 

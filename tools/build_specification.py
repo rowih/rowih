@@ -387,6 +387,14 @@ def diagnostics() -> str:
                  [("`%s`" % code, stated_in_full(text)) for code, text in CODES.items()])
 
 
+def warnings() -> str:
+    """The registry of warnings, read from the canonical implementation."""
+    sys.path.insert(0, os.path.join(ROOT, "python"))
+    from rowih.diagnostics import WARNINGS
+    return table(("Code", "Condition"),
+                 [("`%s`" % code, stated_in_full(text)) for code, text in WARNINGS.items()])
+
+
 def mutants() -> str:
     """Each planted defect, the invariant or failure it plants, and whether the tests
     caught it, from the report of the last run."""
@@ -550,6 +558,7 @@ BLOCKS: dict = {
     "writing-metrics": writing_metrics,
     "dialects": dialects,
     "diagnostics": diagnostics,
+    "warnings": warnings,
     "mutants": mutants,
     "suite": suite,
     "tokens": tokens,

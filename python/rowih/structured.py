@@ -43,7 +43,7 @@ def envelope(env) -> dict:
 
 def analysis(a, lang: Language) -> dict:
     """An analysis as a reader acts on it: whether the message drew no diagnostic, how far
-    what parsed is vouched for, the diagnostics, the envelope, each move as written and
+    what parsed is vouched for, the diagnostics, the warnings, the envelope, each move as written and
     in its literal semantic form (its normal form) with its class and its social and
     textual component, the protocol statement of a protocol message, the releases named
     and what the reader lacked of them, the deprecated words used, the meanings of the
@@ -55,6 +55,7 @@ def analysis(a, lang: Language) -> dict:
                       "class": [k for k, v in c.items() if v], "social": social})
     return {"ok": a.ok, "encoding": a.encoding, "confidence": a.confidence,
             "diagnostics": diagnostics(a.diagnostics),
+            "warnings": diagnostics(a.warnings),
             "envelope": envelope(a.message.envelope) if a.message is not None else None,
             "moves": moves, "statement": a.statement, "named": a.named,
             "lacking": a.lacking, "ignored": a.ignored, "deprecated": a.deprecated,

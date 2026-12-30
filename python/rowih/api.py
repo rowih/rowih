@@ -38,6 +38,8 @@ class Analysis:
     normal: list = field(default_factory=list)       # normal-form move trees
     classes: list = field(default_factory=list)      # computed class of each move
     diagnostics: list = field(default_factory=list)
+    # advice on a message, which leaves it valid (specification/conformance.md#the-warnings)
+    warnings: list = field(default_factory=list)
     canonical: str = ""
     normal_text: str = ""
     # the social and textual component of each move: the act word and the idioms its
@@ -130,6 +132,8 @@ def parse(text: str, encoding: str | None = None, lexicon: str | None = None,
     a.formations = [{"form": w.form, "meaning": formation.compose(w.morphemes, lang)}
                     for w in a.words if w.kind == "formation"]
     a.diagnostics += _check_values(a, lang)
+    if a.diagnostics:
+        a.warnings = []         # a warning says that the message is valid
     return a
 
 
@@ -180,13 +184,13 @@ def _interpret(a: Analysis, lang, reader) -> None:
                                     if features.flag(lang, f) == features.MUST]):
                 continue
             _pass_over(a, m, t, lang, lacking, used)
-        checker_mark = len(checker.diags)
+        checker_mark, warning_mark = len(checker.diags), len(checker.warnings)
         checker.check_move(t, sender)
         n = norm.move(t)
         if reader.lacking:
             late = features.used_by_reading(t, norm.resolved, lang) & reader.lacking
             if _reject(a, m, lang, sorted(late)):
-                del checker.diags[checker_mark:]
+                del checker.diags[checker_mark:], checker.warnings[warning_mark:]
                 continue
         kept.append(m)
         a.moves.append(t)
@@ -207,6 +211,7 @@ def _interpret(a: Analysis, lang, reader) -> None:
         lines.append(" ".join(spell.move(n)))
     a.message.moves = kept
     a.diagnostics += checker.diags
+    a.warnings = checker.warnings
     a.normal_text = "".join(line + "\n" for line in lines)
 
 
@@ -529,7 +534,8 @@ def write(meaning, envelope: Envelope, register: str | None = None,
     notation) under `envelope`, in `register` and `mode` as `generate` writes its
     transliteration, and signed where `signer`, a (scheme, sign) pair, is given; with the
     diagnostics of reading it back, which a writer checks before sending it, since the
-    generator writes what the notation states and the reader judges it."""
+    generator writes what the notation states and the reader judges it. The warnings are in
+    `parse(text).warnings`."""
     from .generator import Generator
     text = Generator().write(meaning, envelope, register=register, mode=mode,
                              holdings=holdings, diction=diction, signer=signer)

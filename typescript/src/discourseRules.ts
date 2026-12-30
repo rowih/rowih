@@ -1,10 +1,11 @@
 // The checker's rules for reference and discourse
 // (specification/discourse.md#summaries-and-confirmations): what a summary names and the
-// standing it states, the independence of a confirmation, and the statuses of a referent
-// where they apply. Each takes the checker whose diagnostics it adds to, as the canonical
-// implementation's `discourse_rules.py` does, statement for statement.
+// standing it states, the independence of a confirmation, the premise of an inference, and
+// the statuses of a referent where they apply. Each takes the checker whose diagnostics or
+// warnings it adds to, as the canonical implementation's `discourse_rules.py` does,
+// statement for statement.
 
-import { type Checker, entryKind, pyShort } from "./checker.ts";
+import { type Checker, entryKind, moveClass, pyShort } from "./checker.ts";
 import { sortedStrings } from "./pyformat.ts";
 import { get, type Tree, truthy } from "./tree.ts";
 
@@ -14,6 +15,9 @@ export const COLLECTIVE_PERSONS = new Set(["g.reference.person.inclusive-collect
 export const COLLECTIVE = new Set([...COLLECTIVE_PERSONS,
   "g.situations-and-contents.quantifier.collective"]);
 const LEXICON = "lexicon";
+const INFERENCE = "g.standing.basis.inference";
+const PREMISE = "g.standing.provenance-link.premise";
+const CONCLUDES = "lx.000579"; // the relation of a conclusion to the entry its move names
 
 /** A summary names every entry it summarises, by NAMES with its expectation and the
  * change NONE, and only a summary names more than one entry. */
@@ -57,6 +61,27 @@ export function checkConfirmation(checker: Checker, t: Tree, assertion: Tree): v
     (p) => p.kind === "filler" && p.role === "g.standing.provenance-link.source")) {
     checker.add("d.checker.confirmation-source", values[0],
       ["the independent source it rests on"]);
+  }
+}
+
+/** A claim made by inference that names no premise is valid and draws a warning, since its
+ * reader cannot see what it was drawn from (specification/meaning.md#standing-and-provenance).
+ * Three kinds of move draw none: one that withdraws a claim, which has to repeat it as it
+ * stands; a summary, which names the entries it sums up; and a conclusion from the entry it
+ * names. */
+export function checkPremise(checker: Checker, t: Tree, assertion: Tree): void {
+  const parts = assertion.parts as Tree[];
+  const basis = parts.filter((p) => get(p, "member") === INFERENCE);
+  if (!basis.length || parts.some((p) => get(p, "role") === PREMISE)) return;
+  const [adds] = entryKind(t.adds);
+  const change = (t.change as string[]).map((c) => pyShort(c));
+  const withdraws = moveClass(t)["de-escalating"] ||
+    (change[0] === "lowering" && adds === "nothing-beyond-its-own-record");
+  const concludes = truthy(get(t, "named")) && (t.relations as string[]).includes(CONCLUDES);
+  if (!(withdraws || concludes || adds === "summary")) {
+    checker.warn("w.checker.premise-not-named", basis[0],
+      ["a premise, the entry or the fact this was inferred from"],
+      "a reader cannot see what it was inferred from");
   }
 }
 

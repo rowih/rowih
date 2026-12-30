@@ -7,7 +7,7 @@
 // canonical ones are in their own module.
 
 import { type Language } from "./data.ts";
-import { Diagnostic, Span } from "./diagnostics.ts";
+import { Diagnostic, Span, STANDS } from "./diagnostics.ts";
 import { type Envelope } from "./syntax.ts";
 import { nameFreeKey } from "./normal.ts";
 import { pyFloat, pyStr, sortedStrings } from "./pyformat.ts";
@@ -168,6 +168,7 @@ export class Checker {
   envelope: Envelope | null;
   spell: Spell;
   diags: Diagnostic[] = [];
+  warnings: Diagnostic[] = [];
 
   private normaliserCache: Normaliser | null = null;
   named = new Map<number, Tree>(); // the named units of the move being checked
@@ -188,6 +189,13 @@ export class Checker {
     const span = get(node, "_span") as Span | null;
     this.diags.push(new Diagnostic(code, span, { expected: [...expected],
       detected: [...detected], note }));
+  }
+
+  /** Advice on a valid message, which refuses nothing
+   * (specification/conformance.md#the-warnings). */
+  warn(code: string, node: Tree, expected: string[] = [], note = ""): void {
+    this.warnings.push(new Diagnostic(code, get(node, "_span") as Span | null,
+      { expected: [...expected], recoverability: STANDS, note }));
   }
 
   checkMove(t: Tree, sender: string | null = null): void {
@@ -221,7 +229,10 @@ export class Checker {
     this.named = figureRules.namedUnits(t.constituents, new Map());
     for (const c of t.constituents) {
       this.node(c, bound, cls, adds === "summary");
-      if (c.kind === "assertion") rules.checkConfirmation(this, t, c);
+      if (c.kind === "assertion") {
+        rules.checkConfirmation(this, t, c);
+        rules.checkPremise(this, t, c);
+      }
     }
     if (truthy(get(t, "authority_term"))) this.node(t.authority_term, bound, cls);
     if (truthy(get(t, "deadline"))) this.spec(t.deadline, t);

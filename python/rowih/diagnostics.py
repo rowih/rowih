@@ -58,6 +58,16 @@ class Reject(Exception):
         self.diagnostic = diagnostic
 
 
+# What a warning says of the message it is about, in the field where a diagnostic says how
+# the message can be recovered.
+STANDS = "the message is valid"
+
+# The codes of the warnings, which refuse nothing (specification/conformance.md#the-warnings).
+WARNINGS = {
+    "w.checker.premise-not-named": "a claim made by inference that names no premise, so that "
+                                   "a reader cannot see what it was drawn from",
+}
+
 # The codes each stage can report. The rendering of each in the language is built by the
 # generator from the metalinguistic vocabulary
 # (specification/conformance.md#the-diagnostics).

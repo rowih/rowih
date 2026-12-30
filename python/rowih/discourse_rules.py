@@ -1,8 +1,8 @@
 """The checker's rules for reference and discourse
 (specification/discourse.md#summaries-and-confirmations): what a summary names and the
-standing it states, the independence of a confirmation, and the statuses of a referent
-where they apply. Each takes the checker whose diagnostics it adds to; `checker.py` calls
-them."""
+standing it states, the independence of a confirmation, the premise of an inference, and
+the statuses of a referent where they apply. Each takes the checker whose diagnostics or
+warnings it adds to; `checker.py` calls them."""
 from __future__ import annotations
 
 from . import checker as base
@@ -11,6 +11,9 @@ from .standing import LEXICON, tier
 EXTERNAL = {"g.reference.access.external", "g.reference.person.external-source"}
 COLLECTIVE_PERSONS = {"g.reference.person.inclusive-collective",
                       "g.reference.person.exclusive-collective"}
+INFERENCE = "g.standing.basis.inference"
+PREMISE = "g.standing.provenance-link.premise"
+CONCLUDES = "lx.000579"         # the relation of a conclusion to the entry its move names
 COLLECTIVE = COLLECTIVE_PERSONS | {"g.situations-and-contents.quantifier.collective"}
 
 
@@ -55,6 +58,26 @@ def check_confirmation(checker, t: dict, assertion: dict):
             for p in assertion["parts"]):
         checker.add("d.checker.confirmation-source", values[0],
                     expected=["the independent source it rests on"])
+
+
+def check_premise(checker, t: dict, assertion: dict):
+    """A claim made by inference that names no premise is valid and draws a warning, since
+    its reader cannot see what it was drawn from
+    (specification/meaning.md#standing-and-provenance). Three kinds of move draw none: one
+    that withdraws a claim, which has to repeat it as it stands; a summary, which names
+    the entries it sums up; and a conclusion from the entry it names."""
+    basis = [p for p in assertion["parts"] if p.get("member") == INFERENCE]
+    if not basis or any(p.get("role") == PREMISE for p in assertion["parts"]):
+        return
+    adds, _ = base.entry_kind(t["adds"])
+    change = [base.short(c) for c in t["change"]]
+    withdraws = base.move_class(t)["de-escalating"] or (
+        change[:1] == ["lowering"] and adds == "nothing-beyond-its-own-record")
+    concludes = bool(t.get("named")) and CONCLUDES in t["relations"]
+    if not (withdraws or concludes or adds == "summary"):
+        checker.warn("w.checker.premise-not-named", basis[0],
+                     expected=["a premise, the entry or the fact this was inferred from"],
+                     note="a reader cannot see what it was inferred from")
 
 
 def check_summary_standing(checker, t: dict):

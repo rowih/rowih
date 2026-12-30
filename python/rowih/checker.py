@@ -7,7 +7,7 @@ from __future__ import annotations
 from . import convention_rules, figure_rules, register_rules, registers
 from . import discourse_rules as rules
 from .data import Language
-from .diagnostics import Diagnostic
+from .diagnostics import STANDS, Diagnostic
 from .temporal import Temporal, moment, situation_aspect
 
 IN_FORCE_KINDS = {
@@ -134,6 +134,7 @@ class Checker:
         self.lang = lang
         self.envelope = envelope
         self.diags: list[Diagnostic] = []
+        self.warnings: list[Diagnostic] = []
         self._normaliser = None
         self.named = {}         # the named units of the move being checked
 
@@ -147,6 +148,12 @@ class Checker:
     def add(self, code: str, node, expected=(), detected=(), note=""):
         span = node.get("_span") if isinstance(node, dict) else None
         self.diags.append(Diagnostic(code, span, list(expected), list(detected), note=note))
+
+    def warn(self, code: str, node: dict, expected=(), note=""):
+        """Advice on a valid message, which refuses nothing
+        (specification/conformance.md#the-warnings)."""
+        self.warnings.append(Diagnostic(code, node.get("_span"), list(expected),
+                                        recoverability=STANDS, note=note))
 
     def check_move(self, t: dict, sender: str | None = None):
         start = len(self.diags)
@@ -178,6 +185,7 @@ class Checker:
             self.node(c, bound, cls, top=True, move=t)
             if c["kind"] == "assertion":
                 rules.check_confirmation(self, t, c)
+                rules.check_premise(self, t, c)
         if t.get("authority_term"):
             self.node(t["authority_term"], bound, cls, top=False, move=t)
         if t.get("deadline"):

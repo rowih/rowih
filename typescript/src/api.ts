@@ -27,6 +27,8 @@ export class Analysis {
   normal: Tree[] = []; // normal-form move trees
   classes: MoveClass[] = []; // the computed class of each move
   diagnostics: Diagnostic[];
+  // advice on a message, which leaves it valid (specification/conformance.md#the-warnings)
+  warnings: Diagnostic[] = [];
   canonical = "";
   normalText = "";
   // the social and textual component of each move: the act word and the idioms its
@@ -274,10 +276,12 @@ export function parse(text: string, own: Language, encoding: string | null = nul
     lines.push(spell.move(n).join(" "));
   }
   a.diagnostics.push(...checker.diags);
+  a.warnings = checker.warnings;
   a.formations = a.words.filter((w) => w.kind === "formation").map((w) => ({
     form: w.form, meaning: compose(w.morphemes, lang) as Meaning | null }));
   a.normalText = lines.map((line) => line + "\n").join("");
   a.diagnostics.push(...checkValuesOf(a, lang));
+  if (a.diagnostics.length) a.warnings = []; // a warning says that the message is valid
   return a;
 }
 
